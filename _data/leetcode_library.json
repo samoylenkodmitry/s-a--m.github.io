@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T09:09:55Z",
+  "generated_at": "2026-11-30T09:02:41Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1479,
-    "unique_problem_count": 1293,
+    "entry_count": 1480,
+    "unique_problem_count": 1294,
     "year_count": 5,
     "pattern_count": 25,
-    "rust_count": 1004,
+    "rust_count": 1005,
     "repeat_problem_count": 180,
     "repeated_entry_count": 366,
     "deep_thinking_count": 47,
@@ -20,7 +20,7 @@
     {
       "value": "2026",
       "label": "2026",
-      "count": 323,
+      "count": 324,
       "url": "/leetcode/year/2026/"
     },
     {
@@ -52,13 +52,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1473,
+      "count": 1474,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1004,
+      "count": 1005,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -126,7 +126,7 @@
     {
       "slug": "hash-map",
       "label": "Hash Map",
-      "count": 67,
+      "count": 68,
       "url": "/leetcode/pattern/hash-map/"
     },
     {
@@ -215,7 +215,7 @@
     }
   ],
   "insights": {
-    "unique_problem_count": 1293,
+    "unique_problem_count": 1294,
     "repeat_problem_count": 180,
     "repeated_entry_count": 366,
     "line_buckets": [
@@ -227,7 +227,7 @@
       {
         "slug": "tiny",
         "label": "Tiny",
-        "count": 453
+        "count": 454
       },
       {
         "slug": "compact",
@@ -51968,6 +51968,63 @@
     ]
   },
   "entries": [
+    {
+      "slug": "2026-11-30-1357-apply-discount-every-n-orders",
+      "date": "2026-11-30",
+      "display_date": "30.11.2026",
+      "year": "2026",
+      "problem_id": 1357,
+      "title": "Apply Discount Every n Orders",
+      "display_title": "1357. Apply Discount Every n Orders",
+      "difficulty": "medium",
+      "pattern_slugs": [
+        "hash-map"
+      ],
+      "pattern_labels": [
+        "Hash Map"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/apply-discount-every-n-orders/solutions/8629578/kotlin-rust-by-samoylenkodmitry-75gu/",
+      "kotlin_url": "https://leetcode.com/problems/apply-discount-every-n-orders/solutions/8629578/kotlin-rust-by-samoylenkodmitry-75gu/",
+      "rust_url": "https://leetcode.com/problems/apply-discount-every-n-orders/solutions/8629578/kotlin-rust-by-samoylenkodmitry-75gu/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/30112026-1357-apply-discount-every?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/tYu5ivvIwJc",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1558",
+      "image_url": "/assets/leetcode_daily_images/30.11.2026.webp",
+      "takeaway": "Disign 'buy([ids],[amounts])->money' with given [ids],[prices],nth, discount",
+      "metrics": {
+        "solution_lines": 6,
+        "solution_chars": 214,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "tiny",
+        "language_line_counts": {
+          "kotlin": 6,
+          "rust": 11
+        },
+        "language_char_counts": {
+          "kotlin": 214,
+          "rust": 362
+        },
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "minute_markers": [],
+        "max_minute_marker": null,
+        "deep_thinking": false,
+        "unsolved": false,
+        "almost_gave_up": false,
+        "one_liner": false
+      },
+      "catalog_tags": [
+        "tiny"
+      ],
+      "collection_links": [],
+      "page_url": "/leetcode/problem/2026-11-30-1357-apply-discount-every-n-orders/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2026-11-29-2076-process-restricted-friend-requests",
       "date": "2026-11-29",
