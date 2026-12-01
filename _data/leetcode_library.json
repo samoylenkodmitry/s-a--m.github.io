@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-30T09:02:41Z",
+  "generated_at": "2026-12-01T08:07:39Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1480,
-    "unique_problem_count": 1294,
+    "entry_count": 1481,
+    "unique_problem_count": 1295,
     "year_count": 5,
     "pattern_count": 25,
-    "rust_count": 1005,
+    "rust_count": 1006,
     "repeat_problem_count": 180,
     "repeated_entry_count": 366,
     "deep_thinking_count": 47,
-    "unsolved_count": 107,
+    "unsolved_count": 108,
     "one_liner_count": 143,
-    "almost_gave_up_count": 70,
+    "almost_gave_up_count": 71,
     "comeback_count": 8,
     "ai_analyzed_count": 1360
   },
@@ -20,7 +20,7 @@
     {
       "value": "2026",
       "label": "2026",
-      "count": 324,
+      "count": 325,
       "url": "/leetcode/year/2026/"
     },
     {
@@ -52,13 +52,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1474,
+      "count": 1475,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1005,
+      "count": 1006,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -108,13 +108,13 @@
     {
       "slug": "binary-search",
       "label": "Binary Search",
-      "count": 92,
+      "count": 93,
       "url": "/leetcode/pattern/binary-search/"
     },
     {
       "slug": "math",
       "label": "Math",
-      "count": 89,
+      "count": 90,
       "url": "/leetcode/pattern/math/"
     },
     {
@@ -215,7 +215,7 @@
     }
   ],
   "insights": {
-    "unique_problem_count": 1294,
+    "unique_problem_count": 1295,
     "repeat_problem_count": 180,
     "repeated_entry_count": 366,
     "line_buckets": [
@@ -232,7 +232,7 @@
       {
         "slug": "compact",
         "label": "Compact",
-        "count": 496
+        "count": 497
       },
       {
         "slug": "standard",
@@ -40255,6 +40255,44 @@
     ],
     "unsolved": [
       {
+        "slug": "2026-12-01-1201-ugly-number-iii",
+        "date": "2026-12-01",
+        "display_date": "01.12.2026",
+        "year": "2026",
+        "display_title": "1201. Ugly Number III",
+        "difficulty": "medium",
+        "page_url": "/leetcode/problem/2026-12-01-1201-ugly-number-iii/",
+        "problem_url": "https://leetcode.com/problems/ugly-number-iii/solutions/8630536/kotlin-rust-by-samoylenkodmitry-hy3i/",
+        "image_url": "/assets/leetcode_daily_images/01.12.2026.webp",
+        "takeaway": "nth number divisible by any of a,b,c",
+        "pattern_slugs": [
+          "binary-search",
+          "math"
+        ],
+        "pattern_labels": [
+          "Binary Search",
+          "Math"
+        ],
+        "languages": [
+          "kotlin",
+          "rust"
+        ],
+        "catalog_tags": [
+          "compact",
+          "unsolved",
+          "almost-gave-up"
+        ],
+        "solution_lines": 9,
+        "solution_chars": 396,
+        "solution_language": "rust",
+        "solution_line_bucket": "compact",
+        "thought_lines": 15,
+        "thought_chars": 572,
+        "max_minute_marker": 36,
+        "unsolved": true,
+        "almost_gave_up": true
+      },
+      {
         "slug": "2026-11-28-3947-maximum-number-of-items-from-sale-ii",
         "date": "2026-11-28",
         "display_date": "28.11.2026",
@@ -51135,6 +51173,44 @@
         "almost_gave_up": true
       },
       {
+        "slug": "2026-12-01-1201-ugly-number-iii",
+        "date": "2026-12-01",
+        "display_date": "01.12.2026",
+        "year": "2026",
+        "display_title": "1201. Ugly Number III",
+        "difficulty": "medium",
+        "page_url": "/leetcode/problem/2026-12-01-1201-ugly-number-iii/",
+        "problem_url": "https://leetcode.com/problems/ugly-number-iii/solutions/8630536/kotlin-rust-by-samoylenkodmitry-hy3i/",
+        "image_url": "/assets/leetcode_daily_images/01.12.2026.webp",
+        "takeaway": "nth number divisible by any of a,b,c",
+        "pattern_slugs": [
+          "binary-search",
+          "math"
+        ],
+        "pattern_labels": [
+          "Binary Search",
+          "Math"
+        ],
+        "languages": [
+          "kotlin",
+          "rust"
+        ],
+        "catalog_tags": [
+          "compact",
+          "unsolved",
+          "almost-gave-up"
+        ],
+        "solution_lines": 9,
+        "solution_chars": 396,
+        "solution_language": "rust",
+        "solution_line_bucket": "compact",
+        "thought_lines": 15,
+        "thought_chars": 572,
+        "max_minute_marker": 36,
+        "unsolved": true,
+        "almost_gave_up": true
+      },
+      {
         "slug": "2025-12-02-3623-count-number-of-trapezoids-i",
         "date": "2025-12-02",
         "display_date": "02.12.2025",
@@ -51941,7 +52017,7 @@
         "label": "Could Not Solve",
         "title": "Could Not Solve Cleanly",
         "url": "/leetcode/collection/unsolved/",
-        "count": 107,
+        "count": 108,
         "summary": "Entries that explicitly say the solution did not come cleanly without hints, giving up, or outside help.",
         "metric_label": "honest misses"
       },
@@ -51951,7 +52027,7 @@
         "label": "Pressure Log",
         "title": "Almost Gave Up",
         "url": "/leetcode/collection/almost-gave-up/",
-        "count": 70,
+        "count": 71,
         "summary": "Entries with minute markers near the stopping point, hints, wrong answers, or explicit timeboxing.",
         "metric_label": "timeboxed struggles"
       },
@@ -51968,6 +52044,81 @@
     ]
   },
   "entries": [
+    {
+      "slug": "2026-12-01-1201-ugly-number-iii",
+      "date": "2026-12-01",
+      "display_date": "01.12.2026",
+      "year": "2026",
+      "problem_id": 1201,
+      "title": "Ugly Number III",
+      "display_title": "1201. Ugly Number III",
+      "difficulty": "medium",
+      "pattern_slugs": [
+        "binary-search",
+        "math"
+      ],
+      "pattern_labels": [
+        "Binary Search",
+        "Math"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/ugly-number-iii/solutions/8630536/kotlin-rust-by-samoylenkodmitry-hy3i/",
+      "kotlin_url": "https://leetcode.com/problems/ugly-number-iii/solutions/8630536/kotlin-rust-by-samoylenkodmitry-hy3i/",
+      "rust_url": "https://leetcode.com/problems/ugly-number-iii/solutions/8630536/kotlin-rust-by-samoylenkodmitry-hy3i/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/01122026-1201-ugly-number-iii?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/i1D-eXM56qQ",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1559",
+      "image_url": "/assets/leetcode_daily_images/01.12.2026.webp",
+      "takeaway": "nth number divisible by any of a,b,c",
+      "metrics": {
+        "solution_lines": 9,
+        "solution_chars": 396,
+        "solution_language": "rust",
+        "solution_line_bucket": "compact",
+        "language_line_counts": {
+          "kotlin": 10,
+          "rust": 9
+        },
+        "language_char_counts": {
+          "kotlin": 398,
+          "rust": 396
+        },
+        "thought_lines": 15,
+        "thought_chars": 572,
+        "minute_markers": [
+          23,
+          36
+        ],
+        "max_minute_marker": 36,
+        "deep_thinking": false,
+        "unsolved": true,
+        "almost_gave_up": true,
+        "one_liner": false
+      },
+      "catalog_tags": [
+        "compact",
+        "unsolved",
+        "almost-gave-up"
+      ],
+      "collection_links": [
+        {
+          "slug": "unsolved",
+          "label": "Could Not Solve",
+          "url": "/leetcode/collection/unsolved/"
+        },
+        {
+          "slug": "almost-gave-up",
+          "label": "Almost Gave Up",
+          "url": "/leetcode/collection/almost-gave-up/"
+        }
+      ],
+      "page_url": "/leetcode/problem/2026-12-01-1201-ugly-number-iii/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2026-11-30-1357-apply-discount-every-n-orders",
       "date": "2026-11-30",
