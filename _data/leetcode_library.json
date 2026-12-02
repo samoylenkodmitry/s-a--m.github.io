@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T08:07:39Z",
+  "generated_at": "2026-12-02T07:53:23Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1481,
-    "unique_problem_count": 1295,
+    "entry_count": 1482,
+    "unique_problem_count": 1296,
     "year_count": 5,
     "pattern_count": 25,
-    "rust_count": 1006,
+    "rust_count": 1007,
     "repeat_problem_count": 180,
     "repeated_entry_count": 366,
     "deep_thinking_count": 47,
@@ -20,7 +20,7 @@
     {
       "value": "2026",
       "label": "2026",
-      "count": 325,
+      "count": 326,
       "url": "/leetcode/year/2026/"
     },
     {
@@ -52,13 +52,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1475,
+      "count": 1476,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1006,
+      "count": 1007,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -78,13 +78,13 @@
     {
       "slug": "string",
       "label": "String",
-      "count": 235,
+      "count": 236,
       "url": "/leetcode/pattern/string/"
     },
     {
       "slug": "sorting",
       "label": "Sorting",
-      "count": 177,
+      "count": 178,
       "url": "/leetcode/pattern/sorting/"
     },
     {
@@ -160,16 +160,16 @@
       "url": "/leetcode/pattern/linked-list/"
     },
     {
+      "slug": "union-find",
+      "label": "Union Find",
+      "count": 39,
+      "url": "/leetcode/pattern/union-find/"
+    },
+    {
       "slug": "backtracking",
       "label": "Backtracking",
       "count": 38,
       "url": "/leetcode/pattern/backtracking/"
-    },
-    {
-      "slug": "union-find",
-      "label": "Union Find",
-      "count": 38,
-      "url": "/leetcode/pattern/union-find/"
     },
     {
       "slug": "greedy",
@@ -215,7 +215,7 @@
     }
   ],
   "insights": {
-    "unique_problem_count": 1295,
+    "unique_problem_count": 1296,
     "repeat_problem_count": 180,
     "repeated_entry_count": 366,
     "line_buckets": [
@@ -227,7 +227,7 @@
       {
         "slug": "tiny",
         "label": "Tiny",
-        "count": 454
+        "count": 455
       },
       {
         "slug": "compact",
@@ -52044,6 +52044,67 @@
     ]
   },
   "entries": [
+    {
+      "slug": "2026-12-02-1202-smallest-string-with-swaps",
+      "date": "2026-12-02",
+      "display_date": "02.12.2026",
+      "year": "2026",
+      "problem_id": 1202,
+      "title": "Smallest String With Swaps",
+      "display_title": "1202. Smallest String With Swaps",
+      "difficulty": "medium",
+      "pattern_slugs": [
+        "union-find",
+        "sorting",
+        "string"
+      ],
+      "pattern_labels": [
+        "Union Find",
+        "Sorting",
+        "String"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/smallest-string-with-swaps/solutions/8631665/kotlin-rust-by-samoylenkodmitry-zn3g/",
+      "kotlin_url": "https://leetcode.com/problems/smallest-string-with-swaps/solutions/8631665/kotlin-rust-by-samoylenkodmitry-zn3g/",
+      "rust_url": "https://leetcode.com/problems/smallest-string-with-swaps/solutions/8631665/kotlin-rust-by-samoylenkodmitry-zn3g/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/02122026-1202-smallest-string-with?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/J-80bUqk_qc",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1560",
+      "image_url": "/assets/leetcode_daily_images/02.12.2026.webp",
+      "takeaway": "Sort string by swapping pairs",
+      "metrics": {
+        "solution_lines": 6,
+        "solution_chars": 322,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "tiny",
+        "language_line_counts": {
+          "kotlin": 6,
+          "rust": 7
+        },
+        "language_char_counts": {
+          "kotlin": 322,
+          "rust": 478
+        },
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "minute_markers": [],
+        "max_minute_marker": null,
+        "deep_thinking": false,
+        "unsolved": false,
+        "almost_gave_up": false,
+        "one_liner": false
+      },
+      "catalog_tags": [
+        "tiny"
+      ],
+      "collection_links": [],
+      "page_url": "/leetcode/problem/2026-12-02-1202-smallest-string-with-swaps/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2026-12-01-1201-ugly-number-iii",
       "date": "2026-12-01",
