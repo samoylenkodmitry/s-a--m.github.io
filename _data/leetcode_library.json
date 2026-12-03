@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-02T07:53:23Z",
+  "generated_at": "2026-12-03T12:19:19Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
     "entry_count": 1482,
-    "unique_problem_count": 1296,
+    "unique_problem_count": 1295,
     "year_count": 5,
     "pattern_count": 25,
     "rust_count": 1007,
-    "repeat_problem_count": 180,
-    "repeated_entry_count": 366,
+    "repeat_problem_count": 181,
+    "repeated_entry_count": 368,
     "deep_thinking_count": 47,
-    "unsolved_count": 108,
+    "unsolved_count": 109,
     "one_liner_count": 143,
-    "almost_gave_up_count": 71,
+    "almost_gave_up_count": 72,
     "comeback_count": 8,
-    "ai_analyzed_count": 1360
+    "ai_analyzed_count": 1359
   },
   "years": [
     {
@@ -66,7 +66,7 @@
     {
       "slug": "array",
       "label": "Array",
-      "count": 425,
+      "count": 424,
       "url": "/leetcode/pattern/array/"
     },
     {
@@ -84,13 +84,13 @@
     {
       "slug": "sorting",
       "label": "Sorting",
-      "count": 178,
+      "count": 179,
       "url": "/leetcode/pattern/sorting/"
     },
     {
       "slug": "dynamic-programming",
       "label": "Dynamic Programming",
-      "count": 121,
+      "count": 120,
       "url": "/leetcode/pattern/dynamic-programming/"
     },
     {
@@ -215,9 +215,9 @@
     }
   ],
   "insights": {
-    "unique_problem_count": 1296,
-    "repeat_problem_count": 180,
-    "repeated_entry_count": 366,
+    "unique_problem_count": 1295,
+    "repeat_problem_count": 181,
+    "repeated_entry_count": 368,
     "line_buckets": [
       {
         "slug": "one-liner",
@@ -227,12 +227,12 @@
       {
         "slug": "tiny",
         "label": "Tiny",
-        "count": 455
+        "count": 454
       },
       {
         "slug": "compact",
         "label": "Compact",
-        "count": 497
+        "count": 498
       },
       {
         "slug": "standard",
@@ -1712,6 +1712,213 @@
             "solution_line_delta_from_previous": -6,
             "solution_char_delta_from_previous": -224,
             "thought_line_delta_from_previous": 0
+          }
+        ]
+      },
+      {
+        "key": "1203",
+        "problem_id": 1203,
+        "title": "Sort Items by Groups Respecting Dependencies",
+        "display_title": "1203. Sort Items by Groups Respecting Dependencies",
+        "evolution_slug": "1203-sort-items-by-groups-respecting-dependencies",
+        "evolution_url": "/leetcode/evolution/1203-sort-items-by-groups-respecting-dependencies/",
+        "count": 2,
+        "first_date": "20.08.2023",
+        "last_date": "03.12.2026",
+        "first_sort_date": "2023-08-20",
+        "last_sort_date": "2026-12-03",
+        "span_days": 1201,
+        "latest_page_url": "/leetcode/problem/2026-12-03-1203-sort-items-by-groups-respecting-dependencies/",
+        "solution_line_delta": -10,
+        "solution_char_delta": -447,
+        "thought_line_delta": 1,
+        "solution_line_trend": "compressed",
+        "solution_char_trend": "compressed",
+        "thought_line_trend": "expanded",
+        "best_solution": {
+          "slug": "2026-12-03-1203-sort-items-by-groups-respecting-dependencies",
+          "date": "2026-12-03",
+          "display_date": "03.12.2026",
+          "year": "2026",
+          "display_title": "1203. Sort Items by Groups Respecting Dependencies",
+          "difficulty": "hard",
+          "page_url": "/leetcode/problem/2026-12-03-1203-sort-items-by-groups-respecting-dependencies/",
+          "problem_url": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/solutions/8633097/kotlin-rust-by-samoylenkodmitry-grlp/",
+          "image_url": "/assets/leetcode_daily_images/03.12.2026.webp",
+          "takeaway": "Sort by respecting items order and groups order",
+          "pattern_slugs": [
+            "graph",
+            "sorting"
+          ],
+          "pattern_labels": [
+            "Graph",
+            "Sorting"
+          ],
+          "languages": [
+            "kotlin",
+            "rust"
+          ],
+          "catalog_tags": [
+            "compact",
+            "unsolved",
+            "almost-gave-up",
+            "repeat"
+          ],
+          "solution_lines": 12,
+          "solution_chars": 511,
+          "solution_language": "kotlin",
+          "solution_line_bucket": "compact",
+          "thought_lines": 1,
+          "thought_chars": 24,
+          "max_minute_marker": 46,
+          "unsolved": true,
+          "almost_gave_up": true,
+          "attempt_number": 2,
+          "solution_line_percent": 55,
+          "thought_line_percent": 100,
+          "days_since_previous": 1201,
+          "solution_line_delta_from_previous": -10,
+          "solution_char_delta_from_previous": -447,
+          "thought_line_delta_from_previous": 1
+        },
+        "largest_solution": {
+          "slug": "2023-08-20-1203-sort-items-by-groups-respecting-dependencies",
+          "date": "2023-08-20",
+          "display_date": "20.08.2023",
+          "year": "2023",
+          "display_title": "1203. Sort Items by Groups Respecting Dependencies",
+          "difficulty": "hard",
+          "page_url": "/leetcode/problem/2023-08-20-1203-sort-items-by-groups-respecting-dependencies/",
+          "problem_url": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/description/",
+          "image_url": "/assets/leetcode_daily_images/95f9efbc.webp",
+          "takeaway": "Sort items by groups and in groups given dependencies.",
+          "pattern_slugs": [
+            "graph",
+            "sorting"
+          ],
+          "pattern_labels": [
+            "Graph",
+            "Sorting"
+          ],
+          "languages": [
+            "kotlin"
+          ],
+          "catalog_tags": [
+            "standard",
+            "repeat"
+          ],
+          "solution_lines": 22,
+          "solution_chars": 958,
+          "solution_language": "kotlin",
+          "solution_line_bucket": "standard",
+          "thought_lines": 0,
+          "thought_chars": 0,
+          "max_minute_marker": null,
+          "unsolved": false,
+          "almost_gave_up": false,
+          "attempt_number": 1,
+          "solution_line_percent": 100,
+          "thought_line_percent": 0,
+          "days_since_previous": null,
+          "solution_line_delta_from_previous": null,
+          "solution_char_delta_from_previous": null,
+          "thought_line_delta_from_previous": null
+        },
+        "max_solution_lines": 22,
+        "max_thought_lines": 1,
+        "total_thought_lines": 1,
+        "stuck_count": 1,
+        "one_liner_count": 0,
+        "solved_after_stuck": false,
+        "entries": [
+          {
+            "slug": "2023-08-20-1203-sort-items-by-groups-respecting-dependencies",
+            "date": "2023-08-20",
+            "display_date": "20.08.2023",
+            "year": "2023",
+            "display_title": "1203. Sort Items by Groups Respecting Dependencies",
+            "difficulty": "hard",
+            "page_url": "/leetcode/problem/2023-08-20-1203-sort-items-by-groups-respecting-dependencies/",
+            "problem_url": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/description/",
+            "image_url": "/assets/leetcode_daily_images/95f9efbc.webp",
+            "takeaway": "Sort items by groups and in groups given dependencies.",
+            "pattern_slugs": [
+              "graph",
+              "sorting"
+            ],
+            "pattern_labels": [
+              "Graph",
+              "Sorting"
+            ],
+            "languages": [
+              "kotlin"
+            ],
+            "catalog_tags": [
+              "standard",
+              "repeat"
+            ],
+            "solution_lines": 22,
+            "solution_chars": 958,
+            "solution_language": "kotlin",
+            "solution_line_bucket": "standard",
+            "thought_lines": 0,
+            "thought_chars": 0,
+            "max_minute_marker": null,
+            "unsolved": false,
+            "almost_gave_up": false,
+            "attempt_number": 1,
+            "solution_line_percent": 100,
+            "thought_line_percent": 0,
+            "days_since_previous": null,
+            "solution_line_delta_from_previous": null,
+            "solution_char_delta_from_previous": null,
+            "thought_line_delta_from_previous": null
+          },
+          {
+            "slug": "2026-12-03-1203-sort-items-by-groups-respecting-dependencies",
+            "date": "2026-12-03",
+            "display_date": "03.12.2026",
+            "year": "2026",
+            "display_title": "1203. Sort Items by Groups Respecting Dependencies",
+            "difficulty": "hard",
+            "page_url": "/leetcode/problem/2026-12-03-1203-sort-items-by-groups-respecting-dependencies/",
+            "problem_url": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/solutions/8633097/kotlin-rust-by-samoylenkodmitry-grlp/",
+            "image_url": "/assets/leetcode_daily_images/03.12.2026.webp",
+            "takeaway": "Sort by respecting items order and groups order",
+            "pattern_slugs": [
+              "graph",
+              "sorting"
+            ],
+            "pattern_labels": [
+              "Graph",
+              "Sorting"
+            ],
+            "languages": [
+              "kotlin",
+              "rust"
+            ],
+            "catalog_tags": [
+              "compact",
+              "unsolved",
+              "almost-gave-up",
+              "repeat"
+            ],
+            "solution_lines": 12,
+            "solution_chars": 511,
+            "solution_language": "kotlin",
+            "solution_line_bucket": "compact",
+            "thought_lines": 1,
+            "thought_chars": 24,
+            "max_minute_marker": 46,
+            "unsolved": true,
+            "almost_gave_up": true,
+            "attempt_number": 2,
+            "solution_line_percent": 55,
+            "thought_line_percent": 100,
+            "days_since_previous": 1201,
+            "solution_line_delta_from_previous": -10,
+            "solution_char_delta_from_previous": -447,
+            "thought_line_delta_from_previous": 1
           }
         ]
       },
@@ -40255,6 +40462,45 @@
     ],
     "unsolved": [
       {
+        "slug": "2026-12-03-1203-sort-items-by-groups-respecting-dependencies",
+        "date": "2026-12-03",
+        "display_date": "03.12.2026",
+        "year": "2026",
+        "display_title": "1203. Sort Items by Groups Respecting Dependencies",
+        "difficulty": "hard",
+        "page_url": "/leetcode/problem/2026-12-03-1203-sort-items-by-groups-respecting-dependencies/",
+        "problem_url": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/solutions/8633097/kotlin-rust-by-samoylenkodmitry-grlp/",
+        "image_url": "/assets/leetcode_daily_images/03.12.2026.webp",
+        "takeaway": "Sort by respecting items order and groups order",
+        "pattern_slugs": [
+          "graph",
+          "sorting"
+        ],
+        "pattern_labels": [
+          "Graph",
+          "Sorting"
+        ],
+        "languages": [
+          "kotlin",
+          "rust"
+        ],
+        "catalog_tags": [
+          "compact",
+          "unsolved",
+          "almost-gave-up",
+          "repeat"
+        ],
+        "solution_lines": 12,
+        "solution_chars": 511,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "compact",
+        "thought_lines": 1,
+        "thought_chars": 24,
+        "max_minute_marker": 46,
+        "unsolved": true,
+        "almost_gave_up": true
+      },
+      {
         "slug": "2026-12-01-1201-ugly-number-iii",
         "date": "2026-12-01",
         "display_date": "01.12.2026",
@@ -50796,6 +51042,45 @@
         "almost_gave_up": true
       },
       {
+        "slug": "2026-12-03-1203-sort-items-by-groups-respecting-dependencies",
+        "date": "2026-12-03",
+        "display_date": "03.12.2026",
+        "year": "2026",
+        "display_title": "1203. Sort Items by Groups Respecting Dependencies",
+        "difficulty": "hard",
+        "page_url": "/leetcode/problem/2026-12-03-1203-sort-items-by-groups-respecting-dependencies/",
+        "problem_url": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/solutions/8633097/kotlin-rust-by-samoylenkodmitry-grlp/",
+        "image_url": "/assets/leetcode_daily_images/03.12.2026.webp",
+        "takeaway": "Sort by respecting items order and groups order",
+        "pattern_slugs": [
+          "graph",
+          "sorting"
+        ],
+        "pattern_labels": [
+          "Graph",
+          "Sorting"
+        ],
+        "languages": [
+          "kotlin",
+          "rust"
+        ],
+        "catalog_tags": [
+          "compact",
+          "unsolved",
+          "almost-gave-up",
+          "repeat"
+        ],
+        "solution_lines": 12,
+        "solution_chars": 511,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "compact",
+        "thought_lines": 1,
+        "thought_chars": 24,
+        "max_minute_marker": 46,
+        "unsolved": true,
+        "almost_gave_up": true
+      },
+      {
         "slug": "2025-11-08-1611-minimum-one-bit-operations-to-make-integers-zero",
         "date": "2025-11-08",
         "display_date": "08.11.2025",
@@ -51987,7 +52272,7 @@
         "label": "Repeat Lab",
         "title": "Repeat Lab",
         "url": "/leetcode/collection/repeats/",
-        "count": 180,
+        "count": 181,
         "summary": "Problems solved on multiple dates, grouped into evolution timelines.",
         "metric_label": "problem timelines"
       },
@@ -52017,7 +52302,7 @@
         "label": "Could Not Solve",
         "title": "Could Not Solve Cleanly",
         "url": "/leetcode/collection/unsolved/",
-        "count": 108,
+        "count": 109,
         "summary": "Entries that explicitly say the solution did not come cleanly without hints, giving up, or outside help.",
         "metric_label": "honest misses"
       },
@@ -52027,7 +52312,7 @@
         "label": "Pressure Log",
         "title": "Almost Gave Up",
         "url": "/leetcode/collection/almost-gave-up/",
-        "count": 71,
+        "count": 72,
         "summary": "Entries with minute markers near the stopping point, hints, wrong answers, or explicit timeboxing.",
         "metric_label": "timeboxed struggles"
       },
@@ -90897,213 +91182,86 @@
       ]
     },
     {
-      "slug": "2026-12-03-1411-number-of-ways-to-paint-n-3-grid",
+      "slug": "2026-12-03-1203-sort-items-by-groups-respecting-dependencies",
       "date": "2026-12-03",
       "display_date": "03.12.2026",
       "year": "2026",
-      "problem_id": 1411,
-      "title": "Number of Ways to Paint N \u00d7 3 Grid",
-      "display_title": "1411. Number of Ways to Paint N \u00d7 3 Grid",
+      "problem_id": 1203,
+      "title": "Sort Items by Groups Respecting Dependencies",
+      "display_title": "1203. Sort Items by Groups Respecting Dependencies",
       "difficulty": "hard",
       "pattern_slugs": [
-        "dynamic-programming",
         "graph",
-        "array"
+        "sorting"
       ],
       "pattern_labels": [
-        "Dynamic Programming",
         "Graph",
-        "Array"
+        "Sorting"
       ],
       "languages": [
         "kotlin",
         "rust"
       ],
-      "problem_url": "https://leetcode.com/problems/number-of-ways-to-paint-n-3-grid/description",
-      "kotlin_url": "https://leetcode.com/problems/number-of-ways-to-paint-n-3-grid/solutions/7461704/kotlin-rust-by-samoylenkodmitry-2d1q/",
-      "rust_url": "https://leetcode.com/problems/number-of-ways-to-paint-n-3-grid/solutions/7461704/kotlin-rust-by-samoylenkodmitry-2d1q/",
-      "blog_post_url": "https://leetcode.com/problems/number-of-ways-to-paint-n-3-grid/solutions/7461704/kotlin-rust-by-samoylenkodmitry-2d1q/",
-      "substack_url": "https://open.substack.com/pub/dmitriisamoilenko/p/03122026-1411-number-of-ways-to-paint?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
-      "youtube_url": "https://youtu.be/Zn-xUbW4Z_E",
-      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1224",
-      "image_url": "/assets/leetcode_daily_images/150a0549.webp",
-      "takeaway": "Ways to color 3xN grid",
+      "problem_url": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/solutions/8633097/kotlin-rust-by-samoylenkodmitry-grlp/",
+      "kotlin_url": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/solutions/8633097/kotlin-rust-by-samoylenkodmitry-grlp/",
+      "rust_url": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/solutions/8633097/kotlin-rust-by-samoylenkodmitry-grlp/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/03122026-1203-sort-items-by-groups?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/k_agL0jciYY",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1561",
+      "image_url": "/assets/leetcode_daily_images/03.12.2026.webp",
+      "takeaway": "Sort by respecting items order and groups order",
       "metrics": {
-        "solution_lines": 6,
-        "solution_chars": 138,
+        "solution_lines": 12,
+        "solution_chars": 511,
         "solution_language": "kotlin",
-        "solution_line_bucket": "tiny",
+        "solution_line_bucket": "compact",
         "language_line_counts": {
-          "kotlin": 6,
-          "rust": 11
+          "kotlin": 12,
+          "rust": 20
         },
         "language_char_counts": {
-          "kotlin": 138,
-          "rust": 412
+          "kotlin": 511,
+          "rust": 797
         },
-        "thought_lines": 0,
-        "thought_chars": 0,
-        "minute_markers": [],
-        "max_minute_marker": null,
+        "thought_lines": 1,
+        "thought_chars": 24,
+        "minute_markers": [
+          46
+        ],
+        "max_minute_marker": 46,
         "deep_thinking": false,
-        "unsolved": false,
-        "almost_gave_up": false,
+        "unsolved": true,
+        "almost_gave_up": true,
         "one_liner": false
       },
       "catalog_tags": [
-        "tiny"
+        "compact",
+        "unsolved",
+        "almost-gave-up",
+        "repeat"
       ],
-      "collection_links": [],
-      "page_url": "/leetcode/problem/2026-12-03-1411-number-of-ways-to-paint-n-3-grid/",
-      "raw_archive_url": "/2023/07/14/leetcode_daily.html",
-      "ai": {
-        "provider": "github",
-        "model": "openai/gpt-4.1-mini",
-        "prompt_version": "leetcode-ai-tags-v1",
-        "analyzed_at": "2026-04-25T15:55:55Z",
-        "data_structures": [
-          {
-            "slug": "array",
-            "label": "array",
-            "confidence": 0.8
-          },
-          {
-            "slug": "vector",
-            "label": "vector",
-            "confidence": 0.7
-          }
-        ],
-        "algorithms": [
-          {
-            "slug": "dynamic-programming",
-            "label": "dynamic programming",
-            "confidence": 0.95
-          },
-          {
-            "slug": "dfs",
-            "label": "depth-first search",
-            "confidence": 0.9
-          },
-          {
-            "slug": "matrix-exponentiation",
-            "label": "matrix exponentiation",
-            "confidence": 0.85
-          }
-        ],
-        "techniques": [
-          {
-            "slug": "state-compression",
-            "label": "state compression",
-            "confidence": 0.9
-          },
-          {
-            "slug": "pattern-optimization",
-            "label": "pattern optimization",
-            "confidence": 0.85
-          },
-          {
-            "slug": "modular-arithmetic",
-            "label": "modular arithmetic",
-            "confidence": 0.8
-          }
-        ],
-        "domains": [
-          {
-            "slug": "dynamic-programming",
-            "label": "dynamic programming",
-            "confidence": 0.9
-          },
-          {
-            "slug": "combinatorics",
-            "label": "combinatorics",
-            "confidence": 0.8
-          },
-          {
-            "slug": "mathematics",
-            "label": "mathematics",
-            "confidence": 0.7
-          }
-        ],
-        "summary": "Use dynamic programming with DFS state compression and pattern optimization to count ways to paint a 3xN grid efficiently.",
-        "manual_review": false,
-        "confidence": 0.9
-      },
-      "ai_tags": [
+      "collection_links": [
         {
-          "slug": "array",
-          "label": "array",
-          "group": "data_structures"
+          "slug": "repeat",
+          "label": "Repeat Lab",
+          "url": "/leetcode/collection/repeats/",
+          "detail_label": "Evolution",
+          "detail_url": "/leetcode/evolution/1203-sort-items-by-groups-respecting-dependencies/"
         },
         {
-          "slug": "vector",
-          "label": "vector",
-          "group": "data_structures"
+          "slug": "unsolved",
+          "label": "Could Not Solve",
+          "url": "/leetcode/collection/unsolved/"
         },
         {
-          "slug": "dynamic-programming",
-          "label": "dynamic programming",
-          "group": "algorithms"
-        },
-        {
-          "slug": "dfs",
-          "label": "depth-first search",
-          "group": "algorithms"
-        },
-        {
-          "slug": "matrix-exponentiation",
-          "label": "matrix exponentiation",
-          "group": "algorithms"
-        },
-        {
-          "slug": "state-compression",
-          "label": "state compression",
-          "group": "techniques"
-        },
-        {
-          "slug": "pattern-optimization",
-          "label": "pattern optimization",
-          "group": "techniques"
-        },
-        {
-          "slug": "modular-arithmetic",
-          "label": "modular arithmetic",
-          "group": "techniques"
-        },
-        {
-          "slug": "combinatorics",
-          "label": "combinatorics",
-          "group": "domains"
-        },
-        {
-          "slug": "mathematics",
-          "label": "mathematics",
-          "group": "domains"
+          "slug": "almost-gave-up",
+          "label": "Almost Gave Up",
+          "url": "/leetcode/collection/almost-gave-up/"
         }
       ],
-      "ai_tag_slugs": [
-        "array",
-        "vector",
-        "dynamic-programming",
-        "dfs",
-        "matrix-exponentiation",
-        "state-compression",
-        "pattern-optimization",
-        "modular-arithmetic",
-        "combinatorics",
-        "mathematics"
-      ],
-      "ai_tag_labels": [
-        "array",
-        "vector",
-        "dynamic programming",
-        "depth-first search",
-        "matrix exponentiation",
-        "state compression",
-        "pattern optimization",
-        "modular arithmetic",
-        "combinatorics",
-        "mathematics"
-      ]
+      "page_url": "/leetcode/problem/2026-12-03-1203-sort-items-by-groups-respecting-dependencies/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
     },
     {
       "slug": "2026-01-02-961-n-repeated-element-in-size-2n-array",
@@ -209675,9 +209833,18 @@
         "one_liner": false
       },
       "catalog_tags": [
-        "standard"
+        "standard",
+        "repeat"
       ],
-      "collection_links": [],
+      "collection_links": [
+        {
+          "slug": "repeat",
+          "label": "Repeat Lab",
+          "url": "/leetcode/collection/repeats/",
+          "detail_label": "Evolution",
+          "detail_url": "/leetcode/evolution/1203-sort-items-by-groups-respecting-dependencies/"
+        }
+      ],
       "page_url": "/leetcode/problem/2023-08-20-1203-sort-items-by-groups-respecting-dependencies/",
       "raw_archive_url": "/2023/07/14/leetcode_daily.html",
       "ai": {
