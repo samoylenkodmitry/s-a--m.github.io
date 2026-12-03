@@ -19510,33 +19510,33 @@ $$O(1)$$
 ```
 
 # 03.12.2026
-[1411. Number of Ways to Paint N × 3 Grid](https://leetcode.com/problems/number-of-ways-to-paint-n-3-grid/description) hard
-[blog post](https://leetcode.com/problems/number-of-ways-to-paint-n-3-grid/solutions/7461704/kotlin-rust-by-samoylenkodmitry-2d1q/)
-[substack](https://open.substack.com/pub/dmitriisamoilenko/p/03122026-1411-number-of-ways-to-paint?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true)
-[youtube](https://youtu.be/Zn-xUbW4Z_E)
+[1203. Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/solutions/8633097/kotlin-rust-by-samoylenkodmitry-grlp/) hard
+[substack](https://dmitriisamoilenko.substack.com/p/03122026-1203-sort-items-by-groups?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true)
+[youtube](https://youtu.be/k_agL0jciYY)
 
+https://dmitrysamoylenko.com/leetcode/
 
-![9d53a2e8-6017-47e7-aa21-83a85dfd80e1 (1).webp](/assets/leetcode_daily_images/150a0549.webp)
-
-
-https://dmitrysamoylenko.com/2023/07/14/leetcode_daily.html
-
+![03.12.2026.webp](/assets/leetcode_daily_images/03.12.2026.webp)
 #### Join me on Telegram
 
-https://t.me/leetcode_daily_unstoppable/1224
+https://t.me/leetcode_daily_unstoppable/1561
 
 #### Problem TLDR
 
-Ways to color 3xN grid #hard #dp
+Sort by respecting items order and groups order
 
 #### Intuition
 
-Do DFS + dp. The state is current cell and 3 previous colors.
+```j
+    //   46 minute - give up
+```
+Didn't solve.
+Toposort: if groups equal make edge between items, if groups different make edge between groups. Then count incoming nodes count and remove 0-incoming nodes. The merge step is just groupBy items groups.
+DFS solution: single adjucent list for nodes and groups, groups key with offset of items.size. If groups equal put edge between items otherwise between groups. Extra edge from group to its item. DFS with post order would be correct order.
 
 #### Approach
 
-* optimization 1: there are only two patterns A -> 2A+2B, B -> 2A+3B
-* optimization 2: exponentiation matrix for O(log(n)) solution. Skipped this, too hard to implement
+* BFS will not work as it doesn't wait longest paths and make everything out of order
 
 #### Complexity
 
@@ -19549,24 +19549,39 @@ $$O(n)$$
 #### Code
 
 ```kotlin
-// 1ms
-    fun numOfWays(n: Int): Long {
-        var a = 6L; var b = a; val M = 1000000007
-        for (i in 2..n) { a += (a+b+b)%M; b += a }
-        return (a+b)%M
+    fun sortItems(n: Int, m: Int, g: IntArray, b: List<List<Int>>) = run {
+        var m = m; for (i in 0..<n) if (g[i] < 0) g[i] = m++
+        val a = Array(n + m) { mutableListOf<Int>() }
+        for (v in 0..<n) for (u in b[v])
+            if (g[u] == g[v]) a[v] += u else a[n + g[v]] += n + g[u]
+        for (i in 0..<n) a[n + g[i]] += i
+        val v = IntArray(n + m); val o = mutableListOf<Int>()
+        fun d(u: Int): Boolean = v[u] == 2 || v[u] == 0 && run {
+            v[u] = 1; a[u].all(::d).also { v[u] = 2; if (u < n) o += u }
+        }
+        if ((n..<n + m).all(::d)) o else listOf()
     }
 ```
-```rust 
-// 20ms
-    pub fn num_of_ways(n: i32) -> i32 {
-        let mut dp = vec![-1;(n*192) as usize];
-        fn dfs(dp: &mut [i32], i: i32, m: i32, n: i32) -> i32 {
-            if i == n { return 1 }; let k = ((i<<6)|m) as usize; if dp[k] != -1 { return dp[k] }
-            let res = ((0..3).map(|c|
-                if i%3>0 && c==m&3 || i>=3&&c==m>>4 {0} else { dfs(dp,i+1,((m<<2)|c)&63,n)as i64}
-            ).sum::<i64>()%1000000007) as i32; dp[k] = res; res
+```rust
+    pub fn sort_items(n: i32, m: i32, g: Vec<i32>, b: Vec<Vec<i32>>) -> Vec<i32> {
+        let (n, mut m) = (n as usize, m as usize);
+        let g: Vec<_> = g.into_iter().map(|x|
+            if x < 0 { m += 1; m - 1 } else { x as usize }
+        ).collect();
+        let mut a = vec![vec![]; n + m];
+        for (v, us) in b.iter().enumerate() { for &u in us {
+            let u = u as usize;
+            if g[u] == g[v] { a[v].push(u) } else { a[n + g[v]].push(n + g[u]) }
+        }}
+        for (i, &gi) in g.iter().enumerate() { a[n + gi].push(i) }
+        fn d(u: usize, n: usize, a: &[Vec<usize>], v: &mut [u8], o: &mut Vec<i32>) -> bool {
+            v[u] == 2 || v[u] == 0 && {
+                v[u] = 1; let ok = a[u].iter().all(|&w| d(w, n, a, v, o));
+                v[u] = 2; if u < n { o.push(u as i32) } ok
+            }
         }
-        dfs(&mut dp, 0, 0, 3*n)
+        let (mut v, mut o) = (vec![0; n + m], vec![]);
+        if (n..n + m).all(|i| d(i, n, &a, &mut v, &mut o)) { o } else { vec![] }
     }
 ```
 
