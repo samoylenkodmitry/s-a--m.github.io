@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-03T12:19:19Z",
+  "generated_at": "2026-12-04T09:42:57Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1482,
-    "unique_problem_count": 1295,
+    "entry_count": 1483,
+    "unique_problem_count": 1296,
     "year_count": 5,
     "pattern_count": 25,
-    "rust_count": 1007,
+    "rust_count": 1008,
     "repeat_problem_count": 181,
     "repeated_entry_count": 368,
     "deep_thinking_count": 47,
     "unsolved_count": 109,
-    "one_liner_count": 143,
+    "one_liner_count": 144,
     "almost_gave_up_count": 72,
     "comeback_count": 8,
     "ai_analyzed_count": 1359
@@ -20,7 +20,7 @@
     {
       "value": "2026",
       "label": "2026",
-      "count": 326,
+      "count": 327,
       "url": "/leetcode/year/2026/"
     },
     {
@@ -52,13 +52,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1476,
+      "count": 1477,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1007,
+      "count": 1008,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -210,19 +210,19 @@
     {
       "slug": "implementation",
       "label": "Implementation",
-      "count": 218,
+      "count": 219,
       "url": "/leetcode/pattern/implementation/"
     }
   ],
   "insights": {
-    "unique_problem_count": 1295,
+    "unique_problem_count": 1296,
     "repeat_problem_count": 181,
     "repeated_entry_count": 368,
     "line_buckets": [
       {
         "slug": "one-liner",
         "label": "One-liners",
-        "count": 143
+        "count": 144
       },
       {
         "slug": "tiny",
@@ -46087,6 +46087,40 @@
         "almost_gave_up": false
       },
       {
+        "slug": "2026-12-04-3884-first-matching-character-from-both-ends",
+        "date": "2026-12-04",
+        "display_date": "04.12.2026",
+        "year": "2026",
+        "display_title": "3884. First Matching Character From Both Ends",
+        "difficulty": "easy",
+        "page_url": "/leetcode/problem/2026-12-04-3884-first-matching-character-from-both-ends/",
+        "problem_url": "https://leetcode.com/problems/first-matching-character-from-both-ends/solutions/8634017/kotlin-rust-by-samoylenkodmitry-914n/",
+        "image_url": "/assets/leetcode_daily_images/04.12.2026.webp",
+        "takeaway": "Position of symmetrical equal char",
+        "pattern_slugs": [
+          "implementation"
+        ],
+        "pattern_labels": [
+          "Implementation"
+        ],
+        "languages": [
+          "kotlin",
+          "rust"
+        ],
+        "catalog_tags": [
+          "one-liner"
+        ],
+        "solution_lines": 2,
+        "solution_chars": 76,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "one-liner",
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "max_minute_marker": null,
+        "unsolved": false,
+        "almost_gave_up": false
+      },
+      {
         "slug": "2026-09-28-1614-maximum-nesting-depth-of-the-parentheses",
         "date": "2026-09-28",
         "display_date": "28.09.2026",
@@ -52322,13 +52356,76 @@
         "label": "Small Code",
         "title": "One-Liner Gallery",
         "url": "/leetcode/collection/one-liners/",
-        "count": 143,
+        "count": 144,
         "summary": "Problems whose shortest Kotlin or Rust solution is two nonblank lines or less.",
         "metric_label": "tiny solutions"
       }
     ]
   },
   "entries": [
+    {
+      "slug": "2026-12-04-3884-first-matching-character-from-both-ends",
+      "date": "2026-12-04",
+      "display_date": "04.12.2026",
+      "year": "2026",
+      "problem_id": 3884,
+      "title": "First Matching Character From Both Ends",
+      "display_title": "3884. First Matching Character From Both Ends",
+      "difficulty": "easy",
+      "pattern_slugs": [
+        "implementation"
+      ],
+      "pattern_labels": [
+        "Implementation"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/first-matching-character-from-both-ends/solutions/8634017/kotlin-rust-by-samoylenkodmitry-914n/",
+      "kotlin_url": "https://leetcode.com/problems/first-matching-character-from-both-ends/solutions/8634017/kotlin-rust-by-samoylenkodmitry-914n/",
+      "rust_url": "https://leetcode.com/problems/first-matching-character-from-both-ends/solutions/8634017/kotlin-rust-by-samoylenkodmitry-914n/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/04122026-3884-first-matching-character?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/CkI_-sjLR8Y",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1562",
+      "image_url": "/assets/leetcode_daily_images/04.12.2026.webp",
+      "takeaway": "Position of symmetrical equal char",
+      "metrics": {
+        "solution_lines": 2,
+        "solution_chars": 76,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "one-liner",
+        "language_line_counts": {
+          "kotlin": 2,
+          "rust": 3
+        },
+        "language_char_counts": {
+          "kotlin": 76,
+          "rust": 120
+        },
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "minute_markers": [],
+        "max_minute_marker": null,
+        "deep_thinking": false,
+        "unsolved": false,
+        "almost_gave_up": false,
+        "one_liner": true
+      },
+      "catalog_tags": [
+        "one-liner"
+      ],
+      "collection_links": [
+        {
+          "slug": "one-liner",
+          "label": "One-Liners",
+          "url": "/leetcode/collection/one-liners/"
+        }
+      ],
+      "page_url": "/leetcode/problem/2026-12-04-3884-first-matching-character-from-both-ends/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2026-12-02-1202-smallest-string-with-swaps",
       "date": "2026-12-02",
