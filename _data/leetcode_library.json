@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T09:42:57Z",
+  "generated_at": "2026-12-05T10:39:11Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1483,
-    "unique_problem_count": 1296,
+    "entry_count": 1484,
+    "unique_problem_count": 1297,
     "year_count": 5,
     "pattern_count": 25,
-    "rust_count": 1008,
+    "rust_count": 1009,
     "repeat_problem_count": 181,
     "repeated_entry_count": 368,
     "deep_thinking_count": 47,
@@ -20,7 +20,7 @@
     {
       "value": "2026",
       "label": "2026",
-      "count": 327,
+      "count": 328,
       "url": "/leetcode/year/2026/"
     },
     {
@@ -52,13 +52,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1477,
+      "count": 1478,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1008,
+      "count": 1009,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -78,7 +78,7 @@
     {
       "slug": "string",
       "label": "String",
-      "count": 236,
+      "count": 237,
       "url": "/leetcode/pattern/string/"
     },
     {
@@ -138,7 +138,7 @@
     {
       "slug": "stack",
       "label": "Stack",
-      "count": 57,
+      "count": 58,
       "url": "/leetcode/pattern/stack/"
     },
     {
@@ -215,7 +215,7 @@
     }
   ],
   "insights": {
-    "unique_problem_count": 1296,
+    "unique_problem_count": 1297,
     "repeat_problem_count": 181,
     "repeated_entry_count": 368,
     "line_buckets": [
@@ -227,7 +227,7 @@
       {
         "slug": "tiny",
         "label": "Tiny",
-        "count": 454
+        "count": 455
       },
       {
         "slug": "compact",
@@ -52363,6 +52363,65 @@
     ]
   },
   "entries": [
+    {
+      "slug": "2026-12-05-3561-resulting-string-after-adjacent-removals",
+      "date": "2026-12-05",
+      "display_date": "05.12.2026",
+      "year": "2026",
+      "problem_id": 3561,
+      "title": "Resulting String After Adjacent Removals",
+      "display_title": "3561. Resulting String After Adjacent Removals",
+      "difficulty": "medium",
+      "pattern_slugs": [
+        "stack",
+        "string"
+      ],
+      "pattern_labels": [
+        "Stack",
+        "String"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/solutions/8635256/kotlin-rust-by-samoylenkodmitry-8l6w/",
+      "kotlin_url": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/solutions/8635256/kotlin-rust-by-samoylenkodmitry-8l6w/",
+      "rust_url": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/solutions/8635256/kotlin-rust-by-samoylenkodmitry-8l6w/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/05122026-3561-resulting-string-after?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/A8sXbQQRIUU",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1563",
+      "image_url": "/assets/leetcode_daily_images/05.12.2026.webp",
+      "takeaway": "Remove leftmost abc-adjucent pairs",
+      "metrics": {
+        "solution_lines": 4,
+        "solution_chars": 136,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "tiny",
+        "language_line_counts": {
+          "kotlin": 4,
+          "rust": 5
+        },
+        "language_char_counts": {
+          "kotlin": 136,
+          "rust": 177
+        },
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "minute_markers": [],
+        "max_minute_marker": null,
+        "deep_thinking": false,
+        "unsolved": false,
+        "almost_gave_up": false,
+        "one_liner": false
+      },
+      "catalog_tags": [
+        "tiny"
+      ],
+      "collection_links": [],
+      "page_url": "/leetcode/problem/2026-12-05-3561-resulting-string-after-adjacent-removals/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2026-12-04-3884-first-matching-character-from-both-ends",
       "date": "2026-12-04",
