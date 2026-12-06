@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-05T10:39:11Z",
+  "generated_at": "2026-12-06T10:11:49Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1484,
+    "entry_count": 1485,
     "unique_problem_count": 1297,
     "year_count": 5,
     "pattern_count": 25,
-    "rust_count": 1009,
-    "repeat_problem_count": 181,
-    "repeated_entry_count": 368,
+    "rust_count": 1010,
+    "repeat_problem_count": 182,
+    "repeated_entry_count": 370,
     "deep_thinking_count": 47,
     "unsolved_count": 109,
     "one_liner_count": 144,
@@ -20,7 +20,7 @@
     {
       "value": "2026",
       "label": "2026",
-      "count": 328,
+      "count": 329,
       "url": "/leetcode/year/2026/"
     },
     {
@@ -52,13 +52,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1478,
+      "count": 1479,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1009,
+      "count": 1010,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -72,7 +72,7 @@
     {
       "slug": "graph",
       "label": "Graph",
-      "count": 242,
+      "count": 243,
       "url": "/leetcode/pattern/graph/"
     },
     {
@@ -154,6 +154,12 @@
       "url": "/leetcode/pattern/heap/"
     },
     {
+      "slug": "backtracking",
+      "label": "Backtracking",
+      "count": 39,
+      "url": "/leetcode/pattern/backtracking/"
+    },
+    {
       "slug": "linked-list",
       "label": "Linked List",
       "count": 39,
@@ -164,12 +170,6 @@
       "label": "Union Find",
       "count": 39,
       "url": "/leetcode/pattern/union-find/"
-    },
-    {
-      "slug": "backtracking",
-      "label": "Backtracking",
-      "count": 38,
-      "url": "/leetcode/pattern/backtracking/"
     },
     {
       "slug": "greedy",
@@ -216,8 +216,8 @@
   ],
   "insights": {
     "unique_problem_count": 1297,
-    "repeat_problem_count": 181,
-    "repeated_entry_count": 368,
+    "repeat_problem_count": 182,
+    "repeated_entry_count": 370,
     "line_buckets": [
       {
         "slug": "one-liner",
@@ -227,7 +227,7 @@
       {
         "slug": "tiny",
         "label": "Tiny",
-        "count": 455
+        "count": 456
       },
       {
         "slug": "compact",
@@ -1711,6 +1711,211 @@
             "days_since_previous": 4,
             "solution_line_delta_from_previous": -6,
             "solution_char_delta_from_previous": -224,
+            "thought_line_delta_from_previous": 0
+          }
+        ]
+      },
+      {
+        "key": "2097",
+        "problem_id": 2097,
+        "title": "Valid Arrangement of Pairs",
+        "display_title": "2097. Valid Arrangement of Pairs",
+        "evolution_slug": "2097-valid-arrangement-of-pairs",
+        "evolution_url": "/leetcode/evolution/2097-valid-arrangement-of-pairs/",
+        "count": 2,
+        "first_date": "30.11.2024",
+        "last_date": "06.12.2026",
+        "first_sort_date": "2024-11-30",
+        "last_sort_date": "2026-12-06",
+        "span_days": 736,
+        "latest_page_url": "/leetcode/problem/2026-12-06-2097-valid-arrangement-of-pairs/",
+        "solution_line_delta": -14,
+        "solution_char_delta": -258,
+        "thought_line_delta": 0,
+        "solution_line_trend": "compressed",
+        "solution_char_trend": "compressed",
+        "thought_line_trend": "steady",
+        "best_solution": {
+          "slug": "2026-12-06-2097-valid-arrangement-of-pairs",
+          "date": "2026-12-06",
+          "display_date": "06.12.2026",
+          "year": "2026",
+          "display_title": "2097. Valid Arrangement of Pairs",
+          "difficulty": "hard",
+          "page_url": "/leetcode/problem/2026-12-06-2097-valid-arrangement-of-pairs/",
+          "problem_url": "https://leetcode.com/problems/valid-arrangement-of-pairs/solutions/8636429/kotlin-rust-by-samoylenkodmitry-yb7r/",
+          "image_url": "/assets/leetcode_daily_images/06.12.2026.webp",
+          "takeaway": "Walk all edges without lifting a finger",
+          "pattern_slugs": [
+            "graph",
+            "backtracking"
+          ],
+          "pattern_labels": [
+            "Graph",
+            "Backtracking"
+          ],
+          "languages": [
+            "kotlin",
+            "rust"
+          ],
+          "catalog_tags": [
+            "tiny",
+            "repeat"
+          ],
+          "solution_lines": 5,
+          "solution_chars": 328,
+          "solution_language": "kotlin",
+          "solution_line_bucket": "tiny",
+          "thought_lines": 0,
+          "thought_chars": 0,
+          "max_minute_marker": null,
+          "unsolved": false,
+          "almost_gave_up": false,
+          "attempt_number": 2,
+          "solution_line_percent": 26,
+          "thought_line_percent": 0,
+          "days_since_previous": 736,
+          "solution_line_delta_from_previous": -14,
+          "solution_char_delta_from_previous": -258,
+          "thought_line_delta_from_previous": 0
+        },
+        "largest_solution": {
+          "slug": "2024-11-30-2097-valid-arrangement-of-pairs",
+          "date": "2024-11-30",
+          "display_date": "30.11.2024",
+          "year": "2024",
+          "display_title": "2097. Valid Arrangement of Pairs",
+          "difficulty": "hard",
+          "page_url": "/leetcode/problem/2024-11-30-2097-valid-arrangement-of-pairs/",
+          "problem_url": "https://leetcode.com/problems/valid-arrangement-of-pairs/description/",
+          "image_url": "/assets/leetcode_daily_images/67e7dea3.webp",
+          "takeaway": "Hierholzer algorithm",
+          "pattern_slugs": [
+            "graph",
+            "backtracking"
+          ],
+          "pattern_labels": [
+            "Graph",
+            "Backtracking"
+          ],
+          "languages": [
+            "kotlin",
+            "rust"
+          ],
+          "catalog_tags": [
+            "standard",
+            "repeat"
+          ],
+          "solution_lines": 19,
+          "solution_chars": 586,
+          "solution_language": "kotlin",
+          "solution_line_bucket": "standard",
+          "thought_lines": 0,
+          "thought_chars": 0,
+          "max_minute_marker": null,
+          "unsolved": false,
+          "almost_gave_up": false,
+          "attempt_number": 1,
+          "solution_line_percent": 100,
+          "thought_line_percent": 0,
+          "days_since_previous": null,
+          "solution_line_delta_from_previous": null,
+          "solution_char_delta_from_previous": null,
+          "thought_line_delta_from_previous": null
+        },
+        "max_solution_lines": 19,
+        "max_thought_lines": 0,
+        "total_thought_lines": 0,
+        "stuck_count": 0,
+        "one_liner_count": 0,
+        "solved_after_stuck": false,
+        "entries": [
+          {
+            "slug": "2024-11-30-2097-valid-arrangement-of-pairs",
+            "date": "2024-11-30",
+            "display_date": "30.11.2024",
+            "year": "2024",
+            "display_title": "2097. Valid Arrangement of Pairs",
+            "difficulty": "hard",
+            "page_url": "/leetcode/problem/2024-11-30-2097-valid-arrangement-of-pairs/",
+            "problem_url": "https://leetcode.com/problems/valid-arrangement-of-pairs/description/",
+            "image_url": "/assets/leetcode_daily_images/67e7dea3.webp",
+            "takeaway": "Hierholzer algorithm",
+            "pattern_slugs": [
+              "graph",
+              "backtracking"
+            ],
+            "pattern_labels": [
+              "Graph",
+              "Backtracking"
+            ],
+            "languages": [
+              "kotlin",
+              "rust"
+            ],
+            "catalog_tags": [
+              "standard",
+              "repeat"
+            ],
+            "solution_lines": 19,
+            "solution_chars": 586,
+            "solution_language": "kotlin",
+            "solution_line_bucket": "standard",
+            "thought_lines": 0,
+            "thought_chars": 0,
+            "max_minute_marker": null,
+            "unsolved": false,
+            "almost_gave_up": false,
+            "attempt_number": 1,
+            "solution_line_percent": 100,
+            "thought_line_percent": 0,
+            "days_since_previous": null,
+            "solution_line_delta_from_previous": null,
+            "solution_char_delta_from_previous": null,
+            "thought_line_delta_from_previous": null
+          },
+          {
+            "slug": "2026-12-06-2097-valid-arrangement-of-pairs",
+            "date": "2026-12-06",
+            "display_date": "06.12.2026",
+            "year": "2026",
+            "display_title": "2097. Valid Arrangement of Pairs",
+            "difficulty": "hard",
+            "page_url": "/leetcode/problem/2026-12-06-2097-valid-arrangement-of-pairs/",
+            "problem_url": "https://leetcode.com/problems/valid-arrangement-of-pairs/solutions/8636429/kotlin-rust-by-samoylenkodmitry-yb7r/",
+            "image_url": "/assets/leetcode_daily_images/06.12.2026.webp",
+            "takeaway": "Walk all edges without lifting a finger",
+            "pattern_slugs": [
+              "graph",
+              "backtracking"
+            ],
+            "pattern_labels": [
+              "Graph",
+              "Backtracking"
+            ],
+            "languages": [
+              "kotlin",
+              "rust"
+            ],
+            "catalog_tags": [
+              "tiny",
+              "repeat"
+            ],
+            "solution_lines": 5,
+            "solution_chars": 328,
+            "solution_language": "kotlin",
+            "solution_line_bucket": "tiny",
+            "thought_lines": 0,
+            "thought_chars": 0,
+            "max_minute_marker": null,
+            "unsolved": false,
+            "almost_gave_up": false,
+            "attempt_number": 2,
+            "solution_line_percent": 26,
+            "thought_line_percent": 0,
+            "days_since_previous": 736,
+            "solution_line_delta_from_previous": -14,
+            "solution_char_delta_from_previous": -258,
             "thought_line_delta_from_previous": 0
           }
         ]
@@ -52306,7 +52511,7 @@
         "label": "Repeat Lab",
         "title": "Repeat Lab",
         "url": "/leetcode/collection/repeats/",
-        "count": 181,
+        "count": 182,
         "summary": "Problems solved on multiple dates, grouped into evolution timelines.",
         "metric_label": "problem timelines"
       },
@@ -52363,6 +52568,74 @@
     ]
   },
   "entries": [
+    {
+      "slug": "2026-12-06-2097-valid-arrangement-of-pairs",
+      "date": "2026-12-06",
+      "display_date": "06.12.2026",
+      "year": "2026",
+      "problem_id": 2097,
+      "title": "Valid Arrangement of Pairs",
+      "display_title": "2097. Valid Arrangement of Pairs",
+      "difficulty": "hard",
+      "pattern_slugs": [
+        "graph",
+        "backtracking"
+      ],
+      "pattern_labels": [
+        "Graph",
+        "Backtracking"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/valid-arrangement-of-pairs/solutions/8636429/kotlin-rust-by-samoylenkodmitry-yb7r/",
+      "kotlin_url": "https://leetcode.com/problems/valid-arrangement-of-pairs/solutions/8636429/kotlin-rust-by-samoylenkodmitry-yb7r/",
+      "rust_url": "https://leetcode.com/problems/valid-arrangement-of-pairs/solutions/8636429/kotlin-rust-by-samoylenkodmitry-yb7r/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/06122026-2097-valid-arrangement-of?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/peAKCFmz5P0",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1564",
+      "image_url": "/assets/leetcode_daily_images/06.12.2026.webp",
+      "takeaway": "Walk all edges without lifting a finger",
+      "metrics": {
+        "solution_lines": 5,
+        "solution_chars": 328,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "tiny",
+        "language_line_counts": {
+          "kotlin": 5,
+          "rust": 7
+        },
+        "language_char_counts": {
+          "kotlin": 328,
+          "rust": 408
+        },
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "minute_markers": [],
+        "max_minute_marker": null,
+        "deep_thinking": false,
+        "unsolved": false,
+        "almost_gave_up": false,
+        "one_liner": false
+      },
+      "catalog_tags": [
+        "tiny",
+        "repeat"
+      ],
+      "collection_links": [
+        {
+          "slug": "repeat",
+          "label": "Repeat Lab",
+          "url": "/leetcode/collection/repeats/",
+          "detail_label": "Evolution",
+          "detail_url": "/leetcode/evolution/2097-valid-arrangement-of-pairs/"
+        }
+      ],
+      "page_url": "/leetcode/problem/2026-12-06-2097-valid-arrangement-of-pairs/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2026-12-05-3561-resulting-string-after-adjacent-removals",
       "date": "2026-12-05",
@@ -147622,9 +147895,18 @@
         "one_liner": false
       },
       "catalog_tags": [
-        "standard"
+        "standard",
+        "repeat"
       ],
-      "collection_links": [],
+      "collection_links": [
+        {
+          "slug": "repeat",
+          "label": "Repeat Lab",
+          "url": "/leetcode/collection/repeats/",
+          "detail_label": "Evolution",
+          "detail_url": "/leetcode/evolution/2097-valid-arrangement-of-pairs/"
+        }
+      ],
       "page_url": "/leetcode/problem/2024-11-30-2097-valid-arrangement-of-pairs/",
       "raw_archive_url": "/2023/07/14/leetcode_daily.html",
       "ai": {
