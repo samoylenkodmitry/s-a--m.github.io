@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-06T10:11:49Z",
+  "generated_at": "2026-12-07T09:24:07Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1485,
-    "unique_problem_count": 1297,
+    "entry_count": 1486,
+    "unique_problem_count": 1298,
     "year_count": 5,
     "pattern_count": 25,
-    "rust_count": 1010,
+    "rust_count": 1011,
     "repeat_problem_count": 182,
     "repeated_entry_count": 370,
     "deep_thinking_count": 47,
     "unsolved_count": 109,
-    "one_liner_count": 144,
+    "one_liner_count": 145,
     "almost_gave_up_count": 72,
     "comeback_count": 8,
     "ai_analyzed_count": 1359
@@ -20,7 +20,7 @@
     {
       "value": "2026",
       "label": "2026",
-      "count": 329,
+      "count": 330,
       "url": "/leetcode/year/2026/"
     },
     {
@@ -52,13 +52,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1479,
+      "count": 1480,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1010,
+      "count": 1011,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -210,19 +210,19 @@
     {
       "slug": "implementation",
       "label": "Implementation",
-      "count": 219,
+      "count": 220,
       "url": "/leetcode/pattern/implementation/"
     }
   ],
   "insights": {
-    "unique_problem_count": 1297,
+    "unique_problem_count": 1298,
     "repeat_problem_count": 182,
     "repeated_entry_count": 370,
     "line_buckets": [
       {
         "slug": "one-liner",
         "label": "One-liners",
-        "count": 144
+        "count": 145
       },
       {
         "slug": "tiny",
@@ -47397,6 +47397,40 @@
         "almost_gave_up": false
       },
       {
+        "slug": "2026-12-07-2086-minimum-number-of-food-buckets-to-feed-the-hamsters",
+        "date": "2026-12-07",
+        "display_date": "07.12.2026",
+        "year": "2026",
+        "display_title": "2086. Minimum Number of Food Buckets to Feed the Hamsters",
+        "difficulty": "medium",
+        "page_url": "/leetcode/problem/2026-12-07-2086-minimum-number-of-food-buckets-to-feed-the-hamsters/",
+        "problem_url": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/solutions/8637503/kotlin-rust-by-samoylenkodmitry-4s8r/",
+        "image_url": "/assets/leetcode_daily_images/07.12.2026.webp",
+        "takeaway": "Feed H with dots, H.H shared",
+        "pattern_slugs": [
+          "implementation"
+        ],
+        "pattern_labels": [
+          "Implementation"
+        ],
+        "languages": [
+          "kotlin",
+          "rust"
+        ],
+        "catalog_tags": [
+          "one-liner"
+        ],
+        "solution_lines": 2,
+        "solution_chars": 91,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "one-liner",
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "max_minute_marker": null,
+        "unsolved": false,
+        "almost_gave_up": false
+      },
+      {
         "slug": "2025-04-09-3375-minimum-operations-to-make-array-values-equal-to-k",
         "date": "2025-04-09",
         "display_date": "09.04.2025",
@@ -52561,13 +52595,76 @@
         "label": "Small Code",
         "title": "One-Liner Gallery",
         "url": "/leetcode/collection/one-liners/",
-        "count": 144,
+        "count": 145,
         "summary": "Problems whose shortest Kotlin or Rust solution is two nonblank lines or less.",
         "metric_label": "tiny solutions"
       }
     ]
   },
   "entries": [
+    {
+      "slug": "2026-12-07-2086-minimum-number-of-food-buckets-to-feed-the-hamsters",
+      "date": "2026-12-07",
+      "display_date": "07.12.2026",
+      "year": "2026",
+      "problem_id": 2086,
+      "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+      "display_title": "2086. Minimum Number of Food Buckets to Feed the Hamsters",
+      "difficulty": "medium",
+      "pattern_slugs": [
+        "implementation"
+      ],
+      "pattern_labels": [
+        "Implementation"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/solutions/8637503/kotlin-rust-by-samoylenkodmitry-4s8r/",
+      "kotlin_url": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/solutions/8637503/kotlin-rust-by-samoylenkodmitry-4s8r/",
+      "rust_url": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/solutions/8637503/kotlin-rust-by-samoylenkodmitry-4s8r/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/07122026-2086-minimum-number-of-food?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/8Ny4DijyNKQ",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1565",
+      "image_url": "/assets/leetcode_daily_images/07.12.2026.webp",
+      "takeaway": "Feed H with dots, H.H shared",
+      "metrics": {
+        "solution_lines": 2,
+        "solution_chars": 91,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "one-liner",
+        "language_line_counts": {
+          "kotlin": 2,
+          "rust": 3
+        },
+        "language_char_counts": {
+          "kotlin": 91,
+          "rust": 144
+        },
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "minute_markers": [],
+        "max_minute_marker": null,
+        "deep_thinking": false,
+        "unsolved": false,
+        "almost_gave_up": false,
+        "one_liner": true
+      },
+      "catalog_tags": [
+        "one-liner"
+      ],
+      "collection_links": [
+        {
+          "slug": "one-liner",
+          "label": "One-Liners",
+          "url": "/leetcode/collection/one-liners/"
+        }
+      ],
+      "page_url": "/leetcode/problem/2026-12-07-2086-minimum-number-of-food-buckets-to-feed-the-hamsters/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2026-12-06-2097-valid-arrangement-of-pairs",
       "date": "2026-12-06",
