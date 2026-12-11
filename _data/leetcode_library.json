@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T07:40:59Z",
+  "generated_at": "2026-12-11T10:53:30Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1489,
-    "unique_problem_count": 1300,
+    "entry_count": 1490,
+    "unique_problem_count": 1301,
     "year_count": 5,
     "pattern_count": 25,
-    "rust_count": 1014,
+    "rust_count": 1015,
     "repeat_problem_count": 183,
     "repeated_entry_count": 372,
     "deep_thinking_count": 47,
@@ -20,7 +20,7 @@
     {
       "value": "2026",
       "label": "2026",
-      "count": 333,
+      "count": 334,
       "url": "/leetcode/year/2026/"
     },
     {
@@ -52,13 +52,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1483,
+      "count": 1484,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1014,
+      "count": 1015,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -210,12 +210,12 @@
     {
       "slug": "implementation",
       "label": "Implementation",
-      "count": 221,
+      "count": 222,
       "url": "/leetcode/pattern/implementation/"
     }
   ],
   "insights": {
-    "unique_problem_count": 1300,
+    "unique_problem_count": 1301,
     "repeat_problem_count": 183,
     "repeated_entry_count": 372,
     "line_buckets": [
@@ -227,7 +227,7 @@
       {
         "slug": "tiny",
         "label": "Tiny",
-        "count": 458
+        "count": 459
       },
       {
         "slug": "compact",
@@ -52831,6 +52831,63 @@
     ]
   },
   "entries": [
+    {
+      "slug": "2026-12-11-3983-subsequence-after-one-replacement",
+      "date": "2026-12-11",
+      "display_date": "11.12.2026",
+      "year": "2026",
+      "problem_id": 3983,
+      "title": "Subsequence After One Replacement",
+      "display_title": "3983. Subsequence After One Replacement",
+      "difficulty": "medium",
+      "pattern_slugs": [
+        "implementation"
+      ],
+      "pattern_labels": [
+        "Implementation"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/subsequence-after-one-replacement/solutions/8643072/kotlin-rust-by-samoylenkodmitry-voo0/",
+      "kotlin_url": "https://leetcode.com/problems/subsequence-after-one-replacement/solutions/8643072/kotlin-rust-by-samoylenkodmitry-voo0/",
+      "rust_url": "https://leetcode.com/problems/subsequence-after-one-replacement/solutions/8643072/kotlin-rust-by-samoylenkodmitry-voo0/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/11122026-3983-subsequence-after-one?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/dTKo1gEC_DU",
+      "telegram_url": null,
+      "image_url": "/assets/leetcode_daily_images/11.12.2026.webp",
+      "takeaway": "Can match subsequence after at most 1 change",
+      "metrics": {
+        "solution_lines": 4,
+        "solution_chars": 188,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "tiny",
+        "language_line_counts": {
+          "kotlin": 4,
+          "rust": 4
+        },
+        "language_char_counts": {
+          "kotlin": 188,
+          "rust": 192
+        },
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "minute_markers": [],
+        "max_minute_marker": null,
+        "deep_thinking": false,
+        "unsolved": false,
+        "almost_gave_up": false,
+        "one_liner": false
+      },
+      "catalog_tags": [
+        "tiny"
+      ],
+      "collection_links": [],
+      "page_url": "/leetcode/problem/2026-12-11-3983-subsequence-after-one-replacement/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2026-12-10-2295-replace-elements-in-an-array",
       "date": "2026-12-10",
