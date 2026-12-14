@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T10:04:13Z",
+  "generated_at": "2026-12-14T09:53:21Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1492,
-    "unique_problem_count": 1303,
+    "entry_count": 1493,
+    "unique_problem_count": 1304,
     "year_count": 5,
     "pattern_count": 25,
-    "rust_count": 1017,
+    "rust_count": 1018,
     "repeat_problem_count": 183,
     "repeated_entry_count": 372,
     "deep_thinking_count": 47,
@@ -20,7 +20,7 @@
     {
       "value": "2026",
       "label": "2026",
-      "count": 336,
+      "count": 337,
       "url": "/leetcode/year/2026/"
     },
     {
@@ -52,13 +52,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1486,
+      "count": 1487,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1017,
+      "count": 1018,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -66,7 +66,7 @@
     {
       "slug": "array",
       "label": "Array",
-      "count": 425,
+      "count": 426,
       "url": "/leetcode/pattern/array/"
     },
     {
@@ -215,7 +215,7 @@
     }
   ],
   "insights": {
-    "unique_problem_count": 1303,
+    "unique_problem_count": 1304,
     "repeat_problem_count": 183,
     "repeated_entry_count": 372,
     "line_buckets": [
@@ -227,7 +227,7 @@
       {
         "slug": "tiny",
         "label": "Tiny",
-        "count": 459
+        "count": 460
       },
       {
         "slug": "compact",
@@ -52901,6 +52901,63 @@
     ]
   },
   "entries": [
+    {
+      "slug": "2026-12-14-2088-count-fertile-pyramids-in-a-land",
+      "date": "2026-12-14",
+      "display_date": "14.12.2026",
+      "year": "2026",
+      "problem_id": 2088,
+      "title": "Count Fertile Pyramids in a Land",
+      "display_title": "2088. Count Fertile Pyramids in a Land",
+      "difficulty": "hard",
+      "pattern_slugs": [
+        "array"
+      ],
+      "pattern_labels": [
+        "Array"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/solutions/8646808/kotlin-rust-by-samoylenkodmitry-62qz/",
+      "kotlin_url": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/solutions/8646808/kotlin-rust-by-samoylenkodmitry-62qz/",
+      "rust_url": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/solutions/8646808/kotlin-rust-by-samoylenkodmitry-62qz/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/14122026-2088-count-fertile-pyramids?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/EBpUx6PjLAU",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1572",
+      "image_url": "/assets/leetcode_daily_images/14.12.2026.webp",
+      "takeaway": "Pyramids in 01 matrix",
+      "metrics": {
+        "solution_lines": 3,
+        "solution_chars": 199,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "tiny",
+        "language_line_counts": {
+          "kotlin": 3,
+          "rust": 5
+        },
+        "language_char_counts": {
+          "kotlin": 199,
+          "rust": 215
+        },
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "minute_markers": [],
+        "max_minute_marker": null,
+        "deep_thinking": false,
+        "unsolved": false,
+        "almost_gave_up": false,
+        "one_liner": false
+      },
+      "catalog_tags": [
+        "tiny"
+      ],
+      "collection_links": [],
+      "page_url": "/leetcode/problem/2026-12-14-2088-count-fertile-pyramids-in-a-land/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2026-12-13-1844-replace-all-digits-with-characters",
       "date": "2026-12-13",
