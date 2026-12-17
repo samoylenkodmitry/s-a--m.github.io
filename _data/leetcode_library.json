@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-16T09:54:33Z",
+  "generated_at": "2026-12-17T11:52:37Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1495,
-    "unique_problem_count": 1305,
+    "entry_count": 1496,
+    "unique_problem_count": 1306,
     "year_count": 5,
     "pattern_count": 25,
-    "rust_count": 1020,
+    "rust_count": 1021,
     "repeat_problem_count": 184,
     "repeated_entry_count": 374,
     "deep_thinking_count": 47,
     "unsolved_count": 109,
     "one_liner_count": 148,
-    "almost_gave_up_count": 72,
+    "almost_gave_up_count": 73,
     "comeback_count": 8,
     "ai_analyzed_count": 1359
   },
@@ -20,7 +20,7 @@
     {
       "value": "2026",
       "label": "2026",
-      "count": 339,
+      "count": 340,
       "url": "/leetcode/year/2026/"
     },
     {
@@ -52,13 +52,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1489,
+      "count": 1490,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1020,
+      "count": 1021,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -210,12 +210,12 @@
     {
       "slug": "implementation",
       "label": "Implementation",
-      "count": 224,
+      "count": 225,
       "url": "/leetcode/pattern/implementation/"
     }
   ],
   "insights": {
-    "unique_problem_count": 1305,
+    "unique_problem_count": 1306,
     "repeat_problem_count": 184,
     "repeated_entry_count": 374,
     "line_buckets": [
@@ -232,7 +232,7 @@
       {
         "slug": "compact",
         "label": "Compact",
-        "count": 500
+        "count": 501
       },
       {
         "slug": "standard",
@@ -51240,6 +51240,41 @@
         "almost_gave_up": true
       },
       {
+        "slug": "2026-12-17-3872-longest-arithmetic-sequence-after-changing-at-most-one-element",
+        "date": "2026-12-17",
+        "display_date": "17.12.2026",
+        "year": "2026",
+        "display_title": "3872. Longest Arithmetic Sequence After Changing At Most One Element",
+        "difficulty": "medium",
+        "page_url": "/leetcode/problem/2026-12-17-3872-longest-arithmetic-sequence-after-changing-at-most-one-element/",
+        "problem_url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/solutions/8651402/kotlin-rust-by-samoylenkodmitry-7t2d/",
+        "image_url": "/assets/leetcode_daily_images/17.12.2026.webp",
+        "takeaway": "Max equal diff subarray after one change",
+        "pattern_slugs": [
+          "implementation"
+        ],
+        "pattern_labels": [
+          "Implementation"
+        ],
+        "languages": [
+          "kotlin",
+          "rust"
+        ],
+        "catalog_tags": [
+          "compact",
+          "almost-gave-up"
+        ],
+        "solution_lines": 10,
+        "solution_chars": 448,
+        "solution_language": "rust",
+        "solution_line_bucket": "compact",
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "max_minute_marker": 60,
+        "unsolved": false,
+        "almost_gave_up": true
+      },
+      {
         "slug": "2024-05-19-3068-find-the-maximum-sum-of-node-values",
         "date": "2024-05-19",
         "display_date": "19.05.2024",
@@ -53085,7 +53120,7 @@
         "label": "Pressure Log",
         "title": "Almost Gave Up",
         "url": "/leetcode/collection/almost-gave-up/",
-        "count": 72,
+        "count": 73,
         "summary": "Entries with minute markers near the stopping point, hints, wrong answers, or explicit timeboxing.",
         "metric_label": "timeboxed struggles"
       },
@@ -53102,6 +53137,72 @@
     ]
   },
   "entries": [
+    {
+      "slug": "2026-12-17-3872-longest-arithmetic-sequence-after-changing-at-most-one-element",
+      "date": "2026-12-17",
+      "display_date": "17.12.2026",
+      "year": "2026",
+      "problem_id": 3872,
+      "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+      "display_title": "3872. Longest Arithmetic Sequence After Changing At Most One Element",
+      "difficulty": "medium",
+      "pattern_slugs": [
+        "implementation"
+      ],
+      "pattern_labels": [
+        "Implementation"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/solutions/8651402/kotlin-rust-by-samoylenkodmitry-7t2d/",
+      "kotlin_url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/solutions/8651402/kotlin-rust-by-samoylenkodmitry-7t2d/",
+      "rust_url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/solutions/8651402/kotlin-rust-by-samoylenkodmitry-7t2d/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/17122026-3872-longest-arithmetic?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/9UL_jVCT_pA",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1575",
+      "image_url": "/assets/leetcode_daily_images/17.12.2026.webp",
+      "takeaway": "Max equal diff subarray after one change",
+      "metrics": {
+        "solution_lines": 10,
+        "solution_chars": 448,
+        "solution_language": "rust",
+        "solution_line_bucket": "compact",
+        "language_line_counts": {
+          "kotlin": 10,
+          "rust": 10
+        },
+        "language_char_counts": {
+          "kotlin": 451,
+          "rust": 448
+        },
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "minute_markers": [
+          60
+        ],
+        "max_minute_marker": 60,
+        "deep_thinking": false,
+        "unsolved": false,
+        "almost_gave_up": true,
+        "one_liner": false
+      },
+      "catalog_tags": [
+        "compact",
+        "almost-gave-up"
+      ],
+      "collection_links": [
+        {
+          "slug": "almost-gave-up",
+          "label": "Almost Gave Up",
+          "url": "/leetcode/collection/almost-gave-up/"
+        }
+      ],
+      "page_url": "/leetcode/problem/2026-12-17-3872-longest-arithmetic-sequence-after-changing-at-most-one-element/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2026-12-16-3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element",
       "date": "2026-12-16",
