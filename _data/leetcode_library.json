@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T10:28:08Z",
+  "generated_at": "2026-12-19T10:40:02Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1497,
-    "unique_problem_count": 1307,
+    "entry_count": 1498,
+    "unique_problem_count": 1308,
     "year_count": 5,
     "pattern_count": 25,
-    "rust_count": 1022,
+    "rust_count": 1023,
     "repeat_problem_count": 184,
     "repeated_entry_count": 374,
     "deep_thinking_count": 47,
     "unsolved_count": 109,
-    "one_liner_count": 148,
+    "one_liner_count": 149,
     "almost_gave_up_count": 73,
     "comeback_count": 8,
     "ai_analyzed_count": 1359
@@ -20,7 +20,7 @@
     {
       "value": "2026",
       "label": "2026",
-      "count": 341,
+      "count": 342,
       "url": "/leetcode/year/2026/"
     },
     {
@@ -52,13 +52,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1491,
+      "count": 1492,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1022,
+      "count": 1023,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -66,7 +66,7 @@
     {
       "slug": "array",
       "label": "Array",
-      "count": 428,
+      "count": 429,
       "url": "/leetcode/pattern/array/"
     },
     {
@@ -78,7 +78,7 @@
     {
       "slug": "string",
       "label": "String",
-      "count": 239,
+      "count": 240,
       "url": "/leetcode/pattern/string/"
     },
     {
@@ -215,14 +215,14 @@
     }
   ],
   "insights": {
-    "unique_problem_count": 1307,
+    "unique_problem_count": 1308,
     "repeat_problem_count": 184,
     "repeated_entry_count": 374,
     "line_buckets": [
       {
         "slug": "one-liner",
         "label": "One-liners",
-        "count": 148
+        "count": 149
       },
       {
         "slug": "tiny",
@@ -46895,6 +46895,42 @@
         "almost_gave_up": false
       },
       {
+        "slug": "2026-12-19-1961-check-if-string-is-a-prefix-of-array",
+        "date": "2026-12-19",
+        "display_date": "19.12.2026",
+        "year": "2026",
+        "display_title": "1961. Check If String Is a Prefix of Array",
+        "difficulty": "easy",
+        "page_url": "/leetcode/problem/2026-12-19-1961-check-if-string-is-a-prefix-of-array/",
+        "problem_url": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/solutions/8653522/kotlin-rust-by-samoylenkodmitry-eerr/",
+        "image_url": "/assets/leetcode_daily_images/19.12.2026.webp",
+        "takeaway": "Can s be constructed from prefix concatenation",
+        "pattern_slugs": [
+          "string",
+          "array"
+        ],
+        "pattern_labels": [
+          "String",
+          "Array"
+        ],
+        "languages": [
+          "kotlin",
+          "rust"
+        ],
+        "catalog_tags": [
+          "one-liner"
+        ],
+        "solution_lines": 2,
+        "solution_chars": 79,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "one-liner",
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "max_minute_marker": null,
+        "unsolved": false,
+        "almost_gave_up": false
+      },
+      {
         "slug": "2025-02-02-1752-check-if-array-is-sorted-and-rotated",
         "date": "2025-02-02",
         "display_date": "02.02.2025",
@@ -53130,13 +53166,78 @@
         "label": "Small Code",
         "title": "One-Liner Gallery",
         "url": "/leetcode/collection/one-liners/",
-        "count": 148,
+        "count": 149,
         "summary": "Problems whose shortest Kotlin or Rust solution is two nonblank lines or less.",
         "metric_label": "tiny solutions"
       }
     ]
   },
   "entries": [
+    {
+      "slug": "2026-12-19-1961-check-if-string-is-a-prefix-of-array",
+      "date": "2026-12-19",
+      "display_date": "19.12.2026",
+      "year": "2026",
+      "problem_id": 1961,
+      "title": "Check If String Is a Prefix of Array",
+      "display_title": "1961. Check If String Is a Prefix of Array",
+      "difficulty": "easy",
+      "pattern_slugs": [
+        "string",
+        "array"
+      ],
+      "pattern_labels": [
+        "String",
+        "Array"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/solutions/8653522/kotlin-rust-by-samoylenkodmitry-eerr/",
+      "kotlin_url": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/solutions/8653522/kotlin-rust-by-samoylenkodmitry-eerr/",
+      "rust_url": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/solutions/8653522/kotlin-rust-by-samoylenkodmitry-eerr/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/19122026-1961-check-if-string-is?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/vH9FtgZJ0Fw",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1577",
+      "image_url": "/assets/leetcode_daily_images/19.12.2026.webp",
+      "takeaway": "Can s be constructed from prefix concatenation",
+      "metrics": {
+        "solution_lines": 2,
+        "solution_chars": 79,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "one-liner",
+        "language_line_counts": {
+          "kotlin": 2,
+          "rust": 3
+        },
+        "language_char_counts": {
+          "kotlin": 79,
+          "rust": 101
+        },
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "minute_markers": [],
+        "max_minute_marker": null,
+        "deep_thinking": false,
+        "unsolved": false,
+        "almost_gave_up": false,
+        "one_liner": true
+      },
+      "catalog_tags": [
+        "one-liner"
+      ],
+      "collection_links": [
+        {
+          "slug": "one-liner",
+          "label": "One-Liners",
+          "url": "/leetcode/collection/one-liners/"
+        }
+      ],
+      "page_url": "/leetcode/problem/2026-12-19-1961-check-if-string-is-a-prefix-of-array/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2026-12-18-3500-minimum-cost-to-divide-array-into-subarrays",
       "date": "2026-12-18",
