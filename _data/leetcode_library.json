@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T10:40:02Z",
+  "generated_at": "2026-12-20T11:33:58Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1498,
-    "unique_problem_count": 1308,
+    "entry_count": 1499,
+    "unique_problem_count": 1309,
     "year_count": 5,
     "pattern_count": 25,
-    "rust_count": 1023,
+    "rust_count": 1024,
     "repeat_problem_count": 184,
     "repeated_entry_count": 374,
     "deep_thinking_count": 47,
@@ -20,7 +20,7 @@
     {
       "value": "2026",
       "label": "2026",
-      "count": 342,
+      "count": 343,
       "url": "/leetcode/year/2026/"
     },
     {
@@ -52,13 +52,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1492,
+      "count": 1493,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1023,
+      "count": 1024,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -210,12 +210,12 @@
     {
       "slug": "implementation",
       "label": "Implementation",
-      "count": 225,
+      "count": 226,
       "url": "/leetcode/pattern/implementation/"
     }
   ],
   "insights": {
-    "unique_problem_count": 1308,
+    "unique_problem_count": 1309,
     "repeat_problem_count": 184,
     "repeated_entry_count": 374,
     "line_buckets": [
@@ -227,7 +227,7 @@
       {
         "slug": "tiny",
         "label": "Tiny",
-        "count": 461
+        "count": 462
       },
       {
         "slug": "compact",
@@ -53173,6 +53173,63 @@
     ]
   },
   "entries": [
+    {
+      "slug": "2026-12-20-2104-sum-of-subarray-ranges",
+      "date": "2026-12-20",
+      "display_date": "20.12.2026",
+      "year": "2026",
+      "problem_id": 2104,
+      "title": "Sum of Subarray Ranges",
+      "display_title": "2104. Sum of Subarray Ranges",
+      "difficulty": "medium",
+      "pattern_slugs": [
+        "implementation"
+      ],
+      "pattern_labels": [
+        "Implementation"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/sum-of-subarray-ranges/solutions/8654883/kotlin-rust-by-samoylenkodmitry-y7u2/",
+      "kotlin_url": "https://leetcode.com/problems/sum-of-subarray-ranges/solutions/8654883/kotlin-rust-by-samoylenkodmitry-y7u2/",
+      "rust_url": "https://leetcode.com/problems/sum-of-subarray-ranges/solutions/8654883/kotlin-rust-by-samoylenkodmitry-y7u2/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/20122026-2104-sum-of-subarray-ranges?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/QRvMcsiHgXg",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1578",
+      "image_url": "/assets/leetcode_daily_images/20.12.2026.webp",
+      "takeaway": "Sum all subarrays max-min",
+      "metrics": {
+        "solution_lines": 3,
+        "solution_chars": 127,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "tiny",
+        "language_line_counts": {
+          "kotlin": 3,
+          "rust": 4
+        },
+        "language_char_counts": {
+          "kotlin": 127,
+          "rust": 169
+        },
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "minute_markers": [],
+        "max_minute_marker": null,
+        "deep_thinking": false,
+        "unsolved": false,
+        "almost_gave_up": false,
+        "one_liner": false
+      },
+      "catalog_tags": [
+        "tiny"
+      ],
+      "collection_links": [],
+      "page_url": "/leetcode/problem/2026-12-20-2104-sum-of-subarray-ranges/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2026-12-19-1961-check-if-string-is-a-prefix-of-array",
       "date": "2026-12-19",
