@@ -21,6 +21,51 @@ You can join me and discuss in the Telegram channel [https://t.me/leetcode_daily
 * eth 0x5be6942374cd8807298ab333c1deae8d4c706791
 * ton UQBIarvcuSJv-vLN0wzaKJy6hq6_4fWO_BiQsWSOmzqlR1HR
 
+# 22.12.2026
+[3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/solutions/8657174/kotlin-rust-by-samoylenkodmitry-mzkd/) easy
+[substack](https://dmitriisamoilenko.substack.com/p/22122026-3545-minimum-deletions-for?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true)
+[youtube](https://youtu.be/uoNnWhMNLuI)
+
+https://dmitrysamoylenko.com/leetcode/
+
+![22.12.2026.webp](/assets/leetcode_daily_images/22.12.2026.webp)
+#### Join me on Telegram
+
+https://t.me/leetcode_daily_unstoppable/1580
+
+#### Problem TLDR
+
+Min removals to make at most k uniq in s
+
+#### Intuition
+
+Sort by frequencies and remove the least
+
+#### Approach
+
+* Kotlin: groupBy
+* Rust: k_largest
+
+#### Complexity
+
+- Time complexity:
+$$O(nlogn)$$
+
+- Space complexity:
+$$O(n)$$
+
+#### Code
+
+```kotlin
+    fun minDeletion(s: String, k: Int)=
+    -s.groupBy{it}.map{-it.value.size}.sorted().drop(k).sum()
+```
+```rust
+    pub fn min_deletion(s: String, k: i32) -> i32 {
+        (s.len()-usize::sum(s.bytes().counts().values().k_largest(k as _)))as _
+    }
+```
+
 # 21.12.2026
 [2060. Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/solutions/8656022/kotlin-rust-by-samoylenkodmitry-uwbn/) hard
 [substack](https://dmitriisamoilenko.substack.com/p/21122026-2060-check-if-an-original?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true)
