@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-22T09:05:38Z",
+  "generated_at": "2026-12-23T10:25:50Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1501,
-    "unique_problem_count": 1311,
+    "entry_count": 1502,
+    "unique_problem_count": 1312,
     "year_count": 5,
     "pattern_count": 25,
-    "rust_count": 1026,
+    "rust_count": 1027,
     "repeat_problem_count": 184,
     "repeated_entry_count": 374,
     "deep_thinking_count": 47,
     "unsolved_count": 109,
-    "one_liner_count": 150,
+    "one_liner_count": 151,
     "almost_gave_up_count": 73,
     "comeback_count": 8,
     "ai_analyzed_count": 1359
@@ -20,7 +20,7 @@
     {
       "value": "2026",
       "label": "2026",
-      "count": 345,
+      "count": 346,
       "url": "/leetcode/year/2026/"
     },
     {
@@ -52,13 +52,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1495,
+      "count": 1496,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1026,
+      "count": 1027,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -78,7 +78,7 @@
     {
       "slug": "string",
       "label": "String",
-      "count": 240,
+      "count": 241,
       "url": "/leetcode/pattern/string/"
     },
     {
@@ -215,14 +215,14 @@
     }
   ],
   "insights": {
-    "unique_problem_count": 1311,
+    "unique_problem_count": 1312,
     "repeat_problem_count": 184,
     "repeated_entry_count": 374,
     "line_buckets": [
       {
         "slug": "one-liner",
         "label": "One-liners",
-        "count": 150
+        "count": 151
       },
       {
         "slug": "tiny",
@@ -48181,6 +48181,40 @@
         "almost_gave_up": false
       },
       {
+        "slug": "2026-12-23-2262-total-appeal-of-a-string",
+        "date": "2026-12-23",
+        "display_date": "23.12.2026",
+        "year": "2026",
+        "display_title": "2262. Total Appeal of A String",
+        "difficulty": "hard",
+        "page_url": "/leetcode/problem/2026-12-23-2262-total-appeal-of-a-string/",
+        "problem_url": "https://leetcode.com/problems/total-appeal-of-a-string/solutions/8658507/kotlin-rust-by-samoylenkodmitry-ctz9/",
+        "image_url": "/assets/leetcode_daily_images/23.12.2026.webp",
+        "takeaway": "Uniq chars of all substrings",
+        "pattern_slugs": [
+          "string"
+        ],
+        "pattern_labels": [
+          "String"
+        ],
+        "languages": [
+          "kotlin",
+          "rust"
+        ],
+        "catalog_tags": [
+          "one-liner"
+        ],
+        "solution_lines": 2,
+        "solution_chars": 94,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "one-liner",
+        "thought_lines": 12,
+        "thought_chars": 189,
+        "max_minute_marker": null,
+        "unsolved": false,
+        "almost_gave_up": false
+      },
+      {
         "slug": "2024-02-05-387-first-unique-character-in-a-string",
         "date": "2024-02-05",
         "display_date": "05.02.2024",
@@ -53200,13 +53234,76 @@
         "label": "Small Code",
         "title": "One-Liner Gallery",
         "url": "/leetcode/collection/one-liners/",
-        "count": 150,
+        "count": 151,
         "summary": "Problems whose shortest Kotlin or Rust solution is two nonblank lines or less.",
         "metric_label": "tiny solutions"
       }
     ]
   },
   "entries": [
+    {
+      "slug": "2026-12-23-2262-total-appeal-of-a-string",
+      "date": "2026-12-23",
+      "display_date": "23.12.2026",
+      "year": "2026",
+      "problem_id": 2262,
+      "title": "Total Appeal of A String",
+      "display_title": "2262. Total Appeal of A String",
+      "difficulty": "hard",
+      "pattern_slugs": [
+        "string"
+      ],
+      "pattern_labels": [
+        "String"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/total-appeal-of-a-string/solutions/8658507/kotlin-rust-by-samoylenkodmitry-ctz9/",
+      "kotlin_url": "https://leetcode.com/problems/total-appeal-of-a-string/solutions/8658507/kotlin-rust-by-samoylenkodmitry-ctz9/",
+      "rust_url": "https://leetcode.com/problems/total-appeal-of-a-string/solutions/8658507/kotlin-rust-by-samoylenkodmitry-ctz9/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/23122026-2262-total-appeal-of-a-string?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/5olKxRA3shY",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1581",
+      "image_url": "/assets/leetcode_daily_images/23.12.2026.webp",
+      "takeaway": "Uniq chars of all substrings",
+      "metrics": {
+        "solution_lines": 2,
+        "solution_chars": 94,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "one-liner",
+        "language_line_counts": {
+          "kotlin": 2,
+          "rust": 3
+        },
+        "language_char_counts": {
+          "kotlin": 94,
+          "rust": 144
+        },
+        "thought_lines": 12,
+        "thought_chars": 189,
+        "minute_markers": [],
+        "max_minute_marker": null,
+        "deep_thinking": false,
+        "unsolved": false,
+        "almost_gave_up": false,
+        "one_liner": true
+      },
+      "catalog_tags": [
+        "one-liner"
+      ],
+      "collection_links": [
+        {
+          "slug": "one-liner",
+          "label": "One-Liners",
+          "url": "/leetcode/collection/one-liners/"
+        }
+      ],
+      "page_url": "/leetcode/problem/2026-12-23-2262-total-appeal-of-a-string/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2026-12-22-3545-minimum-deletions-for-at-most-k-distinct-characters",
       "date": "2026-12-22",
