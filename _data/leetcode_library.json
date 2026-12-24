@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-23T10:25:50Z",
+  "generated_at": "2026-12-24T12:14:08Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1502,
+    "entry_count": 1503,
     "unique_problem_count": 1312,
     "year_count": 5,
     "pattern_count": 25,
-    "rust_count": 1027,
-    "repeat_problem_count": 184,
-    "repeated_entry_count": 374,
+    "rust_count": 1028,
+    "repeat_problem_count": 185,
+    "repeated_entry_count": 376,
     "deep_thinking_count": 47,
     "unsolved_count": 109,
-    "one_liner_count": 151,
+    "one_liner_count": 152,
     "almost_gave_up_count": 73,
     "comeback_count": 8,
     "ai_analyzed_count": 1359
@@ -20,7 +20,7 @@
     {
       "value": "2026",
       "label": "2026",
-      "count": 346,
+      "count": 347,
       "url": "/leetcode/year/2026/"
     },
     {
@@ -52,13 +52,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1496,
+      "count": 1497,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1027,
+      "count": 1028,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -120,7 +120,7 @@
     {
       "slug": "bit-manipulation",
       "label": "Bit Manipulation",
-      "count": 88,
+      "count": 89,
       "url": "/leetcode/pattern/bit-manipulation/"
     },
     {
@@ -216,13 +216,13 @@
   ],
   "insights": {
     "unique_problem_count": 1312,
-    "repeat_problem_count": 184,
-    "repeated_entry_count": 374,
+    "repeat_problem_count": 185,
+    "repeated_entry_count": 376,
     "line_buckets": [
       {
         "slug": "one-liner",
         "label": "One-liners",
-        "count": 151
+        "count": 152
       },
       {
         "slug": "tiny",
@@ -1712,6 +1712,201 @@
             "solution_line_delta_from_previous": -6,
             "solution_char_delta_from_previous": -224,
             "thought_line_delta_from_previous": 0
+          }
+        ]
+      },
+      {
+        "key": "319",
+        "problem_id": 319,
+        "title": "Bulb Switcher",
+        "display_title": "319. Bulb Switcher",
+        "evolution_slug": "319-bulb-switcher",
+        "evolution_url": "/leetcode/evolution/319-bulb-switcher/",
+        "count": 2,
+        "first_date": "27.04.2023",
+        "last_date": "24.12.2026",
+        "first_sort_date": "2023-04-27",
+        "last_sort_date": "2026-12-24",
+        "span_days": 1337,
+        "latest_page_url": "/leetcode/problem/2026-12-24-319-bulb-switcher/",
+        "solution_line_delta": -11,
+        "solution_char_delta": -128,
+        "thought_line_delta": 12,
+        "solution_line_trend": "compressed",
+        "solution_char_trend": "compressed",
+        "thought_line_trend": "expanded",
+        "best_solution": {
+          "slug": "2026-12-24-319-bulb-switcher",
+          "date": "2026-12-24",
+          "display_date": "24.12.2026",
+          "year": "2026",
+          "display_title": "319. Bulb Switcher",
+          "difficulty": "medium",
+          "page_url": "/leetcode/problem/2026-12-24-319-bulb-switcher/",
+          "problem_url": "https://leetcode.com/problems/bulb-switcher/solutions/8659932/kotlin-rust-by-samoylenkodmitry-rqek/",
+          "image_url": "/assets/leetcode_daily_images/24.12.2026.webp",
+          "takeaway": "Turned ON bulbs after toggling n rounds every i-th",
+          "pattern_slugs": [
+            "bit-manipulation"
+          ],
+          "pattern_labels": [
+            "Bit Manipulation"
+          ],
+          "languages": [
+            "kotlin",
+            "rust"
+          ],
+          "catalog_tags": [
+            "one-liner",
+            "repeat"
+          ],
+          "solution_lines": 1,
+          "solution_chars": 47,
+          "solution_language": "kotlin",
+          "solution_line_bucket": "one-liner",
+          "thought_lines": 12,
+          "thought_chars": 309,
+          "max_minute_marker": null,
+          "unsolved": false,
+          "almost_gave_up": false,
+          "attempt_number": 2,
+          "solution_line_percent": 8,
+          "thought_line_percent": 100,
+          "days_since_previous": 1337,
+          "solution_line_delta_from_previous": -11,
+          "solution_char_delta_from_previous": -128,
+          "thought_line_delta_from_previous": 12
+        },
+        "largest_solution": {
+          "slug": "2023-04-27-319-bulb-switcher",
+          "date": "2023-04-27",
+          "display_date": "27.04.2023",
+          "year": "2023",
+          "display_title": "319. Bulb Switcher",
+          "difficulty": "medium",
+          "page_url": "/leetcode/problem/2023-04-27-319-bulb-switcher/",
+          "problem_url": "https://leetcode.com/problems/bulb-switcher/description/",
+          "image_url": null,
+          "takeaway": "Use found law and write the code.",
+          "pattern_slugs": [
+            "intervals"
+          ],
+          "pattern_labels": [
+            "Intervals"
+          ],
+          "languages": [
+            "kotlin"
+          ],
+          "catalog_tags": [
+            "compact",
+            "repeat"
+          ],
+          "solution_lines": 12,
+          "solution_chars": 175,
+          "solution_language": "kotlin",
+          "solution_line_bucket": "compact",
+          "thought_lines": 0,
+          "thought_chars": 0,
+          "max_minute_marker": null,
+          "unsolved": false,
+          "almost_gave_up": false,
+          "attempt_number": 1,
+          "solution_line_percent": 100,
+          "thought_line_percent": 0,
+          "days_since_previous": null,
+          "solution_line_delta_from_previous": null,
+          "solution_char_delta_from_previous": null,
+          "thought_line_delta_from_previous": null
+        },
+        "max_solution_lines": 12,
+        "max_thought_lines": 12,
+        "total_thought_lines": 12,
+        "stuck_count": 0,
+        "one_liner_count": 1,
+        "solved_after_stuck": false,
+        "entries": [
+          {
+            "slug": "2023-04-27-319-bulb-switcher",
+            "date": "2023-04-27",
+            "display_date": "27.04.2023",
+            "year": "2023",
+            "display_title": "319. Bulb Switcher",
+            "difficulty": "medium",
+            "page_url": "/leetcode/problem/2023-04-27-319-bulb-switcher/",
+            "problem_url": "https://leetcode.com/problems/bulb-switcher/description/",
+            "image_url": null,
+            "takeaway": "Use found law and write the code.",
+            "pattern_slugs": [
+              "intervals"
+            ],
+            "pattern_labels": [
+              "Intervals"
+            ],
+            "languages": [
+              "kotlin"
+            ],
+            "catalog_tags": [
+              "compact",
+              "repeat"
+            ],
+            "solution_lines": 12,
+            "solution_chars": 175,
+            "solution_language": "kotlin",
+            "solution_line_bucket": "compact",
+            "thought_lines": 0,
+            "thought_chars": 0,
+            "max_minute_marker": null,
+            "unsolved": false,
+            "almost_gave_up": false,
+            "attempt_number": 1,
+            "solution_line_percent": 100,
+            "thought_line_percent": 0,
+            "days_since_previous": null,
+            "solution_line_delta_from_previous": null,
+            "solution_char_delta_from_previous": null,
+            "thought_line_delta_from_previous": null
+          },
+          {
+            "slug": "2026-12-24-319-bulb-switcher",
+            "date": "2026-12-24",
+            "display_date": "24.12.2026",
+            "year": "2026",
+            "display_title": "319. Bulb Switcher",
+            "difficulty": "medium",
+            "page_url": "/leetcode/problem/2026-12-24-319-bulb-switcher/",
+            "problem_url": "https://leetcode.com/problems/bulb-switcher/solutions/8659932/kotlin-rust-by-samoylenkodmitry-rqek/",
+            "image_url": "/assets/leetcode_daily_images/24.12.2026.webp",
+            "takeaway": "Turned ON bulbs after toggling n rounds every i-th",
+            "pattern_slugs": [
+              "bit-manipulation"
+            ],
+            "pattern_labels": [
+              "Bit Manipulation"
+            ],
+            "languages": [
+              "kotlin",
+              "rust"
+            ],
+            "catalog_tags": [
+              "one-liner",
+              "repeat"
+            ],
+            "solution_lines": 1,
+            "solution_chars": 47,
+            "solution_language": "kotlin",
+            "solution_line_bucket": "one-liner",
+            "thought_lines": 12,
+            "thought_chars": 309,
+            "max_minute_marker": null,
+            "unsolved": false,
+            "almost_gave_up": false,
+            "attempt_number": 2,
+            "solution_line_percent": 8,
+            "thought_line_percent": 100,
+            "days_since_previous": 1337,
+            "solution_line_delta_from_previous": -11,
+            "solution_char_delta_from_previous": -128,
+            "thought_line_delta_from_previous": 12
           }
         ]
       },
@@ -45333,6 +45528,41 @@
         "almost_gave_up": false
       },
       {
+        "slug": "2026-12-24-319-bulb-switcher",
+        "date": "2026-12-24",
+        "display_date": "24.12.2026",
+        "year": "2026",
+        "display_title": "319. Bulb Switcher",
+        "difficulty": "medium",
+        "page_url": "/leetcode/problem/2026-12-24-319-bulb-switcher/",
+        "problem_url": "https://leetcode.com/problems/bulb-switcher/solutions/8659932/kotlin-rust-by-samoylenkodmitry-rqek/",
+        "image_url": "/assets/leetcode_daily_images/24.12.2026.webp",
+        "takeaway": "Turned ON bulbs after toggling n rounds every i-th",
+        "pattern_slugs": [
+          "bit-manipulation"
+        ],
+        "pattern_labels": [
+          "Bit Manipulation"
+        ],
+        "languages": [
+          "kotlin",
+          "rust"
+        ],
+        "catalog_tags": [
+          "one-liner",
+          "repeat"
+        ],
+        "solution_lines": 1,
+        "solution_chars": 47,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "one-liner",
+        "thought_lines": 12,
+        "thought_chars": 309,
+        "max_minute_marker": null,
+        "unsolved": false,
+        "almost_gave_up": false
+      },
+      {
         "slug": "2026-07-15-3658-gcd-of-odd-and-even-sums",
         "date": "2026-07-15",
         "display_date": "15.07.2026",
@@ -53184,7 +53414,7 @@
         "label": "Repeat Lab",
         "title": "Repeat Lab",
         "url": "/leetcode/collection/repeats/",
-        "count": 184,
+        "count": 185,
         "summary": "Problems solved on multiple dates, grouped into evolution timelines.",
         "metric_label": "problem timelines"
       },
@@ -53234,13 +53464,84 @@
         "label": "Small Code",
         "title": "One-Liner Gallery",
         "url": "/leetcode/collection/one-liners/",
-        "count": 151,
+        "count": 152,
         "summary": "Problems whose shortest Kotlin or Rust solution is two nonblank lines or less.",
         "metric_label": "tiny solutions"
       }
     ]
   },
   "entries": [
+    {
+      "slug": "2026-12-24-319-bulb-switcher",
+      "date": "2026-12-24",
+      "display_date": "24.12.2026",
+      "year": "2026",
+      "problem_id": 319,
+      "title": "Bulb Switcher",
+      "display_title": "319. Bulb Switcher",
+      "difficulty": "medium",
+      "pattern_slugs": [
+        "bit-manipulation"
+      ],
+      "pattern_labels": [
+        "Bit Manipulation"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/bulb-switcher/solutions/8659932/kotlin-rust-by-samoylenkodmitry-rqek/",
+      "kotlin_url": "https://leetcode.com/problems/bulb-switcher/solutions/8659932/kotlin-rust-by-samoylenkodmitry-rqek/",
+      "rust_url": "https://leetcode.com/problems/bulb-switcher/solutions/8659932/kotlin-rust-by-samoylenkodmitry-rqek/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/24122026-319-bulb-switcher?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/pFqpFCy0ixg",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1582",
+      "image_url": "/assets/leetcode_daily_images/24.12.2026.webp",
+      "takeaway": "Turned ON bulbs after toggling n rounds every i-th",
+      "metrics": {
+        "solution_lines": 1,
+        "solution_chars": 47,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "one-liner",
+        "language_line_counts": {
+          "kotlin": 1,
+          "rust": 8
+        },
+        "language_char_counts": {
+          "kotlin": 47,
+          "rust": 420
+        },
+        "thought_lines": 12,
+        "thought_chars": 309,
+        "minute_markers": [],
+        "max_minute_marker": null,
+        "deep_thinking": false,
+        "unsolved": false,
+        "almost_gave_up": false,
+        "one_liner": true
+      },
+      "catalog_tags": [
+        "one-liner",
+        "repeat"
+      ],
+      "collection_links": [
+        {
+          "slug": "repeat",
+          "label": "Repeat Lab",
+          "url": "/leetcode/collection/repeats/",
+          "detail_label": "Evolution",
+          "detail_url": "/leetcode/evolution/319-bulb-switcher/"
+        },
+        {
+          "slug": "one-liner",
+          "label": "One-Liners",
+          "url": "/leetcode/collection/one-liners/"
+        }
+      ],
+      "page_url": "/leetcode/problem/2026-12-24-319-bulb-switcher/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2026-12-23-2262-total-appeal-of-a-string",
       "date": "2026-12-23",
@@ -227709,9 +228010,18 @@
         "one_liner": false
       },
       "catalog_tags": [
-        "compact"
+        "compact",
+        "repeat"
       ],
-      "collection_links": [],
+      "collection_links": [
+        {
+          "slug": "repeat",
+          "label": "Repeat Lab",
+          "url": "/leetcode/collection/repeats/",
+          "detail_label": "Evolution",
+          "detail_url": "/leetcode/evolution/319-bulb-switcher/"
+        }
+      ],
       "page_url": "/leetcode/problem/2023-04-27-319-bulb-switcher/",
       "raw_archive_url": "/2023/07/14/leetcode_daily.html",
       "ai": {
