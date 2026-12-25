@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-24T12:14:08Z",
+  "generated_at": "2026-12-25T11:21:23Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1503,
-    "unique_problem_count": 1312,
+    "entry_count": 1504,
+    "unique_problem_count": 1313,
     "year_count": 5,
     "pattern_count": 25,
-    "rust_count": 1028,
+    "rust_count": 1029,
     "repeat_problem_count": 185,
     "repeated_entry_count": 376,
     "deep_thinking_count": 47,
     "unsolved_count": 109,
-    "one_liner_count": 152,
+    "one_liner_count": 153,
     "almost_gave_up_count": 73,
     "comeback_count": 8,
     "ai_analyzed_count": 1359
@@ -20,7 +20,7 @@
     {
       "value": "2026",
       "label": "2026",
-      "count": 347,
+      "count": 348,
       "url": "/leetcode/year/2026/"
     },
     {
@@ -52,13 +52,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1497,
+      "count": 1498,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1028,
+      "count": 1029,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -72,7 +72,7 @@
     {
       "slug": "graph",
       "label": "Graph",
-      "count": 245,
+      "count": 246,
       "url": "/leetcode/pattern/graph/"
     },
     {
@@ -215,14 +215,14 @@
     }
   ],
   "insights": {
-    "unique_problem_count": 1312,
+    "unique_problem_count": 1313,
     "repeat_problem_count": 185,
     "repeated_entry_count": 376,
     "line_buckets": [
       {
         "slug": "one-liner",
         "label": "One-liners",
-        "count": 152
+        "count": 153
       },
       {
         "slug": "tiny",
@@ -46709,6 +46709,40 @@
         "almost_gave_up": false
       },
       {
+        "slug": "2026-12-25-672-bulb-switcher-ii",
+        "date": "2026-12-25",
+        "display_date": "25.12.2026",
+        "year": "2026",
+        "display_title": "672. Bulb Switcher II",
+        "difficulty": "medium",
+        "page_url": "/leetcode/problem/2026-12-25-672-bulb-switcher-ii/",
+        "problem_url": "https://leetcode.com/problems/bulb-switcher-ii/solutions/8661004/kotlin-rust-by-samoylenkodmitry-uux8/",
+        "image_url": "/assets/leetcode_daily_images/25.12.2026.webp",
+        "takeaway": "Reachable states after pressing exactly P times",
+        "pattern_slugs": [
+          "graph"
+        ],
+        "pattern_labels": [
+          "Graph"
+        ],
+        "languages": [
+          "kotlin",
+          "rust"
+        ],
+        "catalog_tags": [
+          "one-liner"
+        ],
+        "solution_lines": 2,
+        "solution_chars": 73,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "one-liner",
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "max_minute_marker": null,
+        "unsolved": false,
+        "almost_gave_up": false
+      },
+      {
         "slug": "2024-02-20-268-missing-number",
         "date": "2024-02-20",
         "display_date": "20.02.2024",
@@ -53464,13 +53498,76 @@
         "label": "Small Code",
         "title": "One-Liner Gallery",
         "url": "/leetcode/collection/one-liners/",
-        "count": 152,
+        "count": 153,
         "summary": "Problems whose shortest Kotlin or Rust solution is two nonblank lines or less.",
         "metric_label": "tiny solutions"
       }
     ]
   },
   "entries": [
+    {
+      "slug": "2026-12-25-672-bulb-switcher-ii",
+      "date": "2026-12-25",
+      "display_date": "25.12.2026",
+      "year": "2026",
+      "problem_id": 672,
+      "title": "Bulb Switcher II",
+      "display_title": "672. Bulb Switcher II",
+      "difficulty": "medium",
+      "pattern_slugs": [
+        "graph"
+      ],
+      "pattern_labels": [
+        "Graph"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/bulb-switcher-ii/solutions/8661004/kotlin-rust-by-samoylenkodmitry-uux8/",
+      "kotlin_url": "https://leetcode.com/problems/bulb-switcher-ii/solutions/8661004/kotlin-rust-by-samoylenkodmitry-uux8/",
+      "rust_url": "https://leetcode.com/problems/bulb-switcher-ii/solutions/8661004/kotlin-rust-by-samoylenkodmitry-uux8/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/25122026-672-bulb-switcher-ii?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/jpO35uJ1gKg",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1583",
+      "image_url": "/assets/leetcode_daily_images/25.12.2026.webp",
+      "takeaway": "Reachable states after pressing exactly P times",
+      "metrics": {
+        "solution_lines": 2,
+        "solution_chars": 73,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "one-liner",
+        "language_line_counts": {
+          "kotlin": 2,
+          "rust": 3
+        },
+        "language_char_counts": {
+          "kotlin": 73,
+          "rust": 77
+        },
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "minute_markers": [],
+        "max_minute_marker": null,
+        "deep_thinking": false,
+        "unsolved": false,
+        "almost_gave_up": false,
+        "one_liner": true
+      },
+      "catalog_tags": [
+        "one-liner"
+      ],
+      "collection_links": [
+        {
+          "slug": "one-liner",
+          "label": "One-Liners",
+          "url": "/leetcode/collection/one-liners/"
+        }
+      ],
+      "page_url": "/leetcode/problem/2026-12-25-672-bulb-switcher-ii/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2026-12-24-319-bulb-switcher",
       "date": "2026-12-24",
