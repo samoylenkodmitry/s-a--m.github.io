@@ -32,7 +32,7 @@ jobs:
 
       - name: Ensure generated files are committed
         if: github.event_name == 'pull_request'
-        run: git diff --exit-code
+        run: git diff --exit-code -I '"generated_at":'
 
       - name: Build site
         run: bundle exec jekyll build --trace
