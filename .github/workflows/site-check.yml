@@ -41,3 +41,7 @@ jobs:
         run: |
           test -f _site/2023/07/14/leetcode_daily.html
           test -f _site/leetcode/index.html
+          test -s _site/projects/index.html
+          test -s _site/projects/portfolio_bg.wasm
+          test -s _site/projects/spiral.webp
+          grep -q 'href="/projects/"' _site/index.html

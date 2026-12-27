@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760">
+<defs>
+ <path id="leaf" d="M0 0Q8-43 89-64C80-19 47 10 0 0Z"/>
+ <g id="tip">
+  <path d="M-5 5Q30-60 168-90Q60-60 0 10"/>
+  <use href="#leaf" transform="translate(24 -22) rotate(-44) scale(1 1.4)"/>
+  <use href="#leaf" transform="translate(50 -43) rotate(60) scale(.93 1.3)"/>
+  <use href="#leaf" transform="translate(97 -61) rotate(-26) scale(.8 1.2)"/>
+  <use href="#leaf" transform="translate(130 -79) rotate(41) scale(.8 .8)"/>
+  <use href="#leaf" transform="translate(150 -84) rotate(12) scale(.9 1.2)"/>
+ </g>
+ <g id="branch">
+  <path d="M-8-10Q151-58 243-22C139-43 100-28 0 10Z"/>
+  <use href="#tip" transform="translate(70 -22) rotate(-24)"/>
+  <use href="#tip" transform="translate(125 -28) rotate(90) scale(.78)"/>
+  <use href="#tip" transform="translate(218 -24) rotate(10) scale(.9)"/>
+  <use href="#tip" transform="translate(212 -26) rotate(62) scale(.9 .75)"/>
+ </g>
+</defs>
+<g fill="#302a22">
+ <path d="M-90 550 Q130 191 497-94 Q257 125 -30 578Z"/>
+ <use href="#branch" transform="translate(90 309) rotate(9) scale(.77 .94)"/>
+ <use href="#branch" transform="translate(-50 407) rotate(57) scale(.78)"/>
+ <use href="#branch" transform="translate(170 202) rotate(-34) scale(1.24)"/>
+ <use href="#branch" transform="translate(183 207) rotate(-91) scale(.87)"/>
+ <use href="#branch" transform="translate(439 -52) rotate(37) scale(.7)"/>
+ <use href="#branch" transform="translate(-34 228) rotate(-52)"/>
+ <use href="#branch" transform="translate(-114 33) rotate(28) scale(1.23)"/>
+ <use href="#tip" transform="translate(-22 513) rotate(7)"/>
+</g></svg>
