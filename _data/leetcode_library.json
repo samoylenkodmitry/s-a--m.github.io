@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-26T11:36:11Z",
+  "generated_at": "2026-12-27T11:33:11Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1505,
-    "unique_problem_count": 1314,
+    "entry_count": 1506,
+    "unique_problem_count": 1315,
     "year_count": 5,
     "pattern_count": 25,
-    "rust_count": 1030,
+    "rust_count": 1031,
     "repeat_problem_count": 185,
     "repeated_entry_count": 376,
-    "deep_thinking_count": 47,
+    "deep_thinking_count": 48,
     "unsolved_count": 109,
-    "one_liner_count": 154,
+    "one_liner_count": 155,
     "almost_gave_up_count": 73,
     "comeback_count": 8,
     "ai_analyzed_count": 1359
@@ -20,7 +20,7 @@
     {
       "value": "2026",
       "label": "2026",
-      "count": 349,
+      "count": 350,
       "url": "/leetcode/year/2026/"
     },
     {
@@ -52,13 +52,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1499,
+      "count": 1500,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1030,
+      "count": 1031,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -210,19 +210,19 @@
     {
       "slug": "implementation",
       "label": "Implementation",
-      "count": 227,
+      "count": 228,
       "url": "/leetcode/pattern/implementation/"
     }
   ],
   "insights": {
-    "unique_problem_count": 1314,
+    "unique_problem_count": 1315,
     "repeat_problem_count": 185,
     "repeated_entry_count": 376,
     "line_buckets": [
       {
         "slug": "one-liner",
         "label": "One-liners",
-        "count": 154
+        "count": 155
       },
       {
         "slug": "tiny",
@@ -40886,6 +40886,41 @@
         "almost_gave_up": false
       },
       {
+        "slug": "2026-12-27-3894-traffic-signal-color",
+        "date": "2026-12-27",
+        "display_date": "27.12.2026",
+        "year": "2026",
+        "display_title": "3894. Traffic Signal Color",
+        "difficulty": "easy",
+        "page_url": "/leetcode/problem/2026-12-27-3894-traffic-signal-color/",
+        "problem_url": "https://leetcode.com/problems/traffic-signal-color/solutions/8663939/kotlin-rust-by-samoylenkodmitry-84wc/",
+        "image_url": "/assets/leetcode_daily_images/27.12.2026.webp",
+        "takeaway": "Color for t",
+        "pattern_slugs": [
+          "implementation"
+        ],
+        "pattern_labels": [
+          "Implementation"
+        ],
+        "languages": [
+          "kotlin",
+          "rust"
+        ],
+        "catalog_tags": [
+          "one-liner",
+          "deep-thinking"
+        ],
+        "solution_lines": 2,
+        "solution_chars": 92,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "one-liner",
+        "thought_lines": 33,
+        "thought_chars": 1351,
+        "max_minute_marker": null,
+        "unsolved": false,
+        "almost_gave_up": false
+      },
+      {
         "slug": "2025-10-07-1488-avoid-flood-in-the-city",
         "date": "2025-10-07",
         "display_date": "07.10.2025",
@@ -48337,6 +48372,41 @@
         "almost_gave_up": false
       },
       {
+        "slug": "2026-12-27-3894-traffic-signal-color",
+        "date": "2026-12-27",
+        "display_date": "27.12.2026",
+        "year": "2026",
+        "display_title": "3894. Traffic Signal Color",
+        "difficulty": "easy",
+        "page_url": "/leetcode/problem/2026-12-27-3894-traffic-signal-color/",
+        "problem_url": "https://leetcode.com/problems/traffic-signal-color/solutions/8663939/kotlin-rust-by-samoylenkodmitry-84wc/",
+        "image_url": "/assets/leetcode_daily_images/27.12.2026.webp",
+        "takeaway": "Color for t",
+        "pattern_slugs": [
+          "implementation"
+        ],
+        "pattern_labels": [
+          "Implementation"
+        ],
+        "languages": [
+          "kotlin",
+          "rust"
+        ],
+        "catalog_tags": [
+          "one-liner",
+          "deep-thinking"
+        ],
+        "solution_lines": 2,
+        "solution_chars": 92,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "one-liner",
+        "thought_lines": 33,
+        "thought_chars": 1351,
+        "max_minute_marker": null,
+        "unsolved": false,
+        "almost_gave_up": false
+      },
+      {
         "slug": "2024-08-01-2678-number-of-senior-citizens",
         "date": "2024-08-01",
         "display_date": "01.08.2024",
@@ -53502,7 +53572,7 @@
         "label": "Long Thoughts",
         "title": "Long Thinking Traces",
         "url": "/leetcode/collection/deep-thinking/",
-        "count": 47,
+        "count": 48,
         "summary": "Entries with long j-code thought sections, usually where the interesting part is the search path.",
         "metric_label": "thought-heavy entries"
       },
@@ -53532,13 +53602,82 @@
         "label": "Small Code",
         "title": "One-Liner Gallery",
         "url": "/leetcode/collection/one-liners/",
-        "count": 154,
+        "count": 155,
         "summary": "Problems whose shortest Kotlin or Rust solution is two nonblank lines or less.",
         "metric_label": "tiny solutions"
       }
     ]
   },
   "entries": [
+    {
+      "slug": "2026-12-27-3894-traffic-signal-color",
+      "date": "2026-12-27",
+      "display_date": "27.12.2026",
+      "year": "2026",
+      "problem_id": 3894,
+      "title": "Traffic Signal Color",
+      "display_title": "3894. Traffic Signal Color",
+      "difficulty": "easy",
+      "pattern_slugs": [
+        "implementation"
+      ],
+      "pattern_labels": [
+        "Implementation"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/traffic-signal-color/solutions/8663939/kotlin-rust-by-samoylenkodmitry-84wc/",
+      "kotlin_url": "https://leetcode.com/problems/traffic-signal-color/solutions/8663939/kotlin-rust-by-samoylenkodmitry-84wc/",
+      "rust_url": "https://leetcode.com/problems/traffic-signal-color/solutions/8663939/kotlin-rust-by-samoylenkodmitry-84wc/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/27122026-3894-traffic-signal-color?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/3MljmAua8ZA",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1585",
+      "image_url": "/assets/leetcode_daily_images/27.12.2026.webp",
+      "takeaway": "Color for t",
+      "metrics": {
+        "solution_lines": 2,
+        "solution_chars": 92,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "one-liner",
+        "language_line_counts": {
+          "kotlin": 2,
+          "rust": 3
+        },
+        "language_char_counts": {
+          "kotlin": 92,
+          "rust": 122
+        },
+        "thought_lines": 33,
+        "thought_chars": 1351,
+        "minute_markers": [],
+        "max_minute_marker": null,
+        "deep_thinking": true,
+        "unsolved": false,
+        "almost_gave_up": false,
+        "one_liner": true
+      },
+      "catalog_tags": [
+        "one-liner",
+        "deep-thinking"
+      ],
+      "collection_links": [
+        {
+          "slug": "deep-thinking",
+          "label": "Long Thoughts",
+          "url": "/leetcode/collection/deep-thinking/"
+        },
+        {
+          "slug": "one-liner",
+          "label": "One-Liners",
+          "url": "/leetcode/collection/one-liners/"
+        }
+      ],
+      "page_url": "/leetcode/problem/2026-12-27-3894-traffic-signal-color/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2026-12-26-3842-toggle-light-bulbs",
       "date": "2026-12-26",
