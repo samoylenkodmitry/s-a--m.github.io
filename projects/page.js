@@ -1,5 +1,4 @@
 import init, * as app from './portfolio.js?v=table'
-const canvas = document.querySelector('#cranpose-canvas')
 
 async function art(name) {
   const img = new Image()
@@ -66,6 +65,8 @@ try {
   console.error('Cranpose could not start', error)
   throw error
 }
+// Cranpose can replace the canvas during GPU fallback. Bind the live element.
+const canvas = document.querySelector('#cranpose-canvas')
 // Mobile keyboards need an editable element. Only Cranpose draws the query.
 const input = document.createElement('input')
 input.type = 'search'
