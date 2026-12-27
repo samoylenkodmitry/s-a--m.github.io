@@ -8,394 +8,235 @@ permalink: /projects/
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dmitry Samoylenko · Software projects</title>
-<meta name="description" content="Dmitry Samoylenko’s software projects, from the Cranpose UI framework to apps for phones and watches. Browse the code and try the demos.">
+<title>Dmitry Samoylenko · Selected software projects</title>
+<meta name="description" content="Explore Dmitry Samoylenko’s current projects in Rust and Kotlin. Try Cranpose in the browser or open a project for downloads and source code.">
+<meta name="theme-color" content="#532513">
 <link rel="canonical" href="https://dmitrysamoylenko.com/projects/">
-<meta name="theme-color" content="#f7f1df">
-<link rel="icon" href="./rosette.png">
+<link rel="icon" href="./book.webp">
 <link rel="preload" href="./Caprasimo-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="./paper.css">
-<script type="module" src="./page.js"></script>
+<link rel="stylesheet" href="./paper.css?v=desk">
+<script type="module" src="./page.js?v=desk"></script>
 </head>
 <body id="top">
-<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="symbols">
-  <symbol id="out" viewBox="0 0 20 20"><path d="M4 16 16 4 M4.5 4H16v11.5"/></symbol>
-  <symbol id="down" viewBox="0 0 20 20"><path d="M10 1v17m-7-7 7 7 7-7"/></symbol>
-</svg>
-<div class="sun" aria-hidden="true"></div>
-<div class="paper">
+<div class="desk">
+<picture class="wood">
+  <source media="(max-width: 680px)" srcset="./mobile.webp">
+  <img src="./desk.webp" alt="" fetchpriority="high">
+</picture>
+<div class="shade" aria-hidden="true"></div>
 <header>
-  <a href="#top" class="mark" aria-label="Dmitry Samoylenko, home"><span>DS</span></a>
-  <nav aria-label="Main">
-    <a href="#projects">Projects</a>
-    <a href="https://dmitrysamoylenko.com/">Blog</a>
-    <a href="https://cv.dmitrysamoylenko.in/">CV</a>
-    <a href="https://github.com/samoylenkodmitry">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
-  </nav>
-</header>
-<main>
-<section class="hero" aria-labelledby="name">
-  <div class="intro">
-    <h1 id="name">Dmitry<br>Samoylenko<span>.</span></h1>
-    <p>I build software in Rust and Kotlin. I made <a href="https://github.com/samoylenkodmitry/Cranpose">Cranpose</a>, the UI framework behind this page.</p>
-    <a class="browse" href="#projects">Browse projects <svg aria-hidden="true"><use href="#down"/></svg></a>
-  </div>
-  <figure>
-    <div class="tile">
-      <div class="surface"><img class="spiral" src="./spiral.webp" width="1792" height="1792" fetchpriority="high" draggable="false" alt="Painted blue tiles and a gilded frame spiral into smaller copies of themselves."></div>
+  <div class="print">
+    <h1>Dmitry Samoylenko</h1>
+    <p>I build software in Rust and Kotlin.</p>
+    <nav aria-label="About me">
+      <a href="https://github.com/samoylenkodmitry">GitHub</a>
+      <a href="https://dmitrysamoylenko.com/">Blog</a>
+      <a href="https://cv.dmitrysamoylenko.in/">CV</a>
+      <button id="find" hidden aria-controls="search" aria-label="Find a project" aria-keyshortcuts="/" title="Find a project (/)"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button>
+    </nav>
+    <div id="search" hidden>
+      <input type="search" placeholder="Find a project" autocomplete="off" aria-label="Find a project">
+      <output id="count" aria-live="polite">12</output>
+      <button id="reset" aria-label="Close search">×</button>
     </div>
-    <figcaption hidden>
-      <button id="turn" aria-label="Turn the tiles one step">
-        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></svg>
-        Drag or tap to turn
-      </button>
-    </figcaption>
-  </figure>
-</section>
-<div class="rule"><img src="./rosette.png" alt="" width="36" height="36"></div>
-<section id="projects" aria-labelledby="heading">
-  <div class="toolbar">
-    <h2 id="heading">Projects <span id="count" aria-live="polite">65</span></h2>
-    <label class="search" hidden>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
-      <input type="search" autocomplete="off" placeholder="Search projects" aria-label="Search projects" aria-keyshortcuts="/">
-      <kbd>/</kbd>
-    </label>
   </div>
-  <div class="filters" role="group" aria-label="Project category" hidden><button id="All" aria-pressed="true">All</button><button id="Apps" aria-pressed="false">Apps</button><button id="Frameworks" aria-pressed="false">Frameworks</button><button id="Systems" aria-pressed="false">Systems</button><button id="Tools" aria-pressed="false">Tools</button><button id="Games" aria-pressed="false">Games</button><button id="Experiments" aria-pressed="false">Experiments</button></div>
-  <div id="empty" hidden>No projects match this search. <button>Clear filters</button></div>
-  <ol><li id="project-0">
-            <span class="number" aria-hidden="true">01</span>
-            <h3><a href="https://github.com/samoylenkodmitry/Cranpose">Cranpose<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A declarative UI framework for Rust, inspired by Jetpack Compose.</p><div class="links"><a class="extra" href="https://samoylenkodmitry.github.io/Cranpose/">Live demo</a></div>
+</header>
+<main aria-label="Selected projects">
+  <p id="empty" hidden>No matching projects. <button>Show all</button></p>
+  <ul><li id="project-0">
+          <a href="https://samoylenkodmitry.github.io/Cranpose/?tab=explainer" data-index="0" data-slug="cranpose" aria-describedby="copy-0">
+            <span class="stage"><span class="object book" aria-hidden="true"><img width="512" height="512" src="./book.webp" alt="" loading="eager" draggable="false"></span></span>
+            <span class="tag"><strong><small>01.</small> Cranpose</strong><span>Rust UI framework</span></span>
+          </a>
         </li>
 <li id="project-1">
-            <span class="number" aria-hidden="true">02</span>
-            <h3><a href="https://github.com/samoylenkodmitry/cranos">CranOS<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>An operating system that boots straight into Cranpose and runs language models on bare metal.</p><div class="links"></div>
+          <a href="https://github.com/samoylenkodmitry/cranos" data-index="1" data-slug="cranos" aria-describedby="copy-1">
+            <span class="stage"><span class="object computer" aria-hidden="true"><img width="512" height="512" src="./computer.webp" alt="" loading="eager" draggable="false"><span class="screen"><span>~ $</span><span class="cursor"></span></span></span></span>
+            <span class="tag"><strong><small>02.</small> CranOS</strong><span>Operating system</span></span>
+          </a>
         </li>
 <li id="project-2">
-            <span class="number" aria-hidden="true">03</span>
-            <h3><a href="https://github.com/samoylenkodmitry/crangram">CranGram<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A Telegram client written in Rust with support for voice calls and secret chats.</p><div class="links"><a class="extra" href="https://github.com/samoylenkodmitry/crangram/releases">Releases</a></div>
+          <a href="https://samoylenkodmitry.github.io/cranamp/" data-index="2" data-slug="cranamp" aria-describedby="copy-2">
+            <span class="stage"><span class="object cassette" aria-hidden="true"><img width="512" height="512" src="./cassette.webp" alt="" loading="eager" draggable="false"><span class="spool"></span><span class="spool right"></span></span></span>
+            <span class="tag"><strong><small>03.</small> Cranamp</strong><span>Music player</span></span>
+          </a>
         </li>
 <li id="project-3">
-            <span class="number" aria-hidden="true">04</span>
-            <h3><a href="https://github.com/samoylenkodmitry/cransweep">Cransweep<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A disk cleaner for macOS and Linux that finds old build files and caches.</p><div class="links"><a class="extra" href="https://github.com/samoylenkodmitry/cransweep/releases">Releases</a></div>
+          <a href="https://github.com/samoylenkodmitry/crangram/releases" data-index="3" data-slug="crangram" aria-describedby="copy-3">
+            <span class="stage"><span class="object letter" aria-hidden="true"><img width="512" height="512" src="./letter.webp" alt="" loading="lazy" draggable="false"></span></span>
+            <span class="tag"><strong><small>04.</small> CranGram</strong><span>Telegram client</span></span>
+          </a>
         </li>
 <li id="project-4">
-            <span class="number" aria-hidden="true">05</span>
-            <h3><a href="https://github.com/samoylenkodmitry/crandesk">CranDesk<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A remote desktop app that connects devices directly over a LAN or Tailscale.</p><div class="links"><a class="extra" href="https://github.com/samoylenkodmitry/crandesk/releases">Releases</a></div>
+          <a href="https://github.com/samoylenkodmitry/cransweep/releases" data-index="4" data-slug="cransweep" aria-describedby="copy-4">
+            <span class="stage"><span class="object brush" aria-hidden="true"><img width="512" height="512" src="./brush.webp" alt="" loading="lazy" draggable="false"></span></span>
+            <span class="tag"><strong><small>05.</small> Cransweep</strong><span>Disk cleanup</span></span>
+          </a>
         </li>
 <li id="project-5">
-            <span class="number" aria-hidden="true">06</span>
-            <h3><a href="https://github.com/samoylenkodmitry/cranvr">CranVR<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A virtual desktop that streams Mac displays and Windows VR games to a Meta Quest.</p><div class="links"><a class="extra" href="https://github.com/samoylenkodmitry/cranvr/releases">Releases</a></div>
+          <a href="https://github.com/samoylenkodmitry/crandesk/releases" data-index="5" data-slug="crandesk" aria-describedby="copy-5">
+            <span class="stage"><span class="object laptop" aria-hidden="true"><img width="512" height="512" src="./laptop.webp" alt="" loading="lazy" draggable="false"></span></span>
+            <span class="tag"><strong><small>06.</small> CranDesk</strong><span>Remote desktop</span></span>
+          </a>
         </li>
 <li id="project-6">
-            <span class="number" aria-hidden="true">07</span>
-            <h3><a href="https://github.com/samoylenkodmitry/cranamp">Cranamp<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A music player with classic Winamp skins, built with Cranpose.</p><div class="links"><a class="extra" href="https://samoylenkodmitry.github.io/cranamp/">Live demo</a></div>
+          <a href="https://github.com/samoylenkodmitry/cranvr/releases" data-index="6" data-slug="cranvr" aria-describedby="copy-6">
+            <span class="stage"><span class="object headset" aria-hidden="true"><img width="512" height="512" src="./headset.webp" alt="" loading="lazy" draggable="false"><span class="glow"></span></span></span>
+            <span class="tag"><strong><small>07.</small> CranVR</strong><span>Virtual desktop</span></span>
+          </a>
         </li>
 <li id="project-7">
-            <span class="number" aria-hidden="true">08</span>
-            <h3><a href="https://cranboard.dmitrysamoylenko.in/">Cranboard<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>An offline keyboard with GPU shading and swipe typing.</p><div class="links"></div>
+          <a href="https://cranboard.dmitrysamoylenko.in/" data-index="7" data-slug="cranboard" aria-describedby="copy-7">
+            <span class="stage"><span class="object keyboard" aria-hidden="true"><img width="512" height="512" src="./keyboard.webp" alt="" loading="lazy" draggable="false"><span class="key"></span></span></span>
+            <span class="tag"><strong><small>08.</small> Cranboard</strong><span>On-screen keyboard</span></span>
+          </a>
         </li>
 <li id="project-8">
-            <span class="number" aria-hidden="true">09</span>
-            <h3><a href="https://github.com/samoylenkodmitry/cranslate-models">Cranslate<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>An offline speech translator for phones and watches. The repository hosts its models.</p><div class="links"><a class="extra" href="https://cranslate.dmitrysamoylenko.in/">Website</a></div>
+          <a href="https://cranslate.dmitrysamoylenko.in/" data-index="8" data-slug="cranslate" aria-describedby="copy-8">
+            <span class="stage"><span class="object translator" aria-hidden="true"><img width="512" height="512" src="./translator.webp" alt="" loading="lazy" draggable="false"><span class="glow"></span></span></span>
+            <span class="tag"><strong><small>09.</small> Cranslate</strong><span>Speech translator</span></span>
+          </a>
         </li>
 <li id="project-9">
-            <span class="number" aria-hidden="true">10</span>
-            <h3><a href="https://github.com/samoylenkodmitry/cranscan-models">CranScan<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A document scanner that processes pages on the device. The repository hosts its models.</p><div class="links"><a class="extra" href="https://cranscan.dmitrysamoylenko.in/">Website</a></div>
+          <a href="https://cranscan.dmitrysamoylenko.in/" data-index="9" data-slug="cranscan" aria-describedby="copy-9">
+            <span class="stage"><span class="object wallet" aria-hidden="true"><img width="512" height="512" src="./wallet.webp" alt="" loading="lazy" draggable="false"></span></span>
+            <span class="tag"><strong><small>10.</small> CranScan</strong><span>Document scanner</span></span>
+          </a>
         </li>
 <li id="project-10">
-            <span class="number" aria-hidden="true">11</span>
-            <h3><a href="https://cranshot.dmitrysamoylenko.in/">Cranshot<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A screenshot tool that keeps a clipping above other windows and translates its text offline.</p><div class="links"></div>
+          <a href="https://orbitbreaker.dmitrysamoylenko.in/" data-index="10" data-slug="orbit-breaker" aria-describedby="copy-10">
+            <span class="stage"><span class="object watch" aria-hidden="true"><img width="512" height="512" src="./watch.webp" alt="" loading="lazy" draggable="false"><span class="glow"></span></span></span>
+            <span class="tag"><strong><small>11.</small> Orbit Breaker</strong><span>Watch game</span></span>
+          </a>
         </li>
 <li id="project-11">
-            <span class="number" aria-hidden="true">12</span>
-            <h3><a href="https://play.google.com/store/apps/details?id=metro.ins.com.metro">Moscow Metro<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>An offline map and route planner for the Moscow Metro on Android.</p><div class="links"></div>
+          <a href="https://la.dmitrysamoylenko.in/" data-index="11" data-slug="undercroft" aria-describedby="copy-11">
+            <span class="stage"><span class="object chest" aria-hidden="true"><img width="512" height="512" src="./chest.webp" alt="" loading="lazy" draggable="false"><span class="glow"></span></span></span>
+            <span class="tag"><strong><small>12.</small> Undercroft</strong><span>Dungeon crawler</span></span>
+          </a>
         </li>
-<li id="project-12">
-            <span class="number" aria-hidden="true">13</span>
-            <h3><a href="https://github.com/samoylenkodmitry/optchat">OptChat<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A shared, searchable chat history for coding agents across computers.</p><div class="links"></div>
-        </li>
-<li id="project-13">
-            <span class="number" aria-hidden="true">14</span>
-            <h3><a href="https://orbitbreaker.dmitrysamoylenko.in/">Orbit Breaker<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A circular brick breaker for Apple Watch and Wear OS.</p><div class="links"></div>
-        </li>
-<li id="project-14">
-            <span class="number" aria-hidden="true">15</span>
-            <h3><a href="https://la.dmitrysamoylenko.in/">Undercroft<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A cooperative dungeon crawler with a sunlit surface and catacombs below.</p><div class="links"></div>
-        </li>
-<li id="project-15">
-            <span class="number" aria-hidden="true">16</span>
-            <h3><a href="https://markovka.dmitrysamoylenko.in/">Markovka<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A WebGL game about a cat in the snow.</p><div class="links"></div>
-        </li>
-<li id="project-16">
-            <span class="number" aria-hidden="true">17</span>
-            <h3><a href="https://github.com/samoylenkodmitry/vibeage">VibeAge<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A multiplayer browser RPG written in TypeScript.</p><div class="links"><a class="extra" href="https://vibeage.eu/">Play</a></div>
-        </li>
-<li id="project-17">
-            <span class="number" aria-hidden="true">18</span>
-            <h3><a href="https://github.com/samoylenkodmitry/cranpose-markets">Cranpose Markets<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A live market dashboard built with Cranpose and WebAssembly.</p><div class="links"><a class="extra" href="https://samoylenkodmitry.github.io/cranpose-markets/">Live demo</a></div>
-        </li>
-<li id="project-18">
-            <span class="number" aria-hidden="true">19</span>
-            <h3><a href="https://github.com/samoylenkodmitry/cranpose-idea">Cranpose Studio<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>Live previews and layout inspection for Cranpose in IntelliJ IDEA and RustRover.</p><div class="links"><a class="extra" href="https://plugins.jetbrains.com/plugin/34594-cranpose/">Marketplace</a></div>
-        </li>
-<li id="project-19">
-            <span class="number" aria-hidden="true">20</span>
-            <h3><a href="https://github.com/samoylenkodmitry/cranpose-engines">Cranpose Engines<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>Examples that share one GPU device between Cranpose and Bevy or Godot.</p><div class="links"><a class="extra" href="https://samoylenkodmitry.github.io/cranpose-engines/">Examples</a></div>
-        </li>
-<li id="project-20">
-            <span class="number" aria-hidden="true">21</span>
-            <h3><a href="https://github.com/samoylenkodmitry/cranpose-esp32">Cranpose on ESP32<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>An ESP32-S3 running Cranpose firmware inside a browser emulator.</p><div class="links"><a class="extra" href="https://samoylenkodmitry.github.io/cranpose-esp32/">Live demo</a></div>
-        </li>
-<li id="project-21">
-            <span class="number" aria-hidden="true">22</span>
-            <h3><a href="https://github.com/samoylenkodmitry/cranpose-showcase">Cranpose Showcase<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>An interactive star chart and starter project for Cranpose.</p><div class="links"><a class="extra" href="https://samoylenkodmitry.github.io/cranpose-showcase/">Live demo</a></div>
-        </li>
-<li id="project-22">
-            <span class="number" aria-hidden="true">23</span>
-            <h3><a href="https://github.com/samoylenkodmitry/cranpose-build">Cranpose Build<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A Rust CLI and library for building and launching Cranpose apps on devices.</p><div class="links"></div>
-        </li>
-<li id="project-23">
-            <span class="number" aria-hidden="true">24</span>
-            <h3><a href="https://github.com/samoylenkodmitry/cranpose-stability">Cranpose Stability<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A checker for parameter stability in Cranpose composables.</p><div class="links"></div>
-        </li>
-<li id="project-24">
-            <span class="number" aria-hidden="true">25</span>
-            <h3><a href="https://github.com/samoylenkodmitry/cranpose-intellij-plugin-template">Cranpose plugin template<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A starting point for IntelliJ plugins with a Rust tool window.</p><div class="links"></div>
-        </li>
-<li id="project-25">
-            <span class="number" aria-hidden="true">26</span>
-            <h3><a href="https://github.com/samoylenkodmitry/cranvr-game-support">CranVR game support<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A runtime for Steam VR games on a Mac with a Quest headset.</p><div class="links"></div>
-        </li>
-<li id="project-26">
-            <span class="number" aria-hidden="true">27</span>
-            <h3><a href="https://github.com/samoylenkodmitry/homebrew-cranvr">CranVR Homebrew tap<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>The Homebrew package for CranVR.</p><div class="links"></div>
-        </li>
-<li id="project-27">
-            <span class="number" aria-hidden="true">28</span>
-            <h3><a href="https://github.com/samoylenkodmitry/cargo-seed">Cargo Seed<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A tool that copies reusable Cargo build output into new Git worktrees.</p><div class="links"></div>
-        </li>
-<li id="project-28">
-            <span class="number" aria-hidden="true">29</span>
-            <h3><a href="https://github.com/samoylenkodmitry/difftrack">Branch Lens<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>An IntelliJ plugin that marks lines with different versions on other local Git branches.</p><div class="links"><a class="extra" href="https://plugins.jetbrains.com/plugin/31792-branch-lens/">Marketplace</a></div>
-        </li>
-<li id="project-29">
-            <span class="number" aria-hidden="true">30</span>
-            <h3><a href="https://github.com/samoylenkodmitry/Zeus-Thunderbolt-Idea-Plugin">Zeus Thunderbolt<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>An IntelliJ plugin that adds lightning effects while you type.</p><div class="links"><a class="extra" href="https://plugins.jetbrains.com/plugin/25866-zeus-thunderbolt/">Marketplace</a></div>
-        </li>
-<li id="project-30">
-            <span class="number" aria-hidden="true">31</span>
-            <h3><a href="https://github.com/samoylenkodmitry/webmux">webmux<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A self-hosted web terminal for tmux sessions on a phone.</p><div class="links"></div>
-        </li>
-<li id="project-31">
-            <span class="number" aria-hidden="true">32</span>
-            <h3><a href="https://github.com/samoylenkodmitry/dmxt">DMXT<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A custom USB keyboard and mouse built with an Orange Pi.</p><div class="links"></div>
-        </li>
-<li id="project-32">
-            <span class="number" aria-hidden="true">33</span>
-            <h3><a href="https://github.com/samoylenkodmitry/shrtlin">shrtlin<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A self-hosted link shortener written in Kotlin.</p><div class="links"></div>
-        </li>
-<li id="project-33">
-            <span class="number" aria-hidden="true">34</span>
-            <h3><a href="https://github.com/samoylenkodmitry/rs-coroutine-rs-flow">Coroflow<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>The design of Kotlin-style coroutines and flows for Rust.</p><div class="links"><a class="extra" href="https://docs.rs/coroflow/">Docs</a></div>
-        </li>
-<li id="project-34">
-            <span class="number" aria-hidden="true">35</span>
-            <h3><a href="https://github.com/samoylenkodmitry/live-captions">Live Captions<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>Offline speech captions and translation for Android.</p><div class="links"></div>
-        </li>
-<li id="project-35">
-            <span class="number" aria-hidden="true">36</span>
-            <h3><a href="https://github.com/samoylenkodmitry/whisperasr-live-translate-app">WhisperASR live translation<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A live translation helper for WhisperASR on macOS.</p><div class="links"></div>
-        </li>
-<li id="project-36">
-            <span class="number" aria-hidden="true">37</span>
-            <h3><a href="https://github.com/samoylenkodmitry/clevo-thermald">Clevo Thermald<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A thermal controller for Clevo laptops on Linux with custom fan curves.</p><div class="links"></div>
-        </li>
-<li id="project-37">
-            <span class="number" aria-hidden="true">38</span>
-            <h3><a href="https://github.com/samoylenkodmitry/Linux-AI-Assistant-scripts">Linux AI assistant<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>Keyboard shortcuts for speech recognition and AI prompts on Linux.</p><div class="links"></div>
-        </li>
-<li id="project-38">
-            <span class="number" aria-hidden="true">39</span>
-            <h3><a href="https://github.com/samoylenkodmitry/microgpt">microgpt<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A compact Kotlin implementation of Andrej Karpathy’s microgpt.</p><div class="links"></div>
-        </li>
-<li id="project-39">
-            <span class="number" aria-hidden="true">40</span>
-            <h3><a href="https://github.com/samoylenkodmitry/soup">Digital soup<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A simulation of small programs that mutate and replicate in shared memory.</p><div class="links"><a class="extra" href="https://arxiv.org/abs/2406.19108">Paper</a></div>
-        </li>
-<li id="project-40">
-            <span class="number" aria-hidden="true">41</span>
-            <h3><a href="https://github.com/samoylenkodmitry/rust_debussy_clair_de_lune">Clair de lune<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A Rust experiment in MIDI playback.</p><div class="links"></div>
-        </li>
-<li id="project-41">
-            <span class="number" aria-hidden="true">42</span>
-            <h3><a href="https://github.com/samoylenkodmitry/bamboo-copter-3d">Bamboo copter<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>3D-printable toy propellers for the Bambu Lab A1 Mini.</p><div class="links"></div>
-        </li>
-<li id="project-42">
-            <span class="number" aria-hidden="true">43</span>
-            <h3><a href="https://github.com/samoylenkodmitry/leetcodedaily">LeetCode Daily<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A collection of daily LeetCode solutions in Rust.</p><div class="links"><a class="extra" href="https://dmitrysamoylenko.com/leetcode/">Library</a></div>
-        </li>
-<li id="project-43">
-            <span class="number" aria-hidden="true">44</span>
-            <h3><a href="https://github.com/samoylenkodmitry/AdventOfCode2024">Advent of Code 2024<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>Rust solutions for the 2024 puzzles.</p><div class="links"></div>
-        </li>
-<li id="project-44">
-            <span class="number" aria-hidden="true">45</span>
-            <h3><a href="https://github.com/samoylenkodmitry/AdventOfCode_2023">Advent of Code 2023<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>Solutions for the 2023 programming puzzles.</p><div class="links"></div>
-        </li>
-<li id="project-45">
-            <span class="number" aria-hidden="true">46</span>
-            <h3><a href="https://github.com/samoylenkodmitry/AdventOfCode2022">Advent of Code 2022<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>My first Advent of Code exercises in Rust.</p><div class="links"></div>
-        </li>
-<li id="project-46">
-            <span class="number" aria-hidden="true">47</span>
-            <h3><a href="https://github.com/samoylenkodmitry/adventOfCode2021">Advent of Code 2021<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>Kotlin solutions for the 2021 puzzles.</p><div class="links"></div>
-        </li>
-<li id="project-47">
-            <span class="number" aria-hidden="true">48</span>
-            <h3><a href="https://github.com/samoylenkodmitry/composestrike">Compose Strike<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A multiplayer fighting game built with Compose Multiplatform and Ktor.</p><div class="links"></div>
-        </li>
-<li id="project-48">
-            <span class="number" aria-hidden="true">49</span>
-            <h3><a href="https://github.com/samoylenkodmitry/daynight-video-wallpaper">DayNight Wallpaper<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>An Android video wallpaper that changes with the time of day.</p><div class="links"></div>
-        </li>
-<li id="project-49">
-            <span class="number" aria-hidden="true">50</span>
-            <h3><a href="https://github.com/samoylenkodmitry/vscodeghosttext">GhostText for VS Code<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>An extension for editing browser text fields in VS Code.</p><div class="links"></div>
-        </li>
-<li id="project-50">
-            <span class="number" aria-hidden="true">51</span>
-            <h3><a href="https://github.com/samoylenkodmitry/android-compose-arch-starter">Android Compose starter<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A starter project for Android apps built with Jetpack Compose.</p><div class="links"></div>
-        </li>
-<li id="project-51">
-            <span class="number" aria-hidden="true">52</span>
-            <h3><a href="https://github.com/samoylenkodmitry/faster-serializer">Faster Serializer<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>An Android library for mapping Java objects to JSON and back.</p><div class="links"></div>
-        </li>
-<li id="project-52">
-            <span class="number" aria-hidden="true">53</span>
-            <h3><a href="https://github.com/samoylenkodmitry/Fasterserializerdemo">Faster Serializer demo<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A sample Android app that uses Faster Serializer.</p><div class="links"></div>
-        </li>
-<li id="project-53">
-            <span class="number" aria-hidden="true">54</span>
-            <h3><a href="https://github.com/samoylenkodmitry/lib_BigImageView">Big Image View<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>An Android view for displaying large images.</p><div class="links"></div>
-        </li>
-<li id="project-54">
-            <span class="number" aria-hidden="true">55</span>
-            <h3><a href="https://github.com/samoylenkodmitry/Android-migrate-package-to-namespace">Android namespace migration<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A script that moves Android package names to Gradle namespace declarations.</p><div class="links"></div>
-        </li>
-<li id="project-55">
-            <span class="number" aria-hidden="true">56</span>
-            <h3><a href="https://github.com/samoylenkodmitry/refactor_android_namespacedRClass">Android R class migration<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A migration script for non-transitive Android resource classes.</p><div class="links"></div>
-        </li>
-<li id="project-56">
-            <span class="number" aria-hidden="true">57</span>
-            <h3><a href="https://github.com/samoylenkodmitry/ComposeUiArch">Compose UI architecture<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>An early exploration of reusable UI architecture for Compose.</p><div class="links"></div>
-        </li>
-<li id="project-57">
-            <span class="number" aria-hidden="true">58</span>
-            <h3><a href="https://github.com/samoylenkodmitry/ExoPlayer-bug-reproduce">ExoPlayer skip issue<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A small app that reproduces a playback skip in ExoPlayer.</p><div class="links"></div>
-        </li>
-<li id="project-58">
-            <span class="number" aria-hidden="true">59</span>
-            <h3><a href="https://github.com/samoylenkodmitry/reproduce_compose_text_bug_1.6.0-alpha03">Compose text layout<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A test case for a text layout issue in Compose 1.6.</p><div class="links"></div>
-        </li>
-<li id="project-59">
-            <span class="number" aria-hidden="true">60</span>
-            <h3><a href="https://github.com/samoylenkodmitry/proguard-module-info-error">ProGuard module error<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A minimal project that reproduces a ProGuard issue with module descriptors.</p><div class="links"></div>
-        </li>
-<li id="project-60">
-            <span class="number" aria-hidden="true">61</span>
-            <h3><a href="https://github.com/samoylenkodmitry/openai_api_selfhost_docker_compose">Self-hosted API<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A Docker Compose setup for a self-hosted API.</p><div class="links"></div>
-        </li>
-<li id="project-61">
-            <span class="number" aria-hidden="true">62</span>
-            <h3><a href="https://github.com/samoylenkodmitry/jupyter_binder">Jupyter Binder<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>An experiment with Jupyter notebooks and Binder.</p><div class="links"></div>
-        </li>
-<li id="project-62">
-            <span class="number" aria-hidden="true">63</span>
-            <h3><a href="https://github.com/samoylenkodmitry/actions_on_google_fullfillment">Actions on Google<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>A fulfillment service for Actions on Google.</p><div class="links"></div>
-        </li>
-<li id="project-63">
-            <span class="number" aria-hidden="true">64</span>
-            <h3><a href="https://github.com/samoylenkodmitry/s-a--m.github.io">Android Developer Blog<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>The source for my blog and programming notes.</p><div class="links"><a class="extra" href="https://dmitrysamoylenko.com/">Blog</a></div>
-        </li>
-<li id="project-64">
-            <span class="number" aria-hidden="true">65</span>
-            <h3><a href="https://github.com/samoylenkodmitry/samoylenkodmitry">GitHub profile<svg aria-hidden="true"><use href="#out"/></svg></a></h3>
-            <p>The project tables on my GitHub profile.</p><div class="links"><a class="extra" href="https://github.com/samoylenkodmitry">Profile</a></div>
-        </li>
-</ol>
-</section>
+</ul>
 </main>
-<footer>
-  <p>Built with <a href="https://github.com/samoylenkodmitry/Cranpose">Cranpose</a>. The tiles come from the <a href="https://github.com/samoylenkodmitry/Cranpose/tree/main/apps/desktop-demo/src/app/droste">Droste demo</a>.</p>
-  <a class="back" href="#top">Back to top <svg aria-hidden="true"><use href="#down"/></svg></a>
-</footer>
+<footer><a href="https://github.com/samoylenkodmitry?tab=repositories">All repositories</a><a href="#top">Back to top ↑</a></footer>
 </div>
+<dialog id="detail" aria-label="Project details">
+  <div class="spread">
+    <button class="close" aria-label="Close project" autofocus>×</button>
+    <div aria-live="polite"><article id="note-0" hidden>
+          <div class="portrait"><span class="object book" aria-hidden="true"><img width="512" height="512" src="./book.webp" alt="" loading="eager" draggable="false"></span></div>
+          <div class="sheet"><div class="copy">
+            <p class="folio">01 / Rust UI framework</p>
+            <h2 id="title-0">Cranpose</h2>
+            <p id="copy-0">I built Cranpose to write interfaces in Rust with a programming model inspired by Jetpack Compose. The Explainer demo shows how the framework draws selectable text on curved surfaces.</p>
+            <div class="links"><a href="https://samoylenkodmitry.github.io/Cranpose/?tab=explainer">Try the demo<span aria-hidden="true">↗</span></a><a href="https://github.com/samoylenkodmitry/Cranpose">Source<span aria-hidden="true">↗</span></a></div>
+          </div></div>
+        </article>
+<article id="note-1" hidden>
+          <div class="portrait"><span class="object computer" aria-hidden="true"><img width="512" height="512" src="./computer.webp" alt="" loading="eager" draggable="false"><span class="screen"><span>~ $</span><span class="cursor"></span></span></span></div>
+          <div class="sheet"><div class="copy">
+            <p class="folio">02 / Operating system</p>
+            <h2 id="title-1">CranOS</h2>
+            <p id="copy-1">CranOS boots straight into a Cranpose desktop on my laptop. It runs a local language model on the same GPU that draws the windows.</p>
+            <div class="links"><a href="https://github.com/samoylenkodmitry/cranos">View source<span aria-hidden="true">↗</span></a><a href="https://github.com/samoylenkodmitry/cranos/blob/main/docs/architecture.md">Architecture<span aria-hidden="true">↗</span></a></div>
+          </div></div>
+        </article>
+<article id="note-2" hidden>
+          <div class="portrait"><span class="object cassette" aria-hidden="true"><img width="512" height="512" src="./cassette.webp" alt="" loading="eager" draggable="false"><span class="spool"></span><span class="spool right"></span></span></div>
+          <div class="sheet"><div class="copy">
+            <p class="folio">03 / Music player</p>
+            <h2 id="title-2">Cranamp</h2>
+            <p id="copy-2">Cranamp plays music in a classic Winamp interface. You can load a skin and play your own files in the browser.</p>
+            <div class="links"><a href="https://samoylenkodmitry.github.io/cranamp/">Try the player<span aria-hidden="true">↗</span></a><a href="https://cranamp.dmitrysamoylenko.in/">Get the app<span aria-hidden="true">↗</span></a></div>
+          </div></div>
+        </article>
+<article id="note-3" hidden>
+          <div class="portrait"><span class="object letter" aria-hidden="true"><img width="512" height="512" src="./letter.webp" alt="" loading="lazy" draggable="false"></span></div>
+          <div class="sheet"><div class="copy">
+            <p class="folio">04 / Telegram client</p>
+            <h2 id="title-3">CranGram</h2>
+            <p id="copy-3">I wrote this Telegram client in Rust. It supports voice calls and secret chats. Cranpose gives the desktop and phone versions a shared interface.</p>
+            <div class="links"><a href="https://github.com/samoylenkodmitry/crangram/releases">Get CranGram<span aria-hidden="true">↗</span></a><a href="https://github.com/samoylenkodmitry/crangram">Source<span aria-hidden="true">↗</span></a></div>
+          </div></div>
+        </article>
+<article id="note-4" hidden>
+          <div class="portrait"><span class="object brush" aria-hidden="true"><img width="512" height="512" src="./brush.webp" alt="" loading="lazy" draggable="false"></span></div>
+          <div class="sheet"><div class="copy">
+            <p class="folio">05 / Disk cleanup</p>
+            <h2 id="title-4">Cransweep</h2>
+            <p id="copy-4">Cransweep finds old build output and caches on macOS and Linux. It shows how much space each folder takes and lets you decide what to remove.</p>
+            <div class="links"><a href="https://github.com/samoylenkodmitry/cransweep/releases">Get Cransweep<span aria-hidden="true">↗</span></a><a href="https://github.com/samoylenkodmitry/cransweep">Source<span aria-hidden="true">↗</span></a></div>
+          </div></div>
+        </article>
+<article id="note-5" hidden>
+          <div class="portrait"><span class="object laptop" aria-hidden="true"><img width="512" height="512" src="./laptop.webp" alt="" loading="lazy" draggable="false"></span></div>
+          <div class="sheet"><div class="copy">
+            <p class="folio">06 / Remote desktop</p>
+            <h2 id="title-5">CranDesk</h2>
+            <p id="copy-5">CranDesk connects devices directly over a local network or Tailscale. It sends only the parts of the screen that change as you work.</p>
+            <div class="links"><a href="https://github.com/samoylenkodmitry/crandesk/releases">Get CranDesk<span aria-hidden="true">↗</span></a><a href="https://github.com/samoylenkodmitry/crandesk">Source<span aria-hidden="true">↗</span></a></div>
+          </div></div>
+        </article>
+<article id="note-6" hidden>
+          <div class="portrait"><span class="object headset" aria-hidden="true"><img width="512" height="512" src="./headset.webp" alt="" loading="lazy" draggable="false"><span class="glow"></span></span></div>
+          <div class="sheet"><div class="copy">
+            <p class="folio">07 / Virtual desktop</p>
+            <h2 id="title-6">CranVR</h2>
+            <p id="copy-6">I use CranVR to see my Mac displays in a Meta Quest headset. It can also stream Windows VR games from the Mac.</p>
+            <div class="links"><a href="https://github.com/samoylenkodmitry/cranvr/releases">Get CranVR<span aria-hidden="true">↗</span></a><a href="https://github.com/samoylenkodmitry/cranvr">Source<span aria-hidden="true">↗</span></a></div>
+          </div></div>
+        </article>
+<article id="note-7" hidden>
+          <div class="portrait"><span class="object keyboard" aria-hidden="true"><img width="512" height="512" src="./keyboard.webp" alt="" loading="lazy" draggable="false"><span class="key"></span></span></div>
+          <div class="sheet"><div class="copy">
+            <p class="folio">08 / On-screen keyboard</p>
+            <h2 id="title-7">Cranboard</h2>
+            <p id="copy-7">Cranboard draws each key with a shader. The keyboard supports swipe typing and works offline on iOS and Android.</p>
+            <div class="links"><a href="https://cranboard.dmitrysamoylenko.in/">See the keyboard<span aria-hidden="true">↗</span></a><a href="https://apps.apple.com/app/id6841859180">App Store<span aria-hidden="true">↗</span></a></div>
+          </div></div>
+        </article>
+<article id="note-8" hidden>
+          <div class="portrait"><span class="object translator" aria-hidden="true"><img width="512" height="512" src="./translator.webp" alt="" loading="lazy" draggable="false"><span class="glow"></span></span></div>
+          <div class="sheet"><div class="copy">
+            <p class="folio">09 / Speech translator</p>
+            <h2 id="title-8">Cranslate</h2>
+            <p id="copy-8">Cranslate translates speech on a phone or watch. You can download the language models before a trip and use them without a network connection.</p>
+            <div class="links"><a href="https://cranslate.dmitrysamoylenko.in/">Get Cranslate<span aria-hidden="true">↗</span></a><a href="https://github.com/samoylenkodmitry/cranslate-models">Models<span aria-hidden="true">↗</span></a></div>
+          </div></div>
+        </article>
+<article id="note-9" hidden>
+          <div class="portrait"><span class="object wallet" aria-hidden="true"><img width="512" height="512" src="./wallet.webp" alt="" loading="lazy" draggable="false"></span></div>
+          <div class="sheet"><div class="copy">
+            <p class="folio">10 / Document scanner</p>
+            <h2 id="title-9">CranScan</h2>
+            <p id="copy-9">CranScan turns photos of paper documents into scans. It runs the image processing models on your device, so the documents stay there.</p>
+            <div class="links"><a href="https://cranscan.dmitrysamoylenko.in/">Get CranScan<span aria-hidden="true">↗</span></a><a href="https://github.com/samoylenkodmitry/cranscan-models">Models<span aria-hidden="true">↗</span></a></div>
+          </div></div>
+        </article>
+<article id="note-10" hidden>
+          <div class="portrait"><span class="object watch" aria-hidden="true"><img width="512" height="512" src="./watch.webp" alt="" loading="lazy" draggable="false"><span class="glow"></span></span></div>
+          <div class="sheet"><div class="copy">
+            <p class="folio">11 / Watch game</p>
+            <h2 id="title-10">Orbit Breaker</h2>
+            <p id="copy-10">You turn the crown to move a paddle around the rim of your watch. Each bounce sends the ball back at the bricks. The game runs on Wear OS and Apple Watch.</p>
+            <div class="links"><a href="https://orbitbreaker.dmitrysamoylenko.in/">See the game<span aria-hidden="true">↗</span></a><a href="https://apps.apple.com/app/id6821956842">App Store<span aria-hidden="true">↗</span></a></div>
+          </div></div>
+        </article>
+<article id="note-11" hidden>
+          <div class="portrait"><span class="object chest" aria-hidden="true"><img width="512" height="512" src="./chest.webp" alt="" loading="lazy" draggable="false"><span class="glow"></span></span></div>
+          <div class="sheet"><div class="copy">
+            <p class="folio">12 / Dungeon crawler</p>
+            <h2 id="title-11">Undercroft</h2>
+            <p id="copy-11">Undercroft is a cooperative game. You can meet other players in the daylight above ground and explore the catacombs together.</p>
+            <div class="links"><a href="https://la.dmitrysamoylenko.in/">Play in browser<span aria-hidden="true">↗</span></a></div>
+          </div></div>
+        </article>
+</div>
+    <div class="pager">
+      <button id="prev" aria-label="Previous project">←</button>
+      <span><span id="position"></span> / 12</span>
+      <button id="next" aria-label="Next project">→</button>
+    </div>
+  </div>
+</dialog>
 </body>
 </html>

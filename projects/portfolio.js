@@ -1,18 +1,18 @@
-export class Catalogue {
+export class Portfolio {
     __destroy_into_raw() {
         const ptr = this.__wbg_ptr;
         this.__wbg_ptr = 0;
-        CatalogueFinalization.unregister(this);
+        PortfolioFinalization.unregister(this);
         return ptr;
     }
     free() {
         const ptr = this.__destroy_into_raw();
-        wasm.__wbg_catalogue_free(ptr, 0);
+        wasm.__wbg_portfolio_free(ptr, 0);
     }
     constructor() {
         try {
             const retptr = wasm.__wbindgen_add_to_stack_pointer(-16);
-            wasm.catalogue_new(retptr);
+            wasm.portfolio_new(retptr);
             var r0 = getDataViewMemory0().getInt32(retptr + 4 * 0, true);
             var r1 = getDataViewMemory0().getInt32(retptr + 4 * 1, true);
             var r2 = getDataViewMemory0().getInt32(retptr + 4 * 2, true);
@@ -20,24 +20,22 @@ export class Catalogue {
                 throw takeObject(r1);
             }
             this.__wbg_ptr = r0;
-            CatalogueFinalization.register(this, this.__wbg_ptr, this);
+            PortfolioFinalization.register(this, this.__wbg_ptr, this);
             return this;
         } finally {
             wasm.__wbindgen_add_to_stack_pointer(16);
         }
     }
     /**
-     * @param {string} category
      * @param {string} query
+     * @param {number | null} [index]
      */
-    select(category, query) {
+    update(query, index) {
         try {
             const retptr = wasm.__wbindgen_add_to_stack_pointer(-16);
-            const ptr0 = passStringToWasm0(category, wasm.__wbindgen_export, wasm.__wbindgen_export2);
+            const ptr0 = passStringToWasm0(query, wasm.__wbindgen_export, wasm.__wbindgen_export2);
             const len0 = WASM_VECTOR_LEN;
-            const ptr1 = passStringToWasm0(query, wasm.__wbindgen_export, wasm.__wbindgen_export2);
-            const len1 = WASM_VECTOR_LEN;
-            wasm.catalogue_select(retptr, this.__wbg_ptr, ptr0, len0, ptr1, len1);
+            wasm.portfolio_update(retptr, this.__wbg_ptr, ptr0, len0, isLikeNone(index) ? Number.MAX_SAFE_INTEGER : (index) >>> 0);
             var r0 = getDataViewMemory0().getInt32(retptr + 4 * 0, true);
             var r1 = getDataViewMemory0().getInt32(retptr + 4 * 1, true);
             if (r1) {
@@ -48,7 +46,7 @@ export class Catalogue {
         }
     }
 }
-if (Symbol.dispose) Catalogue.prototype[Symbol.dispose] = Catalogue.prototype.free;
+if (Symbol.dispose) Portfolio.prototype[Symbol.dispose] = Portfolio.prototype.free;
 function __wbg_get_imports() {
     const import0 = {
         __proto__: null,
@@ -142,9 +140,9 @@ function __wbg_get_imports() {
     };
 }
 
-const CatalogueFinalization = (typeof FinalizationRegistry === 'undefined')
+const PortfolioFinalization = (typeof FinalizationRegistry === 'undefined')
     ? { register: () => {}, unregister: () => {} }
-    : new FinalizationRegistry(ptr => wasm.__wbg_catalogue_free(ptr, 1));
+    : new FinalizationRegistry(ptr => wasm.__wbg_portfolio_free(ptr, 1));
 
 function addHeapObject(obj) {
     if (heap_next === heap.length) heap.push(heap.length + 1);
