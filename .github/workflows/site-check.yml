@@ -46,7 +46,9 @@ jobs:
           test -s _site/projects/desk.webp
           test -s _site/projects/mobile.webp
           test -s _site/projects/motion.js
-          test -s _site/projects/material.js
+          test -s _site/projects/studio.js
+          test -s _site/projects/surfaces.webp
+          grep -q 'data-cmd="grab"' _site/projects/index.html
           test -s _site/projects/watch.js
           grep -q 'My recent work' _site/projects/index.html
           grep -q 'data-slug="crangram"' _site/projects/index.html
