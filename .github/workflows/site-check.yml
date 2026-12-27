@@ -45,14 +45,17 @@ jobs:
           test -s _site/projects/portfolio_bg.wasm
           test -s _site/projects/desk.webp
           test -s _site/projects/mobile.webp
-          test -s _site/projects/motion.js
+          test -s _site/projects/page.js
           test -s _site/projects/studio.js
           test -s _site/projects/surfaces.webp
-          grep -q 'data-cmd="grab"' _site/projects/index.html
-          test -s _site/projects/watch.js
+          grep -q 'id="cranpose-canvas"' _site/projects/index.html
+          test -s _site/projects/portfolio.js
+          test -s _site/projects/rag.webp
+          test -s _site/projects/leaves.svg
+          test -s _site/projects/walnut.webp
           grep -q 'My recent work' _site/projects/index.html
           grep -q 'data-slug="crangram"' _site/projects/index.html
-          for file in $(grep -Eo 'src="\./[a-z]+\.webp' _site/projects/index.html | cut -d '"' -f2 | sort -u); do
-            test -s "_site/projects/$file"
+          for model in $(grep -Eo 'data-model="[a-z]+"' _site/projects/index.html | cut -d '"' -f2); do
+            test -s "_site/projects/$model.webp"
           done
           grep -q 'href="/projects/"' _site/index.html

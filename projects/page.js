@@ -1,139 +1,154 @@
-// All twelve fallback links point straight to a project. Add the desk
-// interaction only after the Cranpose composition has started.
-async function mount() {
-  const { default: init, Portfolio } = await import('./portfolio.js?v=desk')
-  await init({ module_or_path: new URL('./portfolio_bg.wasm?v=desk', import.meta.url) })
-  const desk = new Portfolio()
-  const detail = document.querySelector('#detail')
-  const cards = [...document.querySelectorAll('[data-index]')]
-  const find = document.querySelector('#find')
-  const search = document.querySelector('#search')
-  const field = search.querySelector('input')
-  const nav = document.querySelector('nav')
-  let active
-  function show(index) {
-    const origin =
-      index !== undefined && !detail.open && history.state?.desk
-        ? cards[index].querySelector('.object').getBoundingClientRect()
-        : null
-    active = index
-    desk.update(field.value, active)
-    if (index === undefined) {
-      detail.close()
-    } else {
-      if (!detail.open) detail.showModal()
-      detail.scrollTop = 0
-      if (origin && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        const portrait = detail.querySelector('article:not([hidden]) .portrait')
-        const target = portrait.getBoundingClientRect()
-        const x = origin.x + origin.width / 2 - target.x - target.width / 2
-        const y = origin.y + origin.height / 2 - target.y - target.height / 2
-        const scale = origin.width / target.width
-        portrait.animate(
-          [
-            { transform: 'translate(' + x + 'px,' + y + 'px) scale(' + scale + ')' },
-            { transform: 'none' },
-          ],
-          { duration: 420, easing: 'cubic-bezier(.19,.75,.28,1)' },
-        )
-      }
-    }
+import init, * as app from './portfolio.js?v=table'
+const canvas = document.querySelector('#cranpose-canvas')
+
+async function art(name) {
+  const img = new Image()
+  img.src = new URL(name + (name === 'leaves' ? '.svg' : '.webp'), import.meta.url)
+  await img.decode()
+  const surface = document.createElement('canvas')
+  if (name === 'leaves') img.width = img.height = 760
+  surface.width = img.width
+  surface.height = img.height
+  const ctx = surface.getContext('2d')
+  if (['desk', 'mobile', 'walnut'].includes(name)) ctx.filter = 'saturate(.69) brightness(1.05)'
+  if (name === 'rag') {
+    ctx.shadowBlur = 16
+    ctx.shadowColor = '#190700cc'
+    ctx.shadowOffsetX = 10
+    ctx.shadowOffsetY = 14
   }
-  function fromURL() {
-    const index = cards.findIndex((card) => '#' + card.dataset.slug === location.hash)
-    show(index < 0 ? undefined : index)
+  if (name === 'leaves') ctx.filter = 'blur(7px)'
+  ctx.drawImage(img, 0, 0, img.width, img.height)
+  if (name === 'desk' || name === 'mobile') {
+    const mask = ctx.createLinearGradient(0, 0, 0, img.height)
+    mask.addColorStop(0.7, 'black')
+    mask.addColorStop(1, 'transparent')
+    ctx.globalCompositeOperation = 'destination-in'
+    ctx.fillStyle = mask
+    ctx.fillRect(0, 0, img.width, img.height)
   }
-  function change(index, push = false) {
-    const fragment = index === undefined ? '' : '#' + cards[index].dataset.slug
-    history[push ? 'pushState' : 'replaceState'](
-      push ? { desk: true } : history.state,
-      '',
-      location.pathname + location.search + fragment,
-    )
-    show(index)
-  }
-  function dismiss() {
-    if (history.state?.desk) history.back()
-    else change(undefined)
-  }
-  function move(direction) {
-    change((active + direction + cards.length) % cards.length)
-  }
-  for (const card of cards) {
-    card.setAttribute('aria-haspopup', 'dialog')
-    card.onclick = (event) => {
-      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
-      event.preventDefault()
-      change(Number(card.dataset.index), true)
-    }
-  }
-  addEventListener('popstate', fromURL)
-  addEventListener('hashchange', fromURL)
-  detail.querySelector('.close').onclick = dismiss
-  detail.onclick = (event) => {
-    if (!event.target.closest('.sheet,.bench,.pager,button')) dismiss()
-  }
-  let touch
-  detail.addEventListener(
-    'touchstart',
-    (event) => {
-      touch =
-        event.touches.length === 1 && !event.target.closest('.interactive .bench')
-          ? event.touches[0]
-          : undefined
-    },
-    { passive: true },
-  )
-  detail.addEventListener(
-    'touchend',
-    (event) => {
-      if (!touch || !getSelection().isCollapsed) return
-      const dx = event.changedTouches[0].clientX - touch.clientX
-      const dy = event.changedTouches[0].clientY - touch.clientY
-      if (Math.abs(dx) > Math.max(64, Math.abs(dy) * 2)) move(dx < 0 ? 1 : -1)
-      touch = undefined
-    },
-    { passive: true },
-  )
-  detail.oncancel = (event) => {
-    event.preventDefault()
-    dismiss()
-  }
-  document.querySelector('#prev').onclick = () => move(-1)
-  document.querySelector('#next').onclick = () => move(1)
-  function toggleSearch(open) {
-    search.hidden = !open
-    nav.hidden = open
-    if (open) {
-      field.focus()
-    } else {
-      field.value = ''
-      desk.update('')
-      find.focus()
-    }
-  }
-  find.hidden = false
-  find.onclick = () => toggleSearch(true)
-  field.oninput = () => desk.update(field.value)
-  document.querySelector('#reset').onclick = document.querySelector('#empty button').onclick = () =>
-    toggleSearch(false)
-  document.addEventListener('keydown', (event) => {
-    if (event.metaKey || event.ctrlKey || event.altKey) return
-    if (detail.open) {
-      if (event.key === 'ArrowRight') move(1)
-      if (event.key === 'ArrowLeft') move(-1)
-    } else if (event.key === '/' && event.target !== field) {
-      event.preventDefault()
-      toggleSearch(true)
-    } else if (event.key === 'Escape' && !search.hidden) {
-      event.preventDefault()
-      toggleSearch(false)
-    } else if (event.key === 'Enter' && event.target === field) {
-      event.preventDefault()
-      cards.find((card) => !card.parentElement.hidden)?.click()
-    }
-  })
-  fromURL()
+  app.texture(name, img.width, img.height, ctx.getImageData(0, 0, img.width, img.height).data)
 }
-mount().catch((error) => console.warn('Using direct project links', error))
-import('./motion.js?v=solid').catch((error) => console.warn('Desk effects unavailable', error))
+
+const names = [...document.querySelectorAll('[data-model]')].map((node) => node.dataset.model)
+const reduced = matchMedia('(prefers-reduced-motion: reduce)')
+let studio
+async function mount() {
+  const wasm = init({ module_or_path: new URL('portfolio_bg.wasm?v=table', import.meta.url) })
+  const models = import('./studio.js?v=table').catch(() => null)
+  await wasm
+  const background = Promise.all(['desk', 'mobile', 'walnut', 'rag', 'leaves'].map(art))
+  studio = await models
+  async function fallback() {
+    studio = null
+    await Promise.all(names.map(art))
+  }
+  let ready
+  try {
+    if (studio) ready = studio.prepare(app, names).catch(fallback)
+    else await fallback()
+  } catch {
+    await fallback()
+  }
+  await background
+  await app.start()
+  document.body.className = 'ready'
+  document.documentElement.classList.remove('loading')
+  Promise.resolve(ready).then(() => {
+    document.body.dataset.models = studio ? 'live' : 'static'
+  })
+}
+try {
+  await mount()
+} catch (error) {
+  document.documentElement.classList.remove('loading')
+  document.body.className = ''
+  console.error('Cranpose could not start', error)
+  throw error
+}
+// Mobile keyboards need an editable element. Only Cranpose draws the query.
+const input = document.createElement('input')
+input.type = 'search'
+input.ariaLabel = 'Find a project'
+input.autocomplete = 'off'
+input.maxLength = 18
+input.hidden = true
+input.oninput = () => app.search(input.value)
+document.body.append(input)
+globalThis.deskHost = {
+  activate(name, x, y, key) {
+    if (!studio) return false
+    studio.operate(name, x, y, key)
+    return true
+  },
+  navigate(url) {
+    location.assign(url)
+  },
+  fragment(slug) {
+    if (slug) history.pushState(null, '', '#' + slug)
+    else history.replaceState(null, '', location.pathname + location.search)
+  },
+  keyboard(open) {
+    input.hidden = !open
+    if (open) input.focus({ preventScroll: true })
+    else {
+      input.value = ''
+      canvas.focus({ preventScroll: true })
+    }
+  },
+  steering(value) {
+    studio?.setAim(value)
+  },
+}
+let frame, last
+function step(now) {
+  frame = 0
+  if (app.tick((now - last) / 1000, reduced.matches)) frame = requestAnimationFrame(step)
+  last = now
+}
+function animate() {
+  if (frame) return
+  last = performance.now()
+  frame = requestAnimationFrame(step)
+}
+for (const type of ['pointerdown', 'pointermove', 'pointerup', 'pointercancel']) {
+  canvas.addEventListener(type, (e) => {
+    if (!e.isPrimary || (type === 'pointerdown' && e.button !== 0)) return
+    if (type === 'pointerdown') canvas.setPointerCapture(e.pointerId)
+    const { left, top, width } = canvas.getBoundingClientRect()
+    canvas.style.cursor = app.pointer(
+      type,
+      (e.clientX - left) / width,
+      (e.clientY - top) / width,
+      e.timeStamp,
+    )
+    if (e.buttons || type !== 'pointermove') animate()
+  })
+}
+canvas.addEventListener(
+  'wheel',
+  (e) => {
+    if (e.ctrlKey) return
+    e.preventDefault()
+    app.scroll(
+      (e.deltaY * (e.deltaMode === 1 ? 18 : e.deltaMode === 2 ? canvas.clientHeight : 1)) /
+        canvas.clientWidth,
+    )
+  },
+  { passive: false },
+)
+window.addEventListener(
+  'keydown',
+  (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return
+    if (e.target === input) {
+      if (!['Enter', 'Escape', 'Tab'].includes(e.key)) return
+      if (e.key !== 'Escape') canvas.focus({ preventScroll: true })
+    }
+    if (app.key(e.key, e.shiftKey)) e.preventDefault()
+  },
+  true,
+)
+const fromUrl = () => app.open_hash(location.hash.slice(1))
+window.addEventListener('hashchange', fromUrl)
+requestAnimationFrame(() => requestAnimationFrame(fromUrl))
