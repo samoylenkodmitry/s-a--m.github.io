@@ -1,93 +1,101 @@
-// The print has three nested frames per revolution. Travelling a full step
-// lands exactly on the next copy, so the browser only needs one texture.
-const image = document.querySelector('.spiral')
-const tile = document.querySelector('.tile')
-const motion = matchMedia('(prefers-reduced-motion: reduce)')
-const step = Math.log(1 / .52)
-const slope = 3 * step / (2 * Math.PI)
-const distance = step / (1 + slope ** 2)
-let offset = 0, start = null, frame = 0
-function paint(value) {
-  offset = value
-  const travel = (value - Math.floor(value)) * distance
-  image.style.transform = 'rotate(' + travel * slope + 'rad) scale(' + Math.exp(travel) + ')'
-}
-function turn(duration = 1250) {
-  cancelAnimationFrame(frame)
-  if (motion.matches) return paint(offset + .25)
-  const origin = offset, now = performance.now()
-  function tick(time) {
-    const t = Math.min(1, Math.max(0, (time - now) / duration))
-    paint(origin + (1 - Math.cos(Math.PI * t)) / 2)
-    if (t < 1) frame = requestAnimationFrame(tick)
-  }
-  frame = requestAnimationFrame(tick)
-}
-document.querySelector('figcaption').hidden = false
-document.querySelector('#turn').onclick = () => turn()
-tile.classList.add('active')
-tile.onpointerdown = event => {
-  if (!event.isPrimary || event.button !== 0) return
-  cancelAnimationFrame(frame)
-  start = {x: event.clientX, offset, moved:false}
-  tile.setPointerCapture(event.pointerId)
-}
-tile.onpointermove = event => {
-  if (event.pointerType === 'mouse' && !motion.matches) {
-    const box = tile.getBoundingClientRect()
-    tile.style.setProperty('--x', ((event.clientX - box.left) / box.width * 100) + '%')
-    tile.style.setProperty('--y', ((event.clientY - box.top) / box.height * 100) + '%')
-  }
-  if (!start || !tile.hasPointerCapture(event.pointerId)) return
-  const dx = event.clientX - start.x
-  if (Math.abs(dx) > 3) start.moved = true
-  if (start.moved) paint(start.offset + dx / tile.clientWidth * 1.75)
-}
-tile.onpointerup = event => {
-  if (start && !start.moved && tile.hasPointerCapture(event.pointerId)) turn()
-  start = null
-}
-tile.onlostpointercapture = () => { start = null }
-// Give a single slow turn after the print first comes into view.
-if (!motion.matches && 'IntersectionObserver' in window) {
-  const entrance = new IntersectionObserver(([entry]) => {
-    if (!entry.isIntersecting || !image.naturalWidth) return
-    entrance.disconnect()
-    if (!start && !offset && !motion.matches) turn(3200)
-  }, {threshold: .65})
-  image.decode().then(() => entrance.observe(tile)).catch(() => {})
-}
-
-// Keep all links usable during load and on browsers without WebAssembly.
+// All twelve fallback links point straight to a project. Add the desk
+// interaction only after the Cranpose composition has started.
 async function mount() {
-  const {default:init, Catalogue} = await import('./portfolio.js')
-  await init()
-  const model = new Catalogue()
-  const field = document.querySelector('input')
-  const filters = document.querySelector('.filters')
-  let category = 'All'
-  function apply() {
-    model.select(category, field.value)
+  const {default: init, Portfolio} = await import('./portfolio.js?v=desk')
+  await init({module_or_path:new URL('./portfolio_bg.wasm?v=desk',import.meta.url)})
+  const desk = new Portfolio()
+  const detail = document.querySelector('#detail')
+  const cards = [...document.querySelectorAll('[data-index]')]
+  const find = document.querySelector('#find')
+  const search = document.querySelector('#search')
+  const field = search.querySelector('input')
+  const nav = document.querySelector('nav')
+  let active
+  function show(index) {
+    active = index
+    desk.update(field.value, active)
+    if (index === undefined) {
+      detail.close()
+    } else {
+      if (!detail.open) detail.showModal()
+      detail.scrollTop = 0
+    }
   }
-  field.oninput = apply
-  filters.onclick = event => {
-    if (event.target.tagName !== 'BUTTON') return
-    category = event.target.id
-    apply()
+  function fromURL() {
+    const index = cards.findIndex(card => '#' + card.dataset.slug === location.hash)
+    show(index < 0 ? undefined : index)
   }
-  document.querySelector('#empty button').onclick = () => {
-    category = 'All'
-    field.value = ''
-    apply()
-    field.focus()
+  function change(index, push = false) {
+    const fragment = index === undefined ? '' : '#' + cards[index].dataset.slug
+    history[push ? 'pushState' : 'replaceState'](push ? {desk:true} : history.state, '', location.pathname + location.search + fragment)
+    show(index)
   }
-  document.addEventListener('keydown', event => {
-    if (event.key === '/' && event.target !== field && !event.metaKey && !event.ctrlKey && !event.altKey) {
+  function dismiss() {
+    if (history.state?.desk) history.back()
+    else change(undefined)
+  }
+  function move(direction) {
+    change((active + direction + cards.length) % cards.length)
+  }
+  for (const card of cards) {
+    card.setAttribute('aria-haspopup','dialog')
+    card.onclick = event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
       event.preventDefault()
+      change(Number(card.dataset.index),true)
+    }
+  }
+  addEventListener('popstate', fromURL)
+  addEventListener('hashchange', fromURL)
+  detail.querySelector('.close').onclick = dismiss
+  detail.onclick = event => {
+    if (!event.target.closest('.sheet,.object,.pager,button')) dismiss()
+  }
+  let touch
+  detail.addEventListener('touchstart', event => {
+    touch = event.touches.length === 1 ? event.touches[0] : undefined
+  }, {passive:true})
+  detail.addEventListener('touchend', event => {
+    if (!touch || !getSelection().isCollapsed) return
+    const dx = event.changedTouches[0].clientX - touch.clientX
+    const dy = event.changedTouches[0].clientY - touch.clientY
+    if (Math.abs(dx) > Math.max(64, Math.abs(dy) * 2)) move(dx < 0 ? 1 : -1)
+    touch = undefined
+  }, {passive:true})
+  detail.oncancel = event => { event.preventDefault(); dismiss() }
+  document.querySelector('#prev').onclick = () => move(-1)
+  document.querySelector('#next').onclick = () => move(1)
+  function toggleSearch(open) {
+    search.hidden = !open
+    nav.hidden = open
+    if (open) {
       field.focus()
+    } else {
+      field.value = ''
+      desk.update('')
+      find.focus()
+    }
+  }
+  find.hidden = false
+  find.onclick = () => toggleSearch(true)
+  field.oninput = () => desk.update(field.value)
+  document.querySelector('#reset').onclick = document.querySelector('#empty button').onclick = () => toggleSearch(false)
+  document.addEventListener('keydown', event => {
+    if (event.metaKey || event.ctrlKey || event.altKey) return
+    if (detail.open) {
+      if (event.key === 'ArrowRight') move(1)
+      if (event.key === 'ArrowLeft') move(-1)
+    } else if (event.key === '/' && event.target !== field) {
+      event.preventDefault()
+      toggleSearch(true)
+    } else if (event.key === 'Escape' && !search.hidden) {
+      event.preventDefault()
+      toggleSearch(false)
+    } else if (event.key === 'Enter' && event.target === field) {
+      event.preventDefault()
+      cards.find(card => !card.parentElement.hidden)?.click()
     }
   })
-  apply()
-  filters.hidden = field.parentElement.hidden = false
+  fromURL()
 }
-mount().catch(error => console.warn('Using the static catalogue', error))
+mount().catch(error => console.warn('Using direct project links',error))

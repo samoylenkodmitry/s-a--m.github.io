@@ -43,5 +43,10 @@ jobs:
           test -f _site/leetcode/index.html
           test -s _site/projects/index.html
           test -s _site/projects/portfolio_bg.wasm
-          test -s _site/projects/spiral.webp
+          test -s _site/projects/desk.webp
+          test -s _site/projects/mobile.webp
+          grep -q 'data-slug="crangram"' _site/projects/index.html
+          for file in $(grep -Eo 'src="\./[a-z]+\.webp"' _site/projects/index.html | cut -d '"' -f2 | sort -u); do
+            test -s "_site/projects/$file"
+          done
           grep -q 'href="/projects/"' _site/index.html
