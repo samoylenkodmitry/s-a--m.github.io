@@ -12,6 +12,8 @@ async function mount() {
   const nav = document.querySelector('nav')
   let active
   function show(index) {
+    const origin = index !== undefined && !detail.open && history.state?.desk
+      ? cards[index].querySelector('.object').getBoundingClientRect() : null
     active = index
     desk.update(field.value, active)
     if (index === undefined) {
@@ -19,6 +21,17 @@ async function mount() {
     } else {
       if (!detail.open) detail.showModal()
       detail.scrollTop = 0
+      if (origin && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const portrait = detail.querySelector('article:not([hidden]) .portrait')
+        const target = portrait.getBoundingClientRect()
+        const x = origin.x + origin.width/2 - target.x - target.width/2
+        const y = origin.y + origin.height/2 - target.y - target.height/2
+        const scale = origin.width / target.width
+        portrait.animate([
+          {transform:'translate('+x+'px,'+y+'px) scale('+scale+')'},
+          {transform:'none'}
+        ],{duration:420,easing:'cubic-bezier(.19,.75,.28,1)'})
+      }
     }
   }
   function fromURL() {
@@ -53,7 +66,7 @@ async function mount() {
   }
   let touch
   detail.addEventListener('touchstart', event => {
-    touch = event.touches.length === 1 ? event.touches[0] : undefined
+    touch = event.touches.length === 1 && !event.target.closest('.interactive .object') ? event.touches[0] : undefined
   }, {passive:true})
   detail.addEventListener('touchend', event => {
     if (!touch || !getSelection().isCollapsed) return
@@ -99,3 +112,4 @@ async function mount() {
   fromURL()
 }
 mount().catch(error => console.warn('Using direct project links',error))
+import('./motion.js').catch(error => console.warn('Desk effects unavailable',error))
