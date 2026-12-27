@@ -12,6 +12,7 @@ github_username:  samoylenkodmitry
 linkedin: dmitrysamoylenko
 header_pages:
   - about.md
+  - projects/index.html
   - leetcode/index.md
 collections:
   leetcode_source:
