@@ -199,6 +199,7 @@ h2{font-size:clamp(39px,5.5vw,65px);margin:.24em 0}
   article{display:block}
   .portrait{width:min(54vw,31dvh,290px);margin:0 auto 24px}
   .sheet{padding:1.55em 1.42em;font-size:clamp(16px,4.15vw,19px)}
+  .sheet:before{inset:-22px -9px}
   h2{font-size:clamp(31px,9.2vw,48px)}
   .links{gap:.6em 1em;font-size:.94em}
   .links a:first-child{padding:.6em .87em}

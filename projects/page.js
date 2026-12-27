@@ -92,6 +92,7 @@ async function mount() {
       event.preventDefault()
       toggleSearch(false)
     } else if (event.key === 'Enter' && event.target === field) {
+      event.preventDefault()
       cards.find(card => !card.parentElement.hidden)?.click()
     }
   })
