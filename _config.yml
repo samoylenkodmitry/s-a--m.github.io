@@ -11,6 +11,7 @@ twitter_username: DmitrySamoylenk
 github_username:  samoylenkodmitry
 linkedin: dmitrysamoylenko
 header_pages:
+  - blog/index.md
   - about.md
   - projects/index.html
   - leetcode/index.md

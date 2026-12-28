@@ -1,0 +1,6 @@
+---
+layout: null
+permalink: /
+---
+{%- assign projects = site.pages | where: "url", "/projects/" | first -%}
+{{ projects.content | replace: './portfolio', '/projects/portfolio' }}

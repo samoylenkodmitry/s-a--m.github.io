@@ -1,4 +1,6 @@
-Personal Developer Blog - https://dmitrysamoylenko.com/
+[Projects](https://dmitrysamoylenko.com/) · [Blog](https://dmitrysamoylenko.com/blog/) · [LeetCode](https://dmitrysamoylenko.com/leetcode/)
+
+The home page uses the same Cranpose build as `/projects/`. Jekyll renders the post index at `/blog/`. Posts retain their original addresses.
 
 LeetCode library generation:
 
