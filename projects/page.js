@@ -1,31 +1,14 @@
-import init, * as app from './portfolio.js?v=table'
+import init, * as app from './portfolio.js?v=case'
 
-async function art(name) {
+async function art(name, wasm) {
   const img = new Image()
-  img.src = new URL(name + (name === 'leaves' ? '.svg' : '.webp'), import.meta.url)
-  await img.decode()
+  img.src = new URL(name + '.webp?v=case', import.meta.url)
+  await Promise.all([img.decode(), wasm])
   const surface = document.createElement('canvas')
-  if (name === 'leaves') img.width = img.height = 760
   surface.width = img.width
   surface.height = img.height
   const ctx = surface.getContext('2d')
-  if (['desk', 'mobile', 'walnut'].includes(name)) ctx.filter = 'saturate(.69) brightness(1.05)'
-  if (name === 'rag') {
-    ctx.shadowBlur = 16
-    ctx.shadowColor = '#190700cc'
-    ctx.shadowOffsetX = 10
-    ctx.shadowOffsetY = 14
-  }
-  if (name === 'leaves') ctx.filter = 'blur(7px)'
   ctx.drawImage(img, 0, 0, img.width, img.height)
-  if (name === 'desk' || name === 'mobile') {
-    const mask = ctx.createLinearGradient(0, 0, 0, img.height)
-    mask.addColorStop(0.7, 'black')
-    mask.addColorStop(1, 'transparent')
-    ctx.globalCompositeOperation = 'destination-in'
-    ctx.fillStyle = mask
-    ctx.fillRect(0, 0, img.width, img.height)
-  }
   app.texture(name, img.width, img.height, ctx.getImageData(0, 0, img.width, img.height).data)
 }
 
@@ -33,29 +16,17 @@ const names = [...document.querySelectorAll('[data-model]')].map((node) => node.
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
 let studio
 async function mount() {
-  const wasm = init({ module_or_path: new URL('portfolio_bg.wasm?v=table', import.meta.url) })
-  const models = import('./studio.js?v=table').catch(() => null)
-  await wasm
-  const background = Promise.all(['desk', 'mobile', 'walnut', 'rag', 'leaves'].map(art))
-  studio = await models
-  async function fallback() {
-    studio = null
-    await Promise.all(names.map(art))
-  }
-  let ready
-  try {
-    if (studio) ready = studio.prepare(app, names).catch(fallback)
-    else await fallback()
-  } catch {
-    await fallback()
-  }
-  await background
+  const wasm = init({ module_or_path: new URL('portfolio_bg.wasm?v=case', import.meta.url) })
+  const models = import('./studio.js?v=case').catch(() => null)
+  await Promise.all(['walnut', ...names].map((name) => art(name, wasm)))
   await app.start()
-  document.body.className = 'ready'
-  document.documentElement.classList.remove('loading')
-  Promise.resolve(ready).then(() => {
+  models.then((module) => {
+    studio = module
+    studio?.prepare(app)
     document.body.dataset.models = studio ? 'live' : 'static'
   })
+  document.body.className = 'ready'
+  document.documentElement.classList.remove('loading')
 }
 try {
   await mount()
