@@ -1,6 +1,6 @@
 body {
   margin: 0;
-  background: #492619;
+  background: #30180e;
   color: #17213b;
 }
 .loading main {
@@ -8,7 +8,7 @@ body {
 }
 .loading body {
   height: 100dvh;
-  background: #492619 url(walnut.webp) center/cover;
+  background: #30180e url(walnut.webp?v=case) center/cover;
 }
 main {
   padding: 2rem;

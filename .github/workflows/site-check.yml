@@ -43,15 +43,12 @@ jobs:
           test -f _site/leetcode/index.html
           test -s _site/projects/index.html
           test -s _site/projects/portfolio_bg.wasm
-          test -s _site/projects/desk.webp
-          test -s _site/projects/mobile.webp
           test -s _site/projects/page.js
           test -s _site/projects/studio.js
           test -s _site/projects/surfaces.webp
           grep -q 'id="cranpose-canvas"' _site/projects/index.html
           test -s _site/projects/portfolio.js
-          test -s _site/projects/rag.webp
-          test -s _site/projects/leaves.svg
+          test -s _site/projects/SourceSerif-license.txt
           test -s _site/projects/walnut.webp
           grep -q 'My recent work' _site/projects/index.html
           grep -q 'data-slug="crangram"' _site/projects/index.html
