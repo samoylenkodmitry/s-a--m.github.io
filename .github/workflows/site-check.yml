@@ -48,4 +48,11 @@ jobs:
           test -s _site/projects/SourceSerif-license.txt
           grep -q 'id="about-crangram"' _site/projects/index.html
           test "$(grep -c '<article data-object=' _site/projects/index.html)" = 12
-          grep -q 'href="/projects/"' _site/index.html
+          grep -q 'id="cranpose-canvas"' _site/index.html
+          grep -q '/projects/portfolio.js?v=' _site/index.html
+          grep -q '/projects/portfolio_bg.wasm?v=' _site/index.html
+          grep -q 'href="https://dmitrysamoylenko.com/blog/"' _site/index.html
+          grep -q 'href="https://dmitrysamoylenko.com/leetcode/"' _site/index.html
+          grep -q 'class="post-list"' _site/blog/index.html
+          grep -q 'href="/projects/"' _site/blog/index.html
+          grep -q 'href="/blog/"' _site/leetcode/index.html
