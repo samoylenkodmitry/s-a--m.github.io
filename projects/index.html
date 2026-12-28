@@ -7,19 +7,37 @@ permalink: /projects/
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dmitry Samoylenko · Selected software projects</title>
-<meta name="description" content="Explore Dmitry Samoylenko’s recent work. Try Cranpose in the browser or open a project for downloads and source code.">
-<meta name="theme-color" content="#122119">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dmitry Samoylenko · Projects</title>
+<meta name="description" content="Dmitry Samoylenko writes apps in Rust. Try Cranpose in the browser. Open a project for its download or its source code.">
+<meta name="theme-color" content="#06101f">
 <link rel="canonical" href="https://dmitrysamoylenko.com/projects/">
-<link rel="icon" href="./book.webp?v=case">
-<link rel="stylesheet" href="./paper.css?v=case">
-<link rel="modulepreload" href="./portfolio.js?v=case">
-<script>document.documentElement.classList.add('loading')</script>
-<script type="module" onerror="document.documentElement.classList.remove('loading')" src="./page.js?v=case"></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23081528'/%3E%3Cpath fill='%23fbe0a6' d='M30 40 38 30 14 8z'/%3E%3Cpath fill='%23c98f3f' d='M30 40 14 8 20 32z'/%3E%3Cpath fill='%23e9b765' d='M38 30 40 6 30 26z'/%3E%3Cpath fill='%23f2cd86' d='M20 32 4 27 28 46zM36 34 50 16 33 46z'/%3E%3Cpath fill='%23b87a2e' d='M50 16 60 25 48 22zM20 32 38 32 30 54z'/%3E%3C/svg%3E">
+<link rel="modulepreload" href="./portfolio.js?v=a0dc28b2b2">
+<style>
+html{background:#06101f;color:#e9eefb;color-scheme:dark}
+body{margin:0;min-height:100dvh;background:radial-gradient(circle at 60% 18%,#1b3f66 0,#0a1c38 32%,#06101f 70%) fixed}
+main{max-width:44rem;margin:auto;padding:2.5rem 1.25rem;font:1rem/1.55 system-ui,sans-serif}
+h1,h2{font-family:Georgia,serif;font-weight:600;color:#fdf4e0}
+h1{font-size:2.2rem;margin:0 0 .5rem}
+article{padding:1rem 0;border-top:1px solid #ffffff22}
+article h2{margin:0;font-size:1.35rem}
+article p{margin:.3rem 0 .6rem}
+small{color:#f2cd86;letter-spacing:.12em;text-transform:uppercase}
+a{color:#f2cd86;display:inline-block;min-height:1.6rem;margin-right:1.2rem}
+canvas{position:fixed;inset:0;width:100%;height:100%;outline:0;touch-action:none;visibility:hidden}
+.loading main,.ready main{display:none}
+.loading body::after{content:"";position:fixed;left:50%;top:50%;width:9rem;height:2px;margin-left:-4.5rem;border-radius:1px;background:linear-gradient(90deg,#f2cd8600,#f2cd86,#f2cd8600);animation:wait 1.4s ease-in-out infinite}
+.ready,.ready body{overflow:hidden;overscroll-behavior:none}
+.ready canvas{visibility:visible}
+.cranpose-mirror:not(span):focus-visible{opacity:1!important;box-sizing:border-box!important;margin:0!important;padding:0!important;border:0!important;border-radius:14px!important;color:transparent!important;background:none!important;outline:2px solid #f2cd86!important;outline-offset:2px}
+@keyframes wait{50%{transform:scaleX(.25);opacity:.35}}
+@media(prefers-reduced-motion:reduce){.loading body::after{animation:none}}
+</style>
+<script>document.documentElement.className='loading'</script>
 </head>
 <body>
-<canvas id="cranpose-canvas" tabindex="0" aria-label="My recent work. Tap a project object to use it. Drag it between compartments or read its label."></canvas>
+<canvas id="cranpose-canvas" tabindex="0" aria-label="A lake at night. The arrow keys choose a project. Enter operates its object."></canvas>
 <main>
 <h1>Dmitry Samoylenko</h1>
 <nav>
@@ -27,21 +45,72 @@ permalink: /projects/
 <a href="https://dmitrysamoylenko.com/">Blog</a>
 <a href="https://cv.dmitrysamoylenko.in/">CV</a>
 </nav>
-<h2>My recent work</h2>
-<article data-model="book" data-slug="cranpose"><h2>Cranpose</h2><p>I built Cranpose to write interfaces in Rust with a programming model inspired by Jetpack Compose. The Explainer demo shows how the framework draws selectable text on curved surfaces.</p><a href="https://samoylenkodmitry.github.io/Cranpose/?tab=explainer">Try the demo<span aria-hidden="true">↗</span></a> <a href="https://github.com/samoylenkodmitry/Cranpose">Source<span aria-hidden="true">↗</span></a></article>
-<article data-model="computer" data-slug="cranos"><h2>CranOS</h2><p>CranOS boots straight into a Cranpose desktop on my laptop. It runs a local language model on the same GPU that draws the windows.</p><a href="https://github.com/samoylenkodmitry/cranos">View source<span aria-hidden="true">↗</span></a> <a href="https://github.com/samoylenkodmitry/cranos/blob/main/docs/architecture.md">Architecture<span aria-hidden="true">↗</span></a></article>
-<article data-model="cassette" data-slug="cranamp"><h2>Cranamp</h2><p>Cranamp plays music in a classic Winamp interface. You can load a skin and play your own files in the browser.</p><a href="https://samoylenkodmitry.github.io/cranamp/">Try the player<span aria-hidden="true">↗</span></a> <a href="https://cranamp.dmitrysamoylenko.in/">Get the app<span aria-hidden="true">↗</span></a></article>
-<article data-model="letter" data-slug="crangram"><h2>CranGram</h2><p>I wrote this Telegram client in Rust. It supports voice calls and secret chats. Cranpose gives the desktop and phone versions a shared interface.</p><a href="https://github.com/samoylenkodmitry/crangram/releases">Get CranGram<span aria-hidden="true">↗</span></a> <a href="https://github.com/samoylenkodmitry/crangram">Source<span aria-hidden="true">↗</span></a></article>
-<article data-model="brush" data-slug="cransweep"><h2>Cransweep</h2><p>Cransweep finds old build output and caches on macOS and Linux. It shows how much space each folder takes and lets you decide what to remove.</p><a href="https://github.com/samoylenkodmitry/cransweep/releases">Get Cransweep<span aria-hidden="true">↗</span></a> <a href="https://github.com/samoylenkodmitry/cransweep">Source<span aria-hidden="true">↗</span></a></article>
-<article data-model="laptop" data-slug="crandesk"><h2>CranDesk</h2><p>CranDesk connects devices directly over a local network or Tailscale. It sends only the parts of the screen that change as you work.</p><a href="https://github.com/samoylenkodmitry/crandesk/releases">Get CranDesk<span aria-hidden="true">↗</span></a> <a href="https://github.com/samoylenkodmitry/crandesk">Source<span aria-hidden="true">↗</span></a></article>
-<article data-model="headset" data-slug="cranvr"><h2>CranVR</h2><p>I use CranVR to see my Mac displays in a Meta Quest headset. It can also stream Windows VR games from the Mac.</p><a href="https://github.com/samoylenkodmitry/cranvr/releases">Get CranVR<span aria-hidden="true">↗</span></a> <a href="https://github.com/samoylenkodmitry/cranvr">Source<span aria-hidden="true">↗</span></a></article>
-<article data-model="keyboard" data-slug="cranboard"><h2>Cranboard</h2><p>Cranboard draws each key with a shader. The keyboard supports swipe typing and works offline on iOS and Android.</p><a href="https://cranboard.dmitrysamoylenko.in/">See the keyboard<span aria-hidden="true">↗</span></a> <a href="https://apps.apple.com/app/id6841859180">App Store<span aria-hidden="true">↗</span></a></article>
-<article data-model="translator" data-slug="cranslate"><h2>Cranslate</h2><p>Cranslate translates speech on a phone or watch. You can download the language models before a trip and use them without a network connection.</p><a href="https://cranslate.dmitrysamoylenko.in/">Get Cranslate<span aria-hidden="true">↗</span></a> <a href="https://github.com/samoylenkodmitry/cranslate-models">Models<span aria-hidden="true">↗</span></a></article>
-<article data-model="wallet" data-slug="cranscan"><h2>CranScan</h2><p>CranScan turns photos of paper documents into scans. It runs the image processing models on your device, so the documents stay there.</p><a href="https://cranscan.dmitrysamoylenko.in/">Get CranScan<span aria-hidden="true">↗</span></a> <a href="https://github.com/samoylenkodmitry/cranscan-models">Models<span aria-hidden="true">↗</span></a></article>
-<article data-model="watch" data-slug="orbit-breaker"><h2>Orbit Breaker</h2><p>You turn the crown to move a paddle around the rim of your watch. Each bounce sends the ball back at the bricks. The game runs on Wear OS and Apple Watch.</p><a href="https://orbitbreaker.dmitrysamoylenko.in/">See the game<span aria-hidden="true">↗</span></a> <a href="https://apps.apple.com/app/id6821956842">App Store<span aria-hidden="true">↗</span></a></article>
-<article data-model="chest" data-slug="undercroft"><h2>Undercroft</h2><p>Undercroft is a cooperative game. You can meet other players in the daylight above ground and explore the catacombs together.</p><a href="https://la.dmitrysamoylenko.in/">Play in browser<span aria-hidden="true">↗</span></a> </article>
+<article data-object="book" id="about-cranpose"><small>Rust UI framework</small><h2>Cranpose</h2><p>I built Cranpose to write interfaces in Rust with a programming model inspired by Jetpack Compose. The Explainer demo shows how the framework draws selectable text on curved surfaces.</p>
+<a href="https://samoylenkodmitry.github.io/Cranpose/?tab=explainer">Try the demo</a>
+<a href="https://github.com/samoylenkodmitry/Cranpose">Source</a>
+</article>
+<article data-object="computer" id="about-cranos"><small>Operating system</small><h2>CranOS</h2><p>CranOS boots straight into a Cranpose desktop on my laptop. It runs a local language model on the same GPU that draws the windows.</p>
+<a href="https://github.com/samoylenkodmitry/cranos">View source</a>
+<a href="https://github.com/samoylenkodmitry/cranos/blob/main/docs/architecture.md">Architecture</a>
+</article>
+<article data-object="cassette" id="about-cranamp"><small>Music player</small><h2>Cranamp</h2><p>Cranamp plays music in a classic Winamp interface. You can load a skin and play your own files in the browser.</p>
+<a href="https://samoylenkodmitry.github.io/cranamp/">Try the player</a>
+<a href="https://cranamp.dmitrysamoylenko.in/">Get the app</a>
+</article>
+<article data-object="letter" id="about-crangram"><small>Telegram client</small><h2>CranGram</h2><p>I wrote this Telegram client in Rust. It supports voice calls and secret chats. Cranpose gives the desktop and phone versions a shared interface.</p>
+<a href="https://github.com/samoylenkodmitry/crangram/releases">Get CranGram</a>
+<a href="https://github.com/samoylenkodmitry/crangram">Source</a>
+</article>
+<article data-object="brush" id="about-cransweep"><small>Disk cleanup</small><h2>Cransweep</h2><p>Cransweep finds old build output and caches on macOS and Linux. It shows how much space each folder takes and lets you decide what to remove.</p>
+<a href="https://github.com/samoylenkodmitry/cransweep/releases">Get Cransweep</a>
+<a href="https://github.com/samoylenkodmitry/cransweep">Source</a>
+</article>
+<article data-object="laptop" id="about-crandesk"><small>Remote desktop</small><h2>CranDesk</h2><p>CranDesk connects devices directly over a local network or Tailscale. It sends only the parts of the screen that change as you work.</p>
+<a href="https://github.com/samoylenkodmitry/crandesk/releases">Get CranDesk</a>
+<a href="https://github.com/samoylenkodmitry/crandesk">Source</a>
+</article>
+<article data-object="headset" id="about-cranvr"><small>Virtual desktop</small><h2>CranVR</h2><p>I use CranVR to see my Mac displays in a Meta Quest headset. It can also stream Windows VR games from the Mac.</p>
+<a href="https://github.com/samoylenkodmitry/cranvr/releases">Get CranVR</a>
+<a href="https://github.com/samoylenkodmitry/cranvr">Source</a>
+</article>
+<article data-object="keyboard" id="about-cranboard"><small>On-screen keyboard</small><h2>Cranboard</h2><p>Cranboard draws each key with a shader. The keyboard supports swipe typing and works offline on iOS and Android.</p>
+<a href="https://cranboard.dmitrysamoylenko.in/">See the keyboard</a>
+<a href="https://apps.apple.com/app/id6841859180">App Store</a>
+</article>
+<article data-object="translator" id="about-cranslate"><small>Speech translator</small><h2>Cranslate</h2><p>Cranslate translates speech on a phone or watch. You can download the language models before a trip and use them without a network connection.</p>
+<a href="https://cranslate.dmitrysamoylenko.in/">Get Cranslate</a>
+<a href="https://github.com/samoylenkodmitry/cranslate-models">Models</a>
+</article>
+<article data-object="wallet" id="about-cranscan"><small>Document scanner</small><h2>CranScan</h2><p>CranScan turns photos of paper documents into scans. It runs the image processing models on your device, so the documents stay there.</p>
+<a href="https://cranscan.dmitrysamoylenko.in/">Get CranScan</a>
+<a href="https://github.com/samoylenkodmitry/cranscan-models">Models</a>
+</article>
+<article data-object="watch" id="about-orbit-breaker"><small>Watch game</small><h2>Orbit Breaker</h2><p>You turn the crown to move a paddle around the rim of your watch. Each bounce sends the ball back at the bricks. The game runs on Wear OS and Apple Watch.</p>
+<a href="https://orbitbreaker.dmitrysamoylenko.in/">See the game</a>
+<a href="https://apps.apple.com/app/id6821956842">App Store</a>
+</article>
+<article data-object="chest" id="about-undercroft"><small>Dungeon crawler</small><h2>Undercroft</h2><p>Undercroft is a cooperative game. You can meet other players in the daylight above ground and explore the catacombs together.</p>
+<a href="https://la.dmitrysamoylenko.in/">Play in browser</a>
+</article>
 
 <a href="https://github.com/samoylenkodmitry?tab=repositories">All repositories</a>
 </main>
+<script type="module">
+const page = document.documentElement
+try {
+  // The lake needs a GPU. The list of links serves every other browser.
+  const gpu = await navigator.gpu?.requestAdapter().catch(() => null)
+  if (!gpu && !document.createElement('canvas').getContext('webgl2')) throw new Error('This browser has no GPU')
+  const code = fetch('./portfolio_bg.wasm?v=a0dc28b2b2')
+  const app = await import('./portfolio.js?v=a0dc28b2b2')
+  await app.default({ module_or_path: code })
+  await app.start()
+  page.className = 'ready'
+} catch (error) {
+  page.className = ''
+  console.warn('The lake did not start.', error)
+}
+</script>
+<script nomodule>document.documentElement.className=''</script>
 </body>
 </html>
