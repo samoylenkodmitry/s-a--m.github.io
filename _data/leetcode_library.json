@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-28T10:57:32Z",
+  "generated_at": "2026-12-29T14:54:30Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1507,
-    "unique_problem_count": 1316,
+    "entry_count": 1508,
+    "unique_problem_count": 1317,
     "year_count": 5,
     "pattern_count": 25,
-    "rust_count": 1032,
+    "rust_count": 1033,
     "repeat_problem_count": 185,
     "repeated_entry_count": 376,
     "deep_thinking_count": 48,
-    "unsolved_count": 109,
+    "unsolved_count": 110,
     "one_liner_count": 155,
     "almost_gave_up_count": 73,
     "comeback_count": 8,
@@ -20,7 +20,7 @@
     {
       "value": "2026",
       "label": "2026",
-      "count": 351,
+      "count": 352,
       "url": "/leetcode/year/2026/"
     },
     {
@@ -52,13 +52,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1501,
+      "count": 1502,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1032,
+      "count": 1033,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -72,7 +72,7 @@
     {
       "slug": "graph",
       "label": "Graph",
-      "count": 246,
+      "count": 247,
       "url": "/leetcode/pattern/graph/"
     },
     {
@@ -90,7 +90,7 @@
     {
       "slug": "dynamic-programming",
       "label": "Dynamic Programming",
-      "count": 122,
+      "count": 123,
       "url": "/leetcode/pattern/dynamic-programming/"
     },
     {
@@ -215,7 +215,7 @@
     }
   ],
   "insights": {
-    "unique_problem_count": 1316,
+    "unique_problem_count": 1317,
     "repeat_problem_count": 185,
     "repeated_entry_count": 376,
     "line_buckets": [
@@ -232,7 +232,7 @@
       {
         "slug": "compact",
         "label": "Compact",
-        "count": 502
+        "count": 503
       },
       {
         "slug": "standard",
@@ -41293,6 +41293,43 @@
     ],
     "unsolved": [
       {
+        "slug": "2026-12-29-3530-maximum-profit-from-valid-topological-order-in-dag",
+        "date": "2026-12-29",
+        "display_date": "29.12.2026",
+        "year": "2026",
+        "display_title": "3530. Maximum Profit from Valid Topological Order in DAG",
+        "difficulty": "hard",
+        "page_url": "/leetcode/problem/2026-12-29-3530-maximum-profit-from-valid-topological-order-in-dag/",
+        "problem_url": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/solutions/8666949/kotlin-rust-by-samoylenkodmitry-cwia/",
+        "image_url": "/assets/leetcode_daily_images/29.12.2026.webp",
+        "takeaway": "Max topological sum i score[v]",
+        "pattern_slugs": [
+          "dynamic-programming",
+          "graph"
+        ],
+        "pattern_labels": [
+          "Dynamic Programming",
+          "Graph"
+        ],
+        "languages": [
+          "kotlin",
+          "rust"
+        ],
+        "catalog_tags": [
+          "compact",
+          "unsolved"
+        ],
+        "solution_lines": 8,
+        "solution_chars": 363,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "compact",
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "max_minute_marker": null,
+        "unsolved": true,
+        "almost_gave_up": false
+      },
+      {
         "slug": "2026-12-03-1203-sort-items-by-groups-respecting-dependencies",
         "date": "2026-12-03",
         "display_date": "03.12.2026",
@@ -53582,7 +53619,7 @@
         "label": "Could Not Solve",
         "title": "Could Not Solve Cleanly",
         "url": "/leetcode/collection/unsolved/",
-        "count": 109,
+        "count": 110,
         "summary": "Entries that explicitly say the solution did not come cleanly without hints, giving up, or outside help.",
         "metric_label": "honest misses"
       },
@@ -53609,6 +53646,72 @@
     ]
   },
   "entries": [
+    {
+      "slug": "2026-12-29-3530-maximum-profit-from-valid-topological-order-in-dag",
+      "date": "2026-12-29",
+      "display_date": "29.12.2026",
+      "year": "2026",
+      "problem_id": 3530,
+      "title": "Maximum Profit from Valid Topological Order in DAG",
+      "display_title": "3530. Maximum Profit from Valid Topological Order in DAG",
+      "difficulty": "hard",
+      "pattern_slugs": [
+        "dynamic-programming",
+        "graph"
+      ],
+      "pattern_labels": [
+        "Dynamic Programming",
+        "Graph"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/solutions/8666949/kotlin-rust-by-samoylenkodmitry-cwia/",
+      "kotlin_url": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/solutions/8666949/kotlin-rust-by-samoylenkodmitry-cwia/",
+      "rust_url": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/solutions/8666949/kotlin-rust-by-samoylenkodmitry-cwia/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/29122026-3530-maximum-profit-from?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/vS8I30SvnCE",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1587",
+      "image_url": "/assets/leetcode_daily_images/29.12.2026.webp",
+      "takeaway": "Max topological sum i score[v]",
+      "metrics": {
+        "solution_lines": 8,
+        "solution_chars": 363,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "compact",
+        "language_line_counts": {
+          "kotlin": 8,
+          "rust": 8
+        },
+        "language_char_counts": {
+          "kotlin": 363,
+          "rust": 367
+        },
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "minute_markers": [],
+        "max_minute_marker": null,
+        "deep_thinking": false,
+        "unsolved": true,
+        "almost_gave_up": false,
+        "one_liner": false
+      },
+      "catalog_tags": [
+        "compact",
+        "unsolved"
+      ],
+      "collection_links": [
+        {
+          "slug": "unsolved",
+          "label": "Could Not Solve",
+          "url": "/leetcode/collection/unsolved/"
+        }
+      ],
+      "page_url": "/leetcode/problem/2026-12-29-3530-maximum-profit-from-valid-topological-order-in-dag/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2026-12-28-3964-minimum-lights-to-illuminate-a-road",
       "date": "2026-12-28",
