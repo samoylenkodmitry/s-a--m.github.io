@@ -595,7 +595,7 @@ let __snippet4;
 {
 const snippetUrl = new URL("./snippets/cranpose-b0125bc958b5447d/inline3.js", import.meta.url).href;
 
-let __cranposeFirstScreenWebGpu = {"build":"ef224c7850d92e0c","features":["timestamp-query"],"limits":["maxTextureDimension1D","maxTextureDimension2D"]};
+let __cranposeFirstScreenWebGpu = {"build":"8a8c6234c7d0ba17","features":["timestamp-query"],"limits":["maxTextureDimension1D","maxTextureDimension2D"]};
 const COMPILED_KEY = "cranpose_first_screen_webgpu";
 const CREATES = ["createShaderModule", "createBindGroupLayout", "createPipelineLayout", "createRenderPipelineAsync"];
 // What gives the browser's functions back, or null once the page answers no more.
