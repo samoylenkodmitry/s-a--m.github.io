@@ -13,7 +13,7 @@ permalink: /projects/
 <meta name="theme-color" content="#06101f">
 <link rel="canonical" href="https://dmitrysamoylenko.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23081528'/%3E%3Cpath fill='%23fbe0a6' d='M30 40 38 30 14 8z'/%3E%3Cpath fill='%23c98f3f' d='M30 40 14 8 20 32z'/%3E%3Cpath fill='%23e9b765' d='M38 30 40 6 30 26z'/%3E%3Cpath fill='%23f2cd86' d='M20 32 4 27 28 46zM36 34 50 16 33 46z'/%3E%3Cpath fill='%23b87a2e' d='M50 16 60 25 48 22zM20 32 38 32 30 54z'/%3E%3C/svg%3E">
-<link rel="modulepreload" href="./portfolio.js?v=a51b636471">
+<link rel="modulepreload" href="./portfolio.js?v=2fcb8cde4c">
 <style>
 html{background:#06101f;color:#e9eefb;color-scheme:dark}
 body{margin:0;min-height:100dvh;background:radial-gradient(circle at 60% 18%,#1b3f66 0,#0a1c38 32%,#06101f 70%) fixed}
@@ -102,8 +102,8 @@ try {
   // The lake needs a GPU. The list of links serves every other browser.
   const gpu = await navigator.gpu?.requestAdapter().catch(() => null)
   if (!gpu && !document.createElement('canvas').getContext('webgl2')) throw new Error('This browser has no GPU')
-  const code = fetch('./portfolio_bg.wasm?v=a51b636471')
-  const app = await import('./portfolio.js?v=a51b636471')
+  const code = fetch('./portfolio_bg.wasm?v=2fcb8cde4c')
+  const app = await import('./portfolio.js?v=2fcb8cde4c')
   await app.default({ module_or_path: code })
   await app.start()
   page.className = 'ready'
