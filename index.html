@@ -3,4 +3,4 @@ layout: null
 permalink: /
 ---
 {%- assign projects = site.pages | where: "url", "/projects/" | first -%}
-{{ projects.content | replace: './portfolio', '/projects/portfolio' }}
+{{ projects.content | replace: './app-', '/projects/app-' | replace: '"app-', '"/projects/app-' }}

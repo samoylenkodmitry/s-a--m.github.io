@@ -42,15 +42,21 @@ jobs:
           test -f _site/2023/07/14/leetcode_daily.html
           test -f _site/leetcode/index.html
           test -s _site/projects/index.html
-          test -s _site/projects/portfolio_bg.wasm
+          test -s _site/projects/app-*/portfolio_bg.wasm
           grep -q 'id="cranpose-canvas"' _site/projects/index.html
-          test -s _site/projects/portfolio.js
+          test -s _site/projects/app-*/portfolio.js
+          test -s _site/projects/app-*/first_screen_glsl.txt
+          test -s _site/projects/app-*/first_screen_webgpu.json
           test -s _site/projects/SourceSerif-license.txt
           grep -q 'id="about-crangram"' _site/projects/index.html
           test "$(grep -c '<article data-object=' _site/projects/index.html)" = 12
           grep -q 'id="cranpose-canvas"' _site/index.html
-          grep -q '/projects/portfolio.js?v=' _site/index.html
-          grep -q '/projects/portfolio_bg.wasm?v=' _site/index.html
+          # The homepage shows the projects page from another folder. Each of its
+          # files needs the full path.
+          for file in portfolio.js portfolio_bg.wasm first_screen_glsl.txt first_screen_webgpu.json; do
+            grep -qE "[\"']/projects/app-[0-9a-f]+/$file" _site/index.html
+          done
+          if grep -nE "(\./|\")app-" _site/index.html; then exit 1; fi
           grep -q 'href="https://dmitrysamoylenko.com/blog/"' _site/index.html
           grep -q 'href="https://dmitrysamoylenko.com/leetcode/"' _site/index.html
           grep -q 'class="post-list"' _site/blog/index.html
