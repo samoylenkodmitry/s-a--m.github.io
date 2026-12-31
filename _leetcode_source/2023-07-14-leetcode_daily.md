@@ -21,6 +21,50 @@ You can join me and discuss in the Telegram channel [https://t.me/leetcode_daily
 * eth 0x5be6942374cd8807298ab333c1deae8d4c706791
 * ton UQBIarvcuSJv-vLN0wzaKJy6hq6_4fWO_BiQsWSOmzqlR1HR
 
+# 31.12.2026
+[1791. Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/solutions/8669565/kotlin-rust-by-samoylenkodmitry-eqvl/) easy
+[substack](https://dmitriisamoilenko.substack.com/p/31122026-1791-find-center-of-star?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true)
+[youtube](https://youtu.be/pLCxSFHQCAo)
+
+https://dmitrysamoylenko.com/leetcode/
+
+![31.12.2026.webp](/assets/leetcode_daily_images/31.12.2026.webp)
+#### Join me on Telegram
+
+https://t.me/leetcode_daily_unstoppable/1589
+
+#### Problem TLDR
+
+Center of the star-graph
+
+#### Intuition
+
+two first edges share a node
+
+#### Approach
+
+* happy new year
+
+#### Complexity
+
+- Time complexity:
+$$O(1)$$
+
+- Space complexity:
+$$O(1)$$
+
+#### Code
+
+```kotlin
+    fun findCenter(e: Array<IntArray>)=
+    e[0].find{it in e[1]}
+```
+```rust
+    pub fn find_center(e: Vec<Vec<i32>>) -> i32 {
+        e[0][e[1].contains(&e[0][1])as usize]
+    }
+```
+
 # 30.12.2026
 [2053. Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/solutions/8668038/kotlin-rust-by-samoylenkodmitry-ftez/) easy
 [substack](https://dmitriisamoilenko.substack.com/publish/posts/detail/231590925/share-center)
