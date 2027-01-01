@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T09:28:37Z",
+  "generated_at": "2027-01-01T12:06:38Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1510,
-    "unique_problem_count": 1317,
-    "year_count": 5,
+    "entry_count": 1511,
+    "unique_problem_count": 1318,
+    "year_count": 6,
     "pattern_count": 25,
-    "rust_count": 1035,
+    "rust_count": 1036,
     "repeat_problem_count": 187,
     "repeated_entry_count": 380,
     "deep_thinking_count": 48,
@@ -17,6 +17,12 @@
     "ai_analyzed_count": 1359
   },
   "years": [
+    {
+      "value": "2027",
+      "label": "2027",
+      "count": 1,
+      "url": "/leetcode/year/2027/"
+    },
     {
       "value": "2026",
       "label": "2026",
@@ -52,13 +58,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1504,
+      "count": 1505,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1035,
+      "count": 1036,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -108,7 +114,7 @@
     {
       "slug": "binary-search",
       "label": "Binary Search",
-      "count": 93,
+      "count": 94,
       "url": "/leetcode/pattern/binary-search/"
     },
     {
@@ -215,7 +221,7 @@
     }
   ],
   "insights": {
-    "unique_problem_count": 1317,
+    "unique_problem_count": 1318,
     "repeat_problem_count": 187,
     "repeated_entry_count": 380,
     "line_buckets": [
@@ -227,7 +233,7 @@
       {
         "slug": "tiny",
         "label": "Tiny",
-        "count": 463
+        "count": 464
       },
       {
         "slug": "compact",
@@ -54125,6 +54131,63 @@
     ]
   },
   "entries": [
+    {
+      "slug": "2027-01-01-278-first-bad-version",
+      "date": "2027-01-01",
+      "display_date": "01.01.2027",
+      "year": "2027",
+      "problem_id": 278,
+      "title": "First Bad Version",
+      "display_title": "278. First Bad Version",
+      "difficulty": "easy",
+      "pattern_slugs": [
+        "binary-search"
+      ],
+      "pattern_labels": [
+        "Binary Search"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/first-bad-version/solutions/8670983/kotlin-rust-by-samoylenkodmitry-qhvd/",
+      "kotlin_url": "https://leetcode.com/problems/first-bad-version/solutions/8670983/kotlin-rust-by-samoylenkodmitry-qhvd/",
+      "rust_url": "https://leetcode.com/problems/first-bad-version/solutions/8670983/kotlin-rust-by-samoylenkodmitry-qhvd/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/01012027-278-first-bad-version?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/VjKeMTAEHRU",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1591",
+      "image_url": "/assets/leetcode_daily_images/01.01.2027.webp",
+      "takeaway": "First bad",
+      "metrics": {
+        "solution_lines": 4,
+        "solution_chars": 219,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "tiny",
+        "language_line_counts": {
+          "kotlin": 4,
+          "rust": 8
+        },
+        "language_char_counts": {
+          "kotlin": 219,
+          "rust": 162
+        },
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "minute_markers": [],
+        "max_minute_marker": null,
+        "deep_thinking": false,
+        "unsolved": false,
+        "almost_gave_up": false,
+        "one_liner": false
+      },
+      "catalog_tags": [
+        "tiny"
+      ],
+      "collection_links": [],
+      "page_url": "/leetcode/problem/2027-01-01-278-first-bad-version/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2026-12-31-1791-find-center-of-star-graph",
       "date": "2026-12-31",
