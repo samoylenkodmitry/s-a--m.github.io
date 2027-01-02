@@ -1,17 +1,17 @@
 {
-  "generated_at": "2027-01-01T12:06:38Z",
+  "generated_at": "2027-01-02T06:23:06Z",
   "source_url": "/2023/07/14/leetcode_daily.html",
   "stats": {
-    "entry_count": 1511,
-    "unique_problem_count": 1318,
+    "entry_count": 1512,
+    "unique_problem_count": 1319,
     "year_count": 6,
     "pattern_count": 25,
-    "rust_count": 1036,
+    "rust_count": 1037,
     "repeat_problem_count": 187,
     "repeated_entry_count": 380,
     "deep_thinking_count": 48,
     "unsolved_count": 110,
-    "one_liner_count": 157,
+    "one_liner_count": 158,
     "almost_gave_up_count": 73,
     "comeback_count": 8,
     "ai_analyzed_count": 1359
@@ -20,7 +20,7 @@
     {
       "value": "2027",
       "label": "2027",
-      "count": 1,
+      "count": 2,
       "url": "/leetcode/year/2027/"
     },
     {
@@ -58,13 +58,13 @@
     {
       "value": "kotlin",
       "label": "Kotlin",
-      "count": 1505,
+      "count": 1506,
       "url": "/leetcode/language/kotlin/"
     },
     {
       "value": "rust",
       "label": "Rust",
-      "count": 1036,
+      "count": 1037,
       "url": "/leetcode/language/rust/"
     }
   ],
@@ -84,13 +84,13 @@
     {
       "slug": "string",
       "label": "String",
-      "count": 242,
+      "count": 243,
       "url": "/leetcode/pattern/string/"
     },
     {
       "slug": "sorting",
       "label": "Sorting",
-      "count": 180,
+      "count": 181,
       "url": "/leetcode/pattern/sorting/"
     },
     {
@@ -221,14 +221,14 @@
     }
   ],
   "insights": {
-    "unique_problem_count": 1318,
+    "unique_problem_count": 1319,
     "repeat_problem_count": 187,
     "repeated_entry_count": 380,
     "line_buckets": [
       {
         "slug": "one-liner",
         "label": "One-liners",
-        "count": 157
+        "count": 158
       },
       {
         "slug": "tiny",
@@ -47159,6 +47159,42 @@
         "almost_gave_up": false
       },
       {
+        "slug": "2027-01-02-1796-second-largest-digit-in-a-string",
+        "date": "2027-01-02",
+        "display_date": "02.01.2027",
+        "year": "2027",
+        "display_title": "1796. Second Largest Digit in a String",
+        "difficulty": "easy",
+        "page_url": "/leetcode/problem/2027-01-02-1796-second-largest-digit-in-a-string/",
+        "problem_url": "https://leetcode.com/problems/second-largest-digit-in-a-string/solutions/8672106/kotlin-rust-by-samoylenkodmitry-vja2/",
+        "image_url": "/assets/leetcode_daily_images/02.01.2027.webp",
+        "takeaway": "Second largest digit",
+        "pattern_slugs": [
+          "sorting",
+          "string"
+        ],
+        "pattern_labels": [
+          "Sorting",
+          "String"
+        ],
+        "languages": [
+          "kotlin",
+          "rust"
+        ],
+        "catalog_tags": [
+          "one-liner"
+        ],
+        "solution_lines": 2,
+        "solution_chars": 71,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "one-liner",
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "max_minute_marker": null,
+        "unsolved": false,
+        "almost_gave_up": false
+      },
+      {
         "slug": "2024-09-11-2220-minimum-bit-flips-to-convert-number",
         "date": "2024-09-11",
         "display_date": "11.09.2024",
@@ -54124,13 +54160,78 @@
         "label": "Small Code",
         "title": "One-Liner Gallery",
         "url": "/leetcode/collection/one-liners/",
-        "count": 157,
+        "count": 158,
         "summary": "Problems whose shortest Kotlin or Rust solution is two nonblank lines or less.",
         "metric_label": "tiny solutions"
       }
     ]
   },
   "entries": [
+    {
+      "slug": "2027-01-02-1796-second-largest-digit-in-a-string",
+      "date": "2027-01-02",
+      "display_date": "02.01.2027",
+      "year": "2027",
+      "problem_id": 1796,
+      "title": "Second Largest Digit in a String",
+      "display_title": "1796. Second Largest Digit in a String",
+      "difficulty": "easy",
+      "pattern_slugs": [
+        "sorting",
+        "string"
+      ],
+      "pattern_labels": [
+        "Sorting",
+        "String"
+      ],
+      "languages": [
+        "kotlin",
+        "rust"
+      ],
+      "problem_url": "https://leetcode.com/problems/second-largest-digit-in-a-string/solutions/8672106/kotlin-rust-by-samoylenkodmitry-vja2/",
+      "kotlin_url": "https://leetcode.com/problems/second-largest-digit-in-a-string/solutions/8672106/kotlin-rust-by-samoylenkodmitry-vja2/",
+      "rust_url": "https://leetcode.com/problems/second-largest-digit-in-a-string/solutions/8672106/kotlin-rust-by-samoylenkodmitry-vja2/",
+      "blog_post_url": null,
+      "substack_url": "https://dmitriisamoilenko.substack.com/p/02012027-1796-second-largest-digit?r=2bam17&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+      "youtube_url": "https://youtu.be/3LpzS6m500w",
+      "telegram_url": "https://t.me/leetcode_daily_unstoppable/1592",
+      "image_url": "/assets/leetcode_daily_images/02.01.2027.webp",
+      "takeaway": "Second largest digit",
+      "metrics": {
+        "solution_lines": 2,
+        "solution_chars": 71,
+        "solution_language": "kotlin",
+        "solution_line_bucket": "one-liner",
+        "language_line_counts": {
+          "kotlin": 2,
+          "rust": 3
+        },
+        "language_char_counts": {
+          "kotlin": 71,
+          "rust": 113
+        },
+        "thought_lines": 0,
+        "thought_chars": 0,
+        "minute_markers": [],
+        "max_minute_marker": null,
+        "deep_thinking": false,
+        "unsolved": false,
+        "almost_gave_up": false,
+        "one_liner": true
+      },
+      "catalog_tags": [
+        "one-liner"
+      ],
+      "collection_links": [
+        {
+          "slug": "one-liner",
+          "label": "One-Liners",
+          "url": "/leetcode/collection/one-liners/"
+        }
+      ],
+      "page_url": "/leetcode/problem/2027-01-02-1796-second-largest-digit-in-a-string/",
+      "raw_archive_url": "/2023/07/14/leetcode_daily.html"
+    },
     {
       "slug": "2027-01-01-278-first-bad-version",
       "date": "2027-01-01",
